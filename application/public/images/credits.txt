@@ -1,0 +1,10 @@
+Images de la page Spa & Bien-être
+
+Fichiers ajoutés pour cette page :
+- spa/soin-visage.jpg — Rosa Rafael, Unsplash, https://unsplash.com/photos/woman-receiving-facial-mask-treatment-at-spa-Pe9IXUuC6QU
+- spa/espace-sport.jpg — Risen Wang, Unsplash, https://unsplash.com/photos/gym-equipment-inside-room-20jX9b35r_M
+
+Images locales existantes réutilisées :
+- spa-care-massage.jpg — Mat Kilkeary, Unsplash, https://unsplash.com/photos/a-woman-getting-a-back-massage-in-a-spa-9BjH8jl7Uj0
+- v3/spa-hammam.jpg — Unsplash, https://unsplash.com/photos/a-bathroom-with-a-black-and-white-tiled-wall-ZrsbryXFiG0
+- v4/home-spa.jpg — Antonio Araujo, Unsplash, https://unsplash.com/photos/a-large-indoor-swimming-pool-in-a-house-xX0MKVVhHR4
