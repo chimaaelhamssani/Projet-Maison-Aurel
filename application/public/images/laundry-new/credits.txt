@@ -1,0 +1,20 @@
+Blanchisserie page — downloaded source images
+
+OpenAI supplied assets:
+- openai-01.jpg
+- openai-02.jpg
+- openai-04.jpg
+- openai-05.jpg
+- openai-06.jpg
+
+Third-party supplied assets used:
+- third-01.jpg: Shangri-La laundry service
+- third-02.jpg: Marriott garment pressing
+- third-03.jpg: Marriott unpacking service
+
+Additional downloaded sources retained in this directory:
+- third-10.jpg: Elding Nordic
+- third-11.jpg: CDN supplied website asset
+- third-12.jpg: Kamerton Hotel
+
+OpenAI image 3 and the Maybourne link 404; the Queensguard and Simply Magic links were not usable. They are not used or repeated.
