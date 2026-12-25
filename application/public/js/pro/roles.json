@@ -1,0 +1,38 @@
+{
+  "perms": {
+    "users.manage": "Gérer les comptes employés",
+    "roles.view": "Voir rôles et permissions",
+    "logs.view": "Journal d'audit et connexions",
+    "stats.global": "Statistiques globales",
+    "finance.view": "Données financières",
+    "bookings.manage": "Créer / modifier / annuler des réservations",
+    "bookings.view": "Consulter les réservations",
+    "frontdesk.manage": "Check-in / check-out, affectation de chambre",
+    "charges.add": "Ajouter des consommations",
+    "rooms.status": "Statut des chambres physiques",
+    "laundry.manage": "File de blanchisserie",
+    "requests.manage": "Demandes conciergerie, tables, spa"
+  },
+  "roles": {
+    "admin":       { "label": "Administrateur système", "dept": "IT & Administration", "perms": ["users.manage","roles.view","logs.view"], "modules": ["admin","audit","profil"] },
+    "dg":          { "label": "Directeur Général", "dept": "Direction", "perms": ["stats.global","finance.view","bookings.view"], "modules": ["dashboard","reservations","profil"] },
+    "operations":  { "label": "Directeur des opérations", "dept": "Direction", "perms": ["stats.global","bookings.view","rooms.status","requests.manage"], "modules": ["dashboard","reservations","housekeeping","laundry","profil"] },
+    "reception":   { "label": "Réceptionniste", "dept": "Front Office", "perms": ["bookings.view","frontdesk.manage","charges.add","rooms.status"], "modules": ["dashboard","frontdesk","reservations","profil"] },
+    "reservation": { "label": "Agent de réservation", "dept": "Front Office", "perms": ["bookings.view","bookings.manage"], "modules": ["dashboard","reservations","profil"] },
+    "housekeeping":{ "label": "Housekeeping", "dept": "Housekeeping", "perms": ["rooms.status"], "modules": ["dashboard","housekeeping","profil"] },
+    "laundry":     { "label": "Blanchisserie", "dept": "Blanchisserie", "perms": ["laundry.manage","charges.add"], "modules": ["dashboard","laundry","profil"] },
+    "fnb":         { "label": "Restaurant / Spa", "dept": "F&B et Spa", "perms": ["charges.add","bookings.view","requests.manage"], "modules": ["dashboard","services","profil"] },
+    "finance":     { "label": "Finance / Caisse", "dept": "Finance", "perms": ["finance.view","bookings.view","stats.global"], "modules": ["dashboard","reservations","profil"] }
+  },
+  "modules": {
+    "dashboard":    "Tableau de bord",
+    "frontdesk":    "Arrivées & départs",
+    "reservations": "Réservations",
+    "housekeeping": "Chambres (housekeeping)",
+    "laundry":      "Blanchisserie",
+    "services":     "Table, spa, conciergerie",
+    "admin":        "Employés",
+    "audit":        "Journal d'audit",
+    "profil":       "Mon profil"
+  }
+}

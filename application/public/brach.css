@@ -1,0 +1,366 @@
+.brach-kicker{
+  font:500 .72rem/1.4 var(--sans);
+  letter-spacing:.22em;
+  text-transform:uppercase;
+  color:#756b5e;
+}
+
+.brach-intro,
+.brach-design,
+.brach-rooms,
+.brach-wellness,
+.brach-location{
+  display:grid;
+  grid-template-columns:minmax(0,.88fr) minmax(0,1.12fr);
+  gap:clamp(2.5rem,7vw,8rem);
+  align-items:center;
+  width:min(1380px,calc(100% - 3rem));
+  margin-inline:auto;
+  padding:clamp(5rem,10vw,10rem) 0;
+}
+
+.brach-intro-copy,
+.brach-design-copy,
+.brach-rooms-copy,
+.brach-wellness-copy,
+.brach-location-copy{
+  max-width:34rem;
+}
+
+.brach-intro h2,
+.brach-design h2,
+.brach-gallery h2,
+.brach-rooms h2,
+.brach-table h2,
+.brach-wellness h2,
+.brach-experiences h2,
+.brach-location h2,
+.brach-faq h2{
+  font-size:clamp(2.8rem,6vw,6.4rem);
+  line-height:.98;
+  margin:.65rem 0 1.4rem;
+  color:#1a1815;
+}
+
+.brach-intro-copy>p:not(.brach-kicker),
+.brach-design-copy>p:not(.brach-kicker),
+.brach-rooms-copy>p:not(.brach-kicker),
+.brach-wellness-copy>p:not(.brach-kicker),
+.brach-location-copy>p,
+.brach-table-head>p:not(.brach-kicker),
+.brach-experiences-head>p:not(.brach-kicker){
+  color:#4f4a43;
+  font-size:clamp(1rem,1.35vw,1.18rem);
+  line-height:1.75;
+}
+
+.brach-link{
+  display:inline-block;
+  margin-top:1.8rem;
+  padding-bottom:.35rem;
+  border-bottom:1px solid currentColor;
+  text-decoration:none;
+  text-transform:uppercase;
+  letter-spacing:.16em;
+  font:500 .76rem var(--sans);
+}
+
+.brach-intro-image,
+.brach-design-gallery,
+.brach-rooms-images,
+.brach-wellness-media{
+  min-width:0;
+}
+
+.brach-intro-image img{
+  width:100%;
+  height:min(68vw,760px);
+  object-fit:cover;
+}
+
+.brach-design{
+  background:#b9a78f;
+  width:100%;
+  padding-inline:max(1.5rem,calc((100% - 1380px)/2));
+  color:#fff;
+}
+
+.brach-design h2,
+.brach-design-copy>p:not(.brach-kicker),
+.brach-design .brach-kicker{color:#fff}
+
+.brach-design-gallery{
+  display:grid;
+  grid-template-columns:1fr 1fr;
+  gap:1rem;
+  align-items:end;
+}
+
+.brach-design-gallery img{
+  width:100%;
+  height:clamp(280px,43vw,590px);
+  object-fit:cover;
+}
+
+.brach-design-gallery img:last-child{
+  height:clamp(230px,34vw,470px);
+  margin-bottom:-4rem;
+}
+
+.brach-gallery{
+  background:#171411;
+  color:#fff;
+  padding:clamp(5rem,9vw,9rem) max(1.5rem,calc((100% - 1380px)/2));
+}
+
+.brach-gallery-head{
+  display:grid;
+  grid-template-columns:.65fr 1.35fr;
+  gap:2rem;
+  align-items:end;
+  margin-bottom:clamp(2rem,5vw,5rem);
+}
+
+.brach-gallery h2,
+.brach-gallery .brach-kicker{color:#fff}
+
+.brach-gallery-stage{
+  position:relative;
+  max-width:1120px;
+  margin-inline:auto;
+}
+
+.brach-gallery-stage figure{
+  position:relative;
+  margin:0;
+  overflow:hidden;
+}
+
+.brach-gallery-stage img{
+  width:100%;
+  height:min(68vw,720px);
+  object-fit:cover;
+  transition:opacity .28s ease, transform .55s ease;
+}
+
+.brach-gallery-stage figcaption{
+  position:absolute;
+  inset:auto 0 0;
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+  padding:1.2rem 1.5rem;
+  background:linear-gradient(transparent,rgba(0,0,0,.72));
+  font:500 .9rem var(--sans);
+  letter-spacing:.12em;
+  text-transform:uppercase;
+}
+
+.brach-gallery-controls{
+  display:flex;
+  justify-content:center;
+  align-items:center;
+  gap:1.2rem;
+  margin-top:1.2rem;
+}
+
+.brach-gallery-controls button{
+  width:2.8rem;
+  height:2.8rem;
+  border:1px solid rgba(255,255,255,.55);
+  border-radius:50%;
+  background:transparent;
+  color:#fff;
+  cursor:pointer;
+  font-size:1.1rem;
+}
+
+.brach-gallery-controls button:hover,
+.brach-gallery-controls button:focus-visible{
+  background:#fff;
+  color:#171411;
+}
+
+.brach-rooms{
+  grid-template-columns:minmax(0,.78fr) minmax(0,1.22fr);
+}
+
+.brach-rooms-images{
+  display:grid;
+  grid-template-columns:1fr 1fr;
+  gap:1rem;
+  align-items:start;
+}
+
+.brach-rooms-images img{
+  width:100%;
+  height:clamp(290px,38vw,520px);
+  object-fit:cover;
+}
+
+.brach-rooms-images img:last-child{
+  margin-top:clamp(2rem,6vw,6rem);
+}
+
+.brach-table{
+  background:#e5ded2;
+  padding:clamp(5rem,10vw,10rem) max(1.5rem,calc((100% - 1380px)/2));
+}
+
+.brach-table-head,
+.brach-experiences-head,
+.brach-faq-head{
+  max-width:54rem;
+  margin-bottom:clamp(2.5rem,6vw,6rem);
+}
+
+.brach-table-grid{
+  display:grid;
+  grid-template-columns:repeat(3,minmax(0,1fr));
+  gap:clamp(1.2rem,3vw,3rem);
+}
+
+.brach-table-grid article:nth-child(2){margin-top:clamp(2rem,6vw,6rem)}
+.brach-table-grid article:nth-child(3){margin-top:clamp(4rem,10vw,10rem)}
+
+.brach-table-grid img,
+.brach-experience-grid img{
+  width:100%;
+  height:clamp(280px,38vw,520px);
+  object-fit:cover;
+  margin-bottom:1.2rem;
+}
+
+.brach-table-grid h3,
+.brach-experience-grid h3{
+  font-size:clamp(1.7rem,3vw,2.8rem);
+  margin:.5rem 0;
+}
+
+.brach-wellness{
+  grid-template-columns:minmax(0,1.15fr) minmax(0,.85fr);
+}
+
+.brach-wellness-media{
+  display:grid;
+  grid-template-columns:1fr 1fr;
+  gap:1rem;
+  align-items:end;
+}
+
+.brach-wellness-media img{
+  width:100%;
+  height:clamp(350px,46vw,660px);
+  object-fit:cover;
+}
+
+.brach-wellness-media img:last-child{
+  height:clamp(280px,36vw,520px);
+  margin-bottom:-3.5rem;
+}
+
+.brach-experiences{
+  background:#f2eee7;
+  padding:clamp(5rem,10vw,10rem) max(1.5rem,calc((100% - 1380px)/2));
+}
+
+.brach-experience-grid{
+  display:grid;
+  grid-template-columns:repeat(4,minmax(0,1fr));
+  gap:1.2rem;
+}
+
+.brach-experience-grid article:nth-child(even){margin-top:clamp(2rem,5vw,5rem)}
+
+.brach-location{
+  background:#1b1916;
+  color:#fff;
+  width:100%;
+  padding-inline:max(1.5rem,calc((100% - 1380px)/2));
+}
+
+.brach-location h2,
+.brach-location-copy>p,
+.brach-location .brach-kicker{color:#fff}
+
+.brach-location-map iframe{
+  width:100%;
+  height:min(52vw,620px);
+  border:0;
+  filter:saturate(.65) contrast(.95);
+}
+
+.brach-faq{
+  width:min(1380px,calc(100% - 3rem));
+  margin-inline:auto;
+  padding:clamp(5rem,10vw,10rem) 0;
+}
+
+.brach-faq .home-faq-list{
+  border-top:1px solid #d6d0c7;
+}
+
+.brach-faq details{
+  border-color:#d6d0c7;
+}
+
+[data-brach-reveal]{
+  opacity:0;
+  transform:translateY(28px);
+  transition:opacity .75s ease, transform .75s ease;
+}
+
+[data-brach-reveal].is-visible{
+  opacity:1;
+  transform:none;
+}
+
+@media(max-width:900px){
+  .brach-intro,
+  .brach-design,
+  .brach-rooms,
+  .brach-wellness,
+  .brach-location{
+    grid-template-columns:1fr;
+  }
+  .brach-design-gallery,
+  .brach-wellness-media{margin-top:1rem}
+  .brach-gallery-head{grid-template-columns:1fr}
+  .brach-table-grid,
+  .brach-experience-grid{grid-template-columns:1fr 1fr}
+  .brach-table-grid article:nth-child(n),
+  .brach-experience-grid article:nth-child(n){margin-top:0}
+}
+
+@media(max-width:620px){
+  .brach-intro,
+  .brach-design,
+  .brach-rooms,
+  .brach-wellness,
+  .brach-location,
+  .brach-faq{
+    width:calc(100% - 2rem);
+  }
+  .brach-design,
+  .brach-location{
+    width:100%;
+    padding-inline:1rem;
+  }
+  .brach-design-gallery,
+  .brach-rooms-images,
+  .brach-wellness-media,
+  .brach-table-grid,
+  .brach-experience-grid{
+    grid-template-columns:1fr;
+  }
+  .brach-design-gallery img:last-child,
+  .brach-wellness-media img:last-child{
+    margin-bottom:0;
+  }
+  .brach-gallery-stage img{height:68vw}
+}
+
+@media(prefers-reduced-motion:reduce){
+  [data-brach-reveal]{opacity:1;transform:none}
+  .brach-gallery-stage img{transition:none}
+}

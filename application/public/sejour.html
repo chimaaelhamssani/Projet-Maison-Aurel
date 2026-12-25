@@ -1,0 +1,29 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Séjour en cours · Ma note – MAISON AUREL</title>
+  <meta name="robots" content="noindex">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600&family=Jost:wght@400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="espace.css">
+</head>
+<body data-page="account" data-panel="sejour">
+<main>
+  <div class="wide esp">
+    <aside class="esp-side" aria-label="Espace client">
+      <div class="mcard"><p class="mname" id="mname">Bonjour</p><p class="tier"><span>Statut</span> <b id="mtier">Classique</b></p></div>
+      <dl class="pts"><div><dt>Points Reward</dt><dd id="p-reward">0</dd></div><div><dt>Points Statut</dt><dd id="p-status">0</dd></div><div><dt>Nuits</dt><dd id="p-nights">0</dd></div></dl>
+      <nav class="esp-nav" id="nav" aria-label="Espace client"></nav>
+    </aside>
+    <section class="esp-main" id="main" tabindex="-1" aria-live="polite"></section>
+  </div>
+  <dialog id="dlg" class="dlg"><button type="button" class="dlg-x" id="dlg-x" aria-label="Fermer">Fermer ✕</button><div id="dlg-body"></div></dialog>
+</main>
+<script type="module" src="js/app.js"></script>
+<script type="module" src="js/espace-api.js"></script>
+</body>
+</html>

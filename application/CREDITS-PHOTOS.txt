@@ -1,0 +1,122 @@
+menu-nouvelan.jpg : Victoria Morgan - https://unsplash.com/photos/white-pillar-candle-on-silver-round-tray-cVe2ZE76iCM
+menu-carte.jpg : Sung Jin Cho - https://unsplash.com/photos/a-plate-of-food-on-a-table-with-a-fork-and-knife-EHgbqnDiI-U
+menu-salon.jpg : Billy Huynh - https://unsplash.com/photos/person-standing-beside-martini-glasses-WR3ftvEuee4
+menu-petitdej.jpg : Caroline Badran - https://unsplash.com/photos/assorted-pastries-and-coffee-drinks-on-a-wooden-table-D0V9-Wdnpl0
+menu-brunch.jpg : Phil Hei - https://unsplash.com/photos/vegetable-and-meat-and-with-bread-dishes-6XvN2bN6P8o
+menu-cocktails.jpg : Steven Wei - https://unsplash.com/photos/people-sitting-on-chair-in-front-of-table-qOQDgCqe_o0
+restaurant.jpg : Maximilian Bungart - https://unsplash.com/photos/hotel-salon-with-bar-and-fireplace-ho0QVxiNyeQ
+salon.jpg : Rod Long - https://unsplash.com/photos/hotel-room-with-wood-paneling-in-stockholm-2P_ifaetDm0
+rooftop.jpg : Thu Ba To - https://unsplash.com/photos/a-city-with-many-buildings-zB07wtt8LpE
+patisserie.jpg : Ahtziri Lagarde - https://unsplash.com/photos/brown-bread-on-clear-glass-display-counter-ZIjdTtJ4YOs
+chef.jpg : Anton Rybakov - https://unsplash.com/photos/man-in-white-button-up-shirt-holding-white-ceramic-plate-oT4ZgWJP5cA
+exp1.jpg : Louis Hansel - https://unsplash.com/photos/food-lot-near-glasses-in-table-close-up-photography-cH5IPjaAYyo
+evt1.jpg : Steven Ungermann - https://unsplash.com/photos/a-person-sitting-on-a-bench-overlooking-the-city-I7jNU4QeJVo
+evt2.jpg : Ashraf - https://unsplash.com/photos/rooftop-terrace-overlooking-ocean-at-low-sun-AaaDWpZYZxY
+evt3.jpg : M F - https://unsplash.com/photos/long-dining-table-with-festive-flowers-fb0_wj2MZk4
+evt4.jpg : Alex Bertha - https://unsplash.com/photos/woman-in-water-pool-Jyg7xHRmXiU
+evt5.jpg : Ato Aikins - https://unsplash.com/photos/a-bottle-of-wine-and-a-glass-on-a-table-zm0KOdD-WpQ
+evt6.jpg : Natalia Y. - https://unsplash.com/photos/pastries-in-display-cabinet-o9kswzHrvMs
+exp-renaissance.jpg : HUUM - https://unsplash.com/photos/a-wooden-saunage-with-a-bucket-of-towels-on-the-floor-BDUbpKMK2UI
+exp-famille.jpg : Cory Bjork - https://unsplash.com/photos/a-tray-of-breakfast-on-a-bed-with-white-sheets-gtEzYq0B7-A
+exp-sens.jpg : Khuc Le Thanh Danh - https://unsplash.com/photos/a-group-of-people-holding-glasses-of-wine-0vRD6DvM5hw
+exp-duo.jpg : Antonio Araujo - https://unsplash.com/photos/champagne-fruit-and-glasses-on-a-table-BNBxBNWupH0
+guide1.jpg : JOHN TOWNER - https://unsplash.com/photos/gray-landmark-building-UO02gAW3c0c
+guide2.jpg : Bastien Nvs - https://unsplash.com/photos/people-walking-on-street-near-buildings-during-daytime-CKn6fbGPOpE
+guide4.jpg : Joe deSousa - https://unsplash.com/photos/boat-on-body-of-water-near-structures-vxk-ghi-WZU
+guide3.jpg : Marloes Hilckmann - https://unsplash.com/photos/a-city-street-with-a-bunch-of-people-walking-down-it-EUzxLX8p8IA
+pro/role-admin.jpg : Tyler - https://unsplash.com/photos/a-rack-of-electronic-equipment-in-a-dark-room-OnI_TNcIv9U
+pro/role-dg.jpg : Rod Long - https://unsplash.com/photos/hotel-room-with-wood-paneling-in-stockholm-2P_ifaetDm0
+pro/role-operations.jpg : Small Group Network - https://unsplash.com/photos/a-group-of-people-sitting-at-a-table-6jzYgQYPIEw
+pro/role-reception.jpg : Oswald Elsaboath - https://unsplash.com/photos/gold-chandelier-on-white-ceiling-ym_EI-DTS1g
+pro/role-reservation.jpg : Luke Southern - https://unsplash.com/photos/woman-in-blue-long-sleeve-shirt-using-macbook-pro-9yCYGgPe5Kg
+pro/role-housekeeping.jpg : Trường Trung Cấp Kinh Tế Du Lịch Thành Phố Hồ Chí Minh CET - https://unsplash.com/photos/person-holding-white-pillow-5-S_JpT7NGQ
+pro/role-laundry.jpg : Ryoji Hayasaka - https://unsplash.com/photos/white-dress-shirt-hangign-on-clothes-gkbAYJIMVDA
+pro/role-fnb.jpg : Lefteris kallergis - https://unsplash.com/photos/person-holding-a-plate-of-salad-NQZiQxuIyFk
+pro/role-finance.jpg : Jakub Żerdzicki - https://unsplash.com/photos/a-calculator-sitting-on-top-of-a-table-next-to-a-laptop-8wLZi9OhsWU
+pro/mod-frontdesk.jpg : Helena Lopes - https://unsplash.com/photos/man-standing-beside-counter-QpjyqYy5R-U
+pro/mod-reservations.jpg : Eliza Diamond - https://unsplash.com/photos/marker-on-calendar-tT2DSShVDTI
+pro/mod-housekeeping.jpg : Abdul Ridwan - https://unsplash.com/photos/people-walking-down-a-long-sunlit-hallway-with-columns-DKnqy7y_olk
+pro/mod-laundry.jpg : Mads Leif Hansen - https://unsplash.com/photos/stack-of-clean-white-towels-on-a-surface-qPNgpYUCW0c
+pro/mod-admin.jpg : Campaign Creators - https://unsplash.com/photos/man-standing-in-front-of-people-sitting-beside-table-with-laptop-computers-gMsnXqILjp4
+pro/mod-audit.jpg : Brecht Corbeel - https://unsplash.com/photos/open-ledger-on-wooden-desk-G3J3-k5gOeg
+pro/mod-profil.jpg : sidath vimukthi - https://unsplash.com/photos/a-man-in-a-tie-JvIuQdj7w-M
+pro/mod-services.jpg : Neon Wang - https://unsplash.com/photos/hotel-reception-desk-with-modern-wooden-furniture-and-seating-kfnWOD1Tbp8
+bar.jpg : Marisa Buhr Mizunaka (Unsplash) https://unsplash.com/photos/selective-focus-photography-of-clear-drinking-glass-filled-with-black-beverage-ryiGcNDMBiY
+bath.jpg : POOJAN THANEKAR (Unsplash) https://unsplash.com/photos/modern-bathroom-with-bathtub-and-toilet-q-LqibnwN8Y
+chef.jpg : Pylyp Sukhenko (Unsplash) https://unsplash.com/photos/chef-chopping-vegetables-in-restaurant-kitchen-y-XZf_TNRms
+evt1.jpg : Masato Tsuchiya (Unsplash) https://unsplash.com/photos/a-patio-with-a-view-of-the-city-kzfXJ_mBrNg
+evt2.jpg : Omar Hakeem (Unsplash) https://unsplash.com/photos/outdoor-patio-with-tables-chairs-plants-and-a-bar-91REFqiC6Zw
+evt4.jpg : Antonio Araujo (Unsplash) https://unsplash.com/photos/a-large-indoor-swimming-pool-in-a-house-xX0MKVVhHR4
+evt5.jpg : Rod Long (Unsplash) https://unsplash.com/photos/hotel-room-with-wood-paneling-in-stockholm-2P_ifaetDm0
+exp-duo.jpg : Llio Angharad (Unsplash) https://unsplash.com/photos/a-man-and-woman-sitting-on-a-bed-reading-a-magazine-yb26FNRdNcY
+exp-famille.jpg : Vincent Yap (Unsplash) https://unsplash.com/photos/breakfast-spread-with-croissants-and-fruit-wrWGGlnN3kg
+exp1.jpg : Bastien Nvs (Unsplash) https://unsplash.com/photos/brown-concrete-bridge-over-river-during-daytime-SkgPTTk_eXE
+exp2.jpg : Jelleke Vanooteghem (Unsplash) https://unsplash.com/photos/pastries-display-on-rack-qfRsevOtQXE
+guide1.jpg : JOHN TOWNER (Unsplash) https://unsplash.com/photos/gray-landmark-building-UO02gAW3c0c
+guide2.jpg : Michael Fousert (Unsplash) https://unsplash.com/photos/louvre-pyramid-at-night-in-paris-9s5MWNVwDXQ
+guide3.jpg : Meizhi Lang (Unsplash) https://unsplash.com/photos/a-bunch-of-flowers-for-sale-at-a-market-X5t-3lfnlOw
+guide4.jpg : Lukáš Konvica (Unsplash) https://unsplash.com/photos/the-eiffel-tower-towering-over-the-city-of-paris-IlHhcdWWzwg
+hero.jpg : Elric Pxl (Unsplash) https://unsplash.com/photos/an-aerial-view-of-a-city-at-night-wQBQ7Gb9pzc
+laundry.jpg : Huzaifa Ginwala (Unsplash) https://unsplash.com/photos/a-bunch-of-white-shirts-hanging-on-a-rack-rjQIMraCFDg
+salon.jpg : Quang Nguyen Vinh (Unsplash) https://unsplash.com/photos/a-hotel-salon-with-a-chandelier-hanging-from-the-ceiling-WR1bkBstInw
+menu-brunch.jpg : Colin Michel (Unsplash) https://unsplash.com/photos/sliced-bread-with-green-vegetable-and-meat-on-white-ceramic-plate-rMXsuun3CuQ
+menu-carte.jpg : Louis Hansel (Unsplash) https://unsplash.com/photos/person-eating-food-rheOvfxOlOA
+menu-cocktails.jpg : Rirri (Unsplash) https://unsplash.com/photos/clear-drinking-glass-with-red-liquid-and-sliced-lemon-R4zSXgDZLEU
+menu-salon.jpg : Nathan Dumlao (Unsplash) https://unsplash.com/photos/two-white-ceramic-mugs-on-brown-chopping-boards-gOn7dKcCWKg
+menu-nouvelan.jpg : Nadia Valko (Unsplash) https://unsplash.com/photos/dining-table-set-with-candles-0hAdietsUrE
+exp-sens.jpg : M F (Unsplash) https://unsplash.com/photos/long-dining-table-with-festive-flowers-fb0_wj2MZk4
+menu-petitdej.jpg : Richard Bell (Unsplash) https://unsplash.com/photos/person-serving-breakfast-buffet-with-bacon-and-pastries-SdvrF7U-tVI
+offer-hiver.jpg : Melody Zimmerman (Unsplash) https://unsplash.com/photos/a-cup-of-hot-chocolate-sitting-on-top-of-a-wooden-board-7GkyzWeM0eg
+espace/hero-apercu.jpg : reisetopia - https://unsplash.com/photos/black-flat-screen-tv-on-white-wooden-tv-rack-3n7bxyRYQ24
+espace/hero-reservations.jpg : Zoshua Colah - https://unsplash.com/photos/a-grand-hotel-salon-filled-with-sunlight-SXePqzrArfY
+espace/hero-favoris.jpg : Dave Photoz - https://unsplash.com/photos/white-bed-pillow-on-white-bed-6MYm-cUJRB0
+espace/hero-fidelite.jpg : D5 Render - https://unsplash.com/photos/a-large-indoor-swimming-pool-in-a-building-kz6S_zvk9G0
+espace/hero-releve.jpg : Flanker Lee - https://unsplash.com/photos/a-lamp-on-a-night-stand-next-to-a-bed--UmNGrnf99Y
+espace/hero-chambres.jpg : Vincent Yap - https://unsplash.com/photos/city-skyline-view-from-bed-t_7wkAVkRpY
+espace/hero-offres.jpg : Alex Vegas - https://unsplash.com/photos/a-tall-tower-with-lights-at-night-5PxsM2QdAqg
+espace/hero-guides.jpg : Alex Boyd - https://unsplash.com/photos/beige-concrete-building-near-green-trees-under-white-clouds-during-daytime-HhFi1gKYosc
+espace/hero-preferences.jpg : Anna Rosar - https://unsplash.com/photos/a-person-reading-a-book-on-a-bed-uI5WSGDdkhQ
+espace/hero-remarques.jpg : Neon Wang - https://unsplash.com/photos/hotel-reception-desk-with-modern-wooden-furniture-and-seating-kfnWOD1Tbp8
+espace/hero-informations.jpg : MChe Lee - https://unsplash.com/photos/wooden-table-and-chairs-in-room-99jIedZNS88
+espace/hero-parametres.jpg : Michel Stockman - https://unsplash.com/photos/brown-hand-bell-FDHjSxoP_Es
+espace/hero-aide.jpg : Frames For Your Heart - https://unsplash.com/photos/modern-hotel-salon-with-designer-furniture-and-wood-walls-zSG-kd-L6vw
+espace/tier-classique.jpg : Point3D Commercial Imaging Ltd. - https://unsplash.com/photos/white-bed-linen-on-bed-_Swg04CP0bU
+espace/tier-argent.jpg : Cory Bjork - https://unsplash.com/photos/a-tray-of-breakfast-on-a-bed-with-white-sheets-gtEzYq0B7-A
+espace/tier-or.jpg : Rod Long - https://unsplash.com/photos/hotel-room-with-wood-paneling-in-stockholm-2P_ifaetDm0
+espace/help-reservation.jpg : Kit (formerly ConvertKit) - https://unsplash.com/photos/passport-with-multiple-ink-stamps-htQznS-Rx7w
+espace/help-paiement.jpg : Helena Lopes - https://unsplash.com/photos/man-standing-beside-counter-QpjyqYy5R-U
+espace/help-sejour.jpg : Tobias Tullius - https://unsplash.com/photos/white-mug-and-saucer-DrBhFFyNzPY
+espace/help-fidelite.jpg : Camille Brodard - https://unsplash.com/photos/white-plastic-pump-bottle-beside-pink-tulips-and-gray-towel-VxAwTeiqDao
+espace/help-compte.jpg : Erik Mclean - https://unsplash.com/photos/desk-with-chairs-and-lamp-in-a-dimly-lit-room-Ah8eP4Xvq4Y
+espace/auth-login.jpg : Dynamic Hong Kong - https://unsplash.com/photos/luxurious-hotel-salon-with-modern-decor-and-large-windows-q2jfK0Fq6XA
+espace/auth-signup.jpg : Hans - https://unsplash.com/photos/black-and-white-uplight-chandelier-turned-on-near-brown-sofa-sbg3FuIRQcs
+espace/auth-verify.jpg : Fernando Santander - https://unsplash.com/photos/silver-chain-link-necklace-on-brown-wooden-shelf-rNN8leuLnU4
+hero-home.jpg : Felix Borchardt - https://unsplash.com/photos/haussmann-building-facade-in-paris-dRU_orNCBBI
+hero-rooms.jpg : reisetopia - https://unsplash.com/photos/person-lying-on-bed-near-window-pSDe7ePo0Tc
+hero-restaurant.jpg : Amy-Leigh Barnard - https://unsplash.com/photos/table-settings-wcd5veuiC_0
+hero-spa.jpg : Elena Jiang - https://unsplash.com/photos/a-group-of-people-sitting-in-a-train-station-ylIgmbekrUQ
+hero-experiences.jpg : reisetopia - https://unsplash.com/photos/black-flat-screen-tv-on-white-wooden-tv-rack-3n7bxyRYQ24
+hero-events.jpg : Lucas Verbeke - https://unsplash.com/photos/paris-rooftop-with-iconic-landmarks-is-the-view-4gUFF70TigQ
+hero-rooftop.jpg : Roman Akash - https://unsplash.com/photos/apartment-buildings-with-rooftop-gardens-paris-hf8q3YD7AqE
+hero-booking.jpg : reisetopia - https://unsplash.com/photos/brown-and-white-couch-beside-brown-wooden-coffee-table-cbxynt_6Aao
+hero-contact.jpg : The Now Time - https://unsplash.com/photos/a-box-of-macaroons-sitting-on-a-table-next-to-a-vase-of-flowers-QFpK3UtZEWA
+hero-stay.jpg : Vojtech Bruzek - https://unsplash.com/photos/white-bed-linen-with-throw-pillows-Yrxr3bsPdS0
+hero-services.jpg : Alva Paran - https://unsplash.com/photos/white-and-blue-concrete-building-BEpOxDs8nbY
+room3.jpg : Masarath Alkhaili - https://unsplash.com/photos/gray-sofa-chair-beside-brown-wooden-table-3E6Hm6HXMrQ
+room4.jpg : Stéphanie Estournet - https://unsplash.com/photos/white-and-brown-concrete-buildings-during-daytime-Ti8PFTKq77A
+room5.jpg : Isaiah B - https://unsplash.com/photos/city-building-illustration-during-day-time-Fc7hOSm1LhI
+room-executive.jpg : McFollis - https://unsplash.com/photos/elegant-bedroom-featuring-a-large-bed-bench-and-neutral-decor-BFSShtx4g-s
+room-premium.jpg : Aalo Lens - https://unsplash.com/photos/luxurious-bedroom-with-modern-decor-and-large-windows-Xph_EJ-22vE
+room-balcony.jpg : Antonio Araujo - https://unsplash.com/photos/luxurious-hotel-room-with-a-large-bed-and-balcony-view-uZoA9WaygLQ
+room-terrace.jpg : Andreas Andreas Conrad - https://unsplash.com/photos/hotel-bedroom-with-grey-bed-itKZS85p8v0
+room-prestige.jpg : Andrew Lamb - https://unsplash.com/photos/luxurious-bedroom-with-a-four-poster-bed-and-ornate-wallpaper-Iko_wUSGExA
+room-junior.jpg : reisetopia - https://unsplash.com/photos/black-flat-screen-tv-on-white-wooden-tv-rack-3n7bxyRYQ24
+room-aurel.jpg : reisetopia - https://unsplash.com/photos/person-lying-on-bed-near-window-pSDe7ePo0Tc
+images/v4/hero-attached-eiffel.png : fournie par l’utilisateur, copie locale non modifiée
+images/v4/hero-attached-salon.png : fournie par l’utilisateur, copie locale non modifiée
+images/espace/auth-login-paris-salon.jpg : Aalo Lens - https://unsplash.com/photos/modern-hotel-salon-with-sleek-reception-desk-and-seating-Accg0bUgp7k
+images/espace/auth-signup-paris-room.jpg : Isaiah B - https://unsplash.com/photos/city-building-illustration-during-day-time-Fc7hOSm1LhI
+images/v4/home-salon.jpg : Aalo Lens - https://unsplash.com/photos/modern-lounge-area-with-contemporary-furniture-and-large-windows-yGEohCLnrl0
+images/v4/home-restaurant.jpg : MAD STUDIO - https://unsplash.com/photos/seafood-platter-and-cocktails-on-table-snWQU7ylDuU
+images/v4/home-spa.jpg : Antonio Araujo - https://unsplash.com/photos/a-large-indoor-swimming-pool-in-a-house-xX0MKVVhHR4
+images/v4/home-laundry.jpg : Mads Leif Hansen - https://unsplash.com/photos/stack-of-clean-white-towels-on-a-surface-qPNgpYUCW0c

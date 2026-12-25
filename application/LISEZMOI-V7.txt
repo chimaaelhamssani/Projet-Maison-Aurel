@@ -1,0 +1,25 @@
+V7 - Espace client : une vraie page par rubrique + photos partout (MAISON AUREL)
+
+1) Copier le contenu de ce zip dans planning-app (remplacer), SAUF public/js/firebase-config.js (non inclus).
+   PowerShell :  Expand-Archive -Path "$HOME\Downloads\espace-v7.zip" -DestinationPath "$HOME\Desktop\planning-app" -Force
+
+2) Photos Unsplash (le .env doit contenir UNSPLASH_ACCESS_KEY) :
+   node scripts/fetch-images.mjs espace1     (13 bandeaux)
+   node scripts/fetch-images.mjs espace2     (statuts, aide, connexion)
+   node scripts/fetch-images.mjs guides      (4 guides de quartier)
+   Unsplash limite le mode démo à 50 appels/heure (2 par photo). Si le script s'arrête, relancer la MÊME commande
+   une heure plus tard : les photos déjà faites sont ignorées (.unsplash-done.json). --force pour tout refaire.
+   En attendant, chaque page affiche déjà une photo du site (aucune image cassée). Crédits : CREDITS-PHOTOS.txt.
+
+3) Pages de l'espace client (chaque entrée du menu = un fichier) :
+   account.html (aperçu) · reservations.html · favoris.html · fidelite.html · releve.html · chambres-disponibles.html
+   offres.html (#offre-xxx) · guides.html (#guide-xxx, public, sans compte) · preferences.html · remarques.html
+   informations.html · parametres.html · aide.html
+   Les anciennes adresses (account.html#favoris...) redirigent vers la bonne page.
+
+4) Textes à modifier : public/js/espace-content.js (menu, accroches, FAQ, avantages des statuts) et public/js/data.js (offres, guides).
+   Les avantages Argent / Or (TIER_INFO) sont des exemples : à valider ou changer.
+
+5) SÉCURITÉ : serviceAccountKey.json (clé administrateur Firebase) ne doit jamais être envoyé ni publié.
+   Il est maintenant dans .gitignore. Si le fichier a déjà été partagé, générez-en un nouveau dans Firebase Console
+   > Paramètres du projet > Comptes de service, puis supprimez l'ancien.

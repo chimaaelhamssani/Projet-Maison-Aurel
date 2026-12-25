@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Réserver un soin – MAISON AUREL</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600&family=Jost:wght@400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body data-page="booking-spa">
+<main>
+  <section class="pagehead"><div class="wrap">
+    <p class="eyebrow">Spa &amp; Bien-être</p>
+    <h1>Réserver un soin</h1>
+    <p id="spa-booking-service" class="muted">Chargement du soin sélectionné…</p>
+  </div></section>
+  <section class="sec-t"><div class="wrap">
+    <form id="spa-booking-form" class="booking-grid">
+      <label>Date<input type="date" name="date" required></label>
+      <label>Créneau disponible<select name="heure" required disabled><option value="">Choisissez d’abord une date</option></select></label>
+      <label>Nombre de personnes<input type="number" name="persons" min="1" max="12" value="1" required></label>
+      <label>Séjour en cours<select name="stay" required></select></label>
+      <div class="full"><button class="btn" type="submit">Confirmer la demande</button></div>
+    </form>
+    <p id="spa-booking-status" class="status booking-status" role="status" aria-live="polite"></p>
+  </div></section>
+</main>
+<script type="module" src="js/app.js"></script>
+<script type="module" src="js/booking-spa.js"></script>
+</body>
+</html>

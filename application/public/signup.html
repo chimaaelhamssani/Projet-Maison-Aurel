@@ -1,0 +1,25 @@
+<!doctype html><html lang="fr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Créer un compte – MAISON AUREL</title><meta name="robots" content="noindex">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600&family=Jost:wght@400;500&display=swap" rel="stylesheet"><link rel="stylesheet" href="style.css"><link rel="stylesheet" href="espace.css"></head>
+<body data-page="signup"><main><section class="auth split"><figure class="auth-visual"><img src="images/espace/auth-signup-paris-room.jpg" alt="Chambre lumineuse avec vue sur Paris" onerror="this.onerror=null;this.src='images/salon-maison.jpg'"></figure><div class="auth-box">
+<ol class="steps" aria-label="Étapes"><li aria-current="step">Votre compte</li><li>Faisons connaissance</li><li>Vérification</li></ol>
+<form id="sf" class="stack" novalidate>
+<div id="s1"><h1>Créer un compte</h1><p class="muted">Gratuit, en deux minutes. Un code à 6 chiffres sera envoyé à votre adresse pour la confirmer.</p>
+<label>E-mail<input type="email" name="email" autocomplete="email" required></label>
+<label>Mot de passe<input type="password" name="password" minlength="8" autocomplete="new-password" required><small>8 caractères minimum, avec au moins un chiffre.</small></label>
+<label>Confirmer le mot de passe<input type="password" name="password2" autocomplete="new-password" required></label>
+<button class="btn" type="button" id="next">Continuer</button></div>
+<div id="s2" hidden><h1>Faisons connaissance</h1>
+<fieldset class="civ"><legend>Civilité</legend><label><input type="radio" name="civ" value="Mme" required> Madame</label><label><input type="radio" name="civ" value="M."> Monsieur</label><label><input type="radio" name="civ" value="Autre"> Autre</label></fieldset>
+<label>Prénom<input name="first" autocomplete="given-name" required></label>
+<label>Nom<input name="last" autocomplete="family-name" required></label>
+<label>Pays de résidence<select name="country" autocomplete="country-name" required></select></label>
+<label>Téléphone<input type="tel" name="phone" autocomplete="tel" required></label>
+<label class="chk"><input type="checkbox" name="cgu" required><span>En confirmant votre inscription, vous acceptez les <a href="cgv.html#programme">conditions générales</a> du programme Cercle Aurel et vous devenez membre du programme de fidélité de MAISON AUREL.</span></label>
+<label class="chk"><input type="checkbox" name="news"><span>Je souhaite recevoir les offres et actualités de la maison (facultatif).</span></label>
+<div class="bar2"><button class="btn ghost" type="button" id="back">Retour</button><button class="btn" type="submit" id="go">Confirmer</button></div>
+<p class="legal">Les données recueillies sont traitées par MAISON AUREL pour gérer vos réservations et séjours, mieux vous connaître, améliorer nos services et, si vous l'acceptez, vous adresser nos offres. Elles sont destinées à MAISON AUREL et à ses prestataires. Vous pouvez à tout moment demander l'accès à vos données, leur rectification ou leur effacement, ou vous opposer à leur traitement depuis la page <a href="confidentialite.html">Confidentialité</a>.</p></div>
+<div class="status" id="status" role="status"></div></form>
+<p class="alt">Déjà membre ? <a href="login.html">Se connecter</a></p>
+</div></section></main>
+<script type="module" src="js/app.js"></script><script type="module" src="js/espace-api.js"></script></body></html>

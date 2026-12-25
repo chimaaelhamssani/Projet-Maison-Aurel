@@ -1,0 +1,15 @@
+<!doctype html><html lang="fr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Vérification de l'e-mail – MAISON AUREL</title><meta name="robots" content="noindex">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600&family=Jost:wght@400;500&display=swap" rel="stylesheet"><link rel="stylesheet" href="style.css"><link rel="stylesheet" href="espace.css"></head>
+<body data-page="verify"><main><section class="auth split"><figure class="auth-visual"><img src="images/espace/auth-verify.jpg" alt="" onerror="this.onerror=null;this.src='images/salon-maison.jpg'"></figure><div class="auth-box center">
+<ol class="steps" aria-label="Étapes"><li>Votre compte</li><li>Faisons connaissance</li><li aria-current="step">Vérification</li></ol>
+<h1>Vérifiez votre adresse e-mail</h1>
+<p id="verify-copy">Confirmez l'adresse e-mail<br><strong id="mail">votre adresse</strong></p>
+<p class="muted" id="delivery-note">Saisissez le code reçu ou demandez un nouvel envoi.</p>
+<form id="vf" class="stack" novalidate><label>Code de vérification<input name="code" inputmode="numeric" autocomplete="one-time-code" maxlength="6" pattern="[0-9]{6}" required></label>
+<button class="btn" type="submit">Vérifier</button>
+<button class="btn ghost" id="resend" type="button">Renvoyer le code</button>
+<a class="link" href="login.html">Retour à la connexion</a>
+<div class="status" id="status" role="status"></div></form>
+</div></section></main>
+<script type="module" src="js/app.js"></script><script type="module" src="js/espace-api.js"></script></body></html>

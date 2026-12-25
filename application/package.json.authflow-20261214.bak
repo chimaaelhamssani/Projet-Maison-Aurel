@@ -1,0 +1,7 @@
+{
+  "name": "maison-aurel",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": { "start": "node server.js" },
+  "dependencies": { "firebase-admin": "^12.7.0" }
+}

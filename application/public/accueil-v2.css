@@ -1,0 +1,123 @@
+/* ============================================================
+   accueil-v2.css — styles propres à la page v2 uniquement.
+   index.html, style.css et app.js ne sont pas modifiés.
+   ============================================================ */
+
+/* Hero v2 : photo de fond pleine hauteur, voile sombre, contenu centré */
+.acc2-hero{position:relative;min-height:78svh;display:flex;align-items:center;justify-content:center;text-align:center;color:#fff;background:#222}
+.acc2-hero img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;z-index:0}
+.acc2-hero::before{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(0,0,0,.6),rgba(0,0,0,.45)55%,rgba(0,0,0,.65)100%);z-index:1}
+.acc2-hero .wrap{position:relative;z-index:2;width:min(1080px,92%);padding:1rem}
+.acc2-hero h1{font:600 clamp(2rem,7vw,3.6rem)/1.15 var(--serif);color:#fff;margin:0 0 .9rem;max-width:60ch;margin-left:auto;margin-right:auto}
+.acc2-hero p{font:500 1.2rem/1.6 var(--sans);color:#fff;max-width:64ch;margin:0 auto 1.6rem}
+.acc2-hero form.bookbar{background:#fff;color:#111;padding:1rem 1.2rem;border-radius:10px;max-width:760px;margin:0 auto}
+
+/* Sélecteur de langue */
+.lang-picker{position:relative;display:inline-block;margin-right:1rem}
+.lang-btn{background:transparent;border:1px solid rgba(255,255,255,.5);color:#fff;padding:.35rem .8rem;border-radius:4px;font:500 .9rem var(--sans);cursor:pointer}
+.lang-btn:hover{border-color:#fff}
+#lang-list{position:absolute;top:100%;left:0;right:0;background:#fff;color:#111;border-radius:6px;box-shadow:0 4px 12px rgba(0,0,0,.15);padding:.4rem 0;min-width:60px;z-index:10}
+#lang-list[role=listbox]{max-height:180px;overflow-y:auto}
+#lang-list li{padding:.45rem 1rem;font:500 .9rem var(--sans);cursor:pointer}
+#lang-list li:hover{background:#f3f1ed}
+#lang-list li[aria-selected="true"]{font-weight:600;color:var(--p,#8a6d3b)}
+
+/* Titre de section v2 */
+.acc2-sec-head{text-align:center;margin-bottom:clamp(2rem,4vw,3rem)}
+.acc2-sec-head .eyebrow{font:500 .8rem var(--sans);letter-spacing:.22em;text-transform:uppercase;color:var(--g);margin-bottom:.5rem}
+.acc2-sec-head h2{font:500 clamp(1.7rem,3vw,2.4rem) var(--serif);margin:0}
+.acc2-sec-head p{max-width:56ch;margin:.7rem auto 0;color:var(--g)}
+
+/* Intro : texte + image côte à côte */
+.acc2-intro{display:grid;grid-template-columns:1fr 1fr;gap:clamp(2rem,5vw,5rem);align-items:center}
+.acc2-intro img{width:100%;height:420px;object-fit:cover;background:var(--l);border-radius:8px}
+
+/* 3 cartes chambres */
+.acc2-rooms{display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));gap:2rem;margin-top:1rem}
+.acc2-room{display:flex;flex-direction:column;gap:.5rem}
+.acc2-room img{width:100%;height:200px;object-fit:cover;background:var(--l);border-radius:8px}
+.acc2-room .etiquette{font:500 .78rem var(--sans);letter-spacing:.2em;text-transform:uppercase;color:var(--g)}
+.acc2-room h3{font:500 1.5rem var(--serif);margin:.1rem 0 .4rem}
+.acc2-room h3 a{color:inherit;text-decoration:none}
+.acc2-room h3 a:hover{text-decoration:underline}
+.acc2-room .decouvrir{color:inherit;text-decoration:underline;text-underline-offset:4px;font:500 .9rem var(--sans);margin-top:.4rem;display:inline-block}
+.acc2-room .decouvrir:hover{text-decoration-thickness:2px}
+
+/* Section texte + image (zigzag) — hauteur max 520px pour l'image */
+.acc2-feature{display:grid;grid-template-columns:1fr 1fr;gap:clamp(2rem,5vw,5rem);align-items:center}
+.acc2-feature img{width:100%;height:420px;max-height:520px;object-fit:cover;background:var(--l);border-radius:8px}
+.acc2-feature.rev{grid-template-columns:1fr 1fr}
+.acc2-feature.rev .wrap{display:grid;grid-template-columns:1fr 1fr;gap:clamp(2rem,5vw,5rem);align-items:center}
+.acc2-feature.rev > img{order:1}
+.acc2-feature.rev > div{order:2}
+.acc2-feature > div{order:1}
+.acc2-feature > img{order:2}
+.acc2-feature h2{margin-bottom:1rem}
+.acc2-feature p{max-width:none;margin-top:1rem}
+.acc2-feature .decouvrir{margin-top:1.4rem;color:inherit;text-decoration:underline;text-underline-offset:4px;font:500 .9rem var(--sans);display:inline-block}
+.acc2-feature .decouvrir:hover{text-decoration-thickness:2px}
+
+/* Agenda : 3 cartes en ligne */
+.acc2-agenda{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:2rem;margin-top:1rem}
+.acc2-event{display:flex;flex-direction:column;gap:.75rem;border:1px solid #e8e5df;border-radius:8px;padding:1.2rem;background:#fff}
+.acc2-event time{font:600 .85rem var(--sans);letter-spacing:.1em;text-transform:uppercase;color:var(--p,#8a6d3b)}
+.acc2-event h3{font:500 1.4rem var(--serif);margin:0}
+.acc2-event p{font:500 .95rem/1.5 var(--sans);color:#444;margin:0}
+.acc2-event .btn{font:500 .85rem var(--sans);letter-spacing:.18em;text-transform:uppercase;padding:.8rem 1.4rem;text-align:center;display:inline-block;max-width:fit-content}
+
+/* Paris autour de la maison : grille 4 cartes */
+.acc2-paris-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:2rem;margin-top:1rem}
+.acc2-place{display:flex;flex-direction:column;gap:.75rem;border:1px solid #e8e5df;border-radius:8px;overflow:hidden;background:#fff;text-decoration:none;color:inherit}
+.acc2-place-img{width:100%;height:200px;background-size:cover;background-position:center;background-color:var(--l)}
+.acc2-place h3{font:500 1.3rem var(--serif);margin:.5rem 1rem 0}
+.acc2-place p{font:500 .9rem var(--sans);color:#444;margin:0 1rem 1rem}
+
+/* CTA centré */
+.acc2-cta{text-align:center;margin-top:clamp(3rem,6vw,5rem)}
+.acc2-cta h2{font:500 clamp(1.7rem,3vw,2.4rem) var(--serif);margin-bottom:1rem}
+.acc2-cta p{font:500 1.1rem/1.6 var(--sans);color:#444;max-width:60ch;margin:0 auto 1.6rem}
+.acc2-cta-actions{display:flex;gap:1rem;justify-content:center}
+.acc2-cta .btn{font:500 .9rem var(--sans);letter-spacing:.18em;text-transform:uppercase;padding:1rem 2rem}
+.acc2-cta .btn.light{background:#f3f1ed;color:#111}
+
+/* FAQ */
+.acc2-faq-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:1.5rem;margin-top:1rem}
+.acc2-faq-grid details{border:1px solid #e8e5df;border-radius:8px;padding:1.2rem;background:#fff}
+.acc2-faq-grid summary{font:600 1.1rem var(--sans);cursor:pointer;outline:none;list-style:none}
+.acc2-faq-grid summary::-webkit-details-marker{display:none}
+.acc2-faq-grid p{font:500 .95rem/1.5 var(--sans);color:#444;margin-top:.7rem}
+
+/* Pied de page v2 : credits photos simplifiés */
+.acc2-credits{background:#f3f1ed;color:var(--k);padding:clamp(2.5rem,5vw,4rem) 0}
+.acc2-credits .wide{width:min(1180px,100% - 2.5rem);margin-inline:auto}
+.acc2-credits h4{font:500 1.15rem var(--sans);margin-bottom:1rem}
+.acc2-credits .ft-cols{display:flex;gap:3rem;flex-wrap:wrap}
+.acc2-credits a{color:#222;text-decoration:none}
+.acc2-credits a:hover{text-decoration:underline}
+.acc2-credits .muted{color:#666;font-size:.9rem}
+.acc2-credits .ft-tel a{color:inherit}
+.acc2-credits .btn{font:500 .85rem var(--sans);letter-spacing:.18em;text-transform:uppercase;padding:.8rem 1.4rem}
+
+/* Responsive */
+@media(max-width:760px){
+  .acc2-hero{min-height:70svh}
+  .acc2-intro,.acc2-feature,.acc2-feature.rev,.acc2-feature.rev .wrap{grid-template-columns:1fr}
+  .acc2-feature.rev > img,.acc2-feature > img{order:1;height:300px}
+  .acc2-intro img,.acc2-feature img{height:300px}
+  .acc2-rooms{grid-template-columns:1fr}
+  .acc2-agenda{grid-template-columns:1fr}
+  .acc2-paris-grid{grid-template-columns:1fr}
+  .acc2-faq-grid{grid-template-columns:1fr}
+  .acc2-cta-actions{flex-direction:column;align-items:center}
+  .acc2-credits .ft-cols{flex-direction:column;gap:2rem}
+  .lang-picker{display:none}
+  .hright{gap:.5rem}
+  .rbtn{padding:.65rem .9rem}
+  header.top nav.main#menu-v2.open{display:flex;flex-direction:column;align-items:center;gap:.8rem;padding:1.2rem}
+}
+
+@media(prefers-reduced-motion:reduce){.acc2-hero img,.acc2-room img,.acc2-feature img{animation:none!important;transition:none!important}}
+
+[dir="rtl"] .acc2-hero h1,[dir="rtl"] .acc2-hero p,[dir="rtl"] .acc2-cta h2,[dir="rtl"] .acc2-cta p{text-align:right}
+[dir="rtl"] .acc2-feature.rev{grid-template-columns:1fr 1fr}
+[dir="rtl"] .lang-picker{margin-right:0;margin-left:1rem}

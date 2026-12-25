@@ -1,0 +1,264 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Spa &amp; Bien-être – MAISON AUREL</title>
+  <meta name="description" content="Découvrez les prestations spa répertoriées par MAISON AUREL et suivez vos demandes depuis votre espace client.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600&family=Jost:wght@400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+    <style>
+      body[data-page="spa"] *{box-sizing:border-box}
+      html,body[data-page="spa"]{max-width:100%;overflow-x:hidden}
+      body[data-page="spa"]{background:#fff;color:#2b2a27}
+      body[data-page="spa"] main{overflow:hidden}
+      .spa-redesign{--accent:#a8895b;--sand:#faf6f1;--ink:#2b2a27}
+      .spa-redesign section{margin:0}
+      .spa-container{width:min(86%,1500px);margin-inline:auto}
+      .spa-section-space{margin-bottom:clamp(64px,8vw,130px)}
+      .spa-redesign h1,.spa-redesign h2,.spa-redesign h3{font-family:"Cormorant Garamond",serif;font-weight:300}
+      .spa-redesign h1{font-size:clamp(44px,5vw,76px);line-height:.95}
+      .spa-redesign h2{font-size:clamp(34px,3.5vw,58px);line-height:1}
+      .spa-redesign p,.spa-redesign li{font-size:17px;line-height:1.75}
+      .spa-redesign a{color:inherit}
+      .spa-gold-rule{width:210px;height:1px;background:var(--accent);margin:22px auto 28px}
+      .spa-underlined{text-decoration:underline;text-underline-offset:6px;text-decoration-thickness:1px}
+      .spa-underlined .chevron{display:inline-block;margin-left:.35em;text-decoration:none}
+      .spa-intro-redesign{text-align:center;padding-top:clamp(64px,8vw,130px);margin-bottom:clamp(64px,8vw,130px)}
+      .spa-intro-redesign p{max-width:800px;margin:0 auto 28px}
+      .spa-hero-wide{height:650px}
+      .spa-hero-wide img,.spa-split-image img,.spa-pool-column img,.spa-contact-image img,.spa-card-carousel img,.spa-cards-three img,.spa-gift-image img{width:100%;height:100%;object-fit:cover;object-position:center}
+      .spa-split{display:grid;grid-template-columns:1fr 1fr;gap:8%;align-items:center}
+      .spa-split-copy{max-width:530px}
+      .spa-split-image{height:620px}
+      .spa-cards-three{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}
+      .spa-cards-three article{text-align:center}
+      .spa-cards-three img{height:390px;margin-bottom:24px}
+      .spa-cards-three h3{font-family:"Cormorant Garamond",serif;font-weight:300;font-size:30px;letter-spacing:.05em;margin:0 0 12px}
+      .spa-cards-three p{max-width:380px;margin:auto}
+      .spa-pool-grid{display:grid;grid-template-columns:.72fr 1.28fr;gap:30px;align-items:end}
+      .spa-pool-small{align-self:start}
+      .spa-pool-small img{height:330px;margin-bottom:35px}
+      .spa-pool-small h2{margin:0 0 18px}
+      .spa-pool-large img{height:650px}
+      .spa-gift{position:relative;height:640px}
+      .spa-gift-image{height:100%}
+      .spa-gift-panel{position:absolute;left:50%;top:50%;width:min(570px,70%);transform:translate(-50%,-50%);background:#fff;text-align:center;padding:55px 50px}
+      .spa-gift-panel h2{margin:0 0 20px}
+      .spa-gift-panel p{margin:0}
+      .spa-card-section{background:var(--sand);padding:clamp(64px,8vw,130px) 0}
+      .spa-card-carousel-wrap{position:relative}
+      .spa-card-carousel{display:flex;gap:16px;overflow-x:auto;scroll-snap-type:x mandatory;scrollbar-width:none}
+      .spa-card-carousel::-webkit-scrollbar{display:none}
+      .spa-carousel-card{position:relative;flex:0 0 calc((100% - 48px)/4);aspect-ratio:3/4;overflow:hidden;scroll-snap-align:start}
+      .spa-carousel-card::after{content:"";position:absolute;inset:45% 0 0;background:linear-gradient(transparent,rgba(0,0,0,.78))}
+      .spa-carousel-card h3{position:absolute;z-index:1;left:24px;right:24px;bottom:20px;color:#fff;text-align:center;font-size:30px;line-height:1.05;margin:0}
+      .spa-api-status{width:100%;text-align:center;color:#2b2a27}
+      #spa-api-services{width:min(1200px,100%);margin-inline:auto}
+      .spa-api-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:16px;width:100%}
+      .spa-api-card{position:relative;height:430px;overflow:hidden;background:#ddd}
+      .spa-api-card img{width:100%;height:100%;object-fit:cover;object-position:center}
+      .spa-api-card::after{content:"";position:absolute;inset:35% 0 0;background:linear-gradient(transparent,rgba(0,0,0,.82))}
+      .spa-api-copy{position:absolute;z-index:1;left:20px;right:20px;bottom:18px;color:#fff}
+      .spa-api-category{display:block;font-size:11px!important;line-height:1.2!important;text-transform:uppercase;letter-spacing:.16em;margin-bottom:7px}
+      .spa-api-copy h3{color:#fff;font-size:22px!important;margin:0 0 8px}
+      .spa-api-copy p{font-size:14px!important;line-height:1.45!important;margin:3px 0}
+      .spa-carousel-arrow{position:absolute;z-index:2;top:50%;width:48px;height:48px;border:0;border-radius:50%;background:#111;color:#fff;transform:translateY(-50%);cursor:pointer}
+      .spa-carousel-prev{left:-24px}.spa-carousel-next{right:-24px}
+      .spa-contact-grid{display:grid;grid-template-columns:1fr 1fr;gap:8%;align-items:center}
+      .spa-contact-image{height:580px}
+      .spa-contact-copy{max-width:530px}
+      .spa-contact-copy .spa-gold-rule{margin:20px 0 28px}
+      .spa-contact-copy a{display:block;text-decoration:none;margin:5px 0}
+      .spa-practical{text-align:center;margin-top:clamp(64px,8vw,130px);margin-bottom:clamp(64px,8vw,130px)}
+      .spa-practical .eyebrow{color:var(--accent)}
+      .spa-practical h2{margin:12px auto 18px}
+      .spa-practical p{max-width:800px;margin:auto}
+      @media(max-width:900px){
+        .spa-container{width:min(90%,1500px)}
+        .spa-split,.spa-cards-three,.spa-pool-grid,.spa-contact-grid{grid-template-columns:1fr}
+        .spa-split-image,.spa-contact-image{height:500px}
+        .spa-pool-large img{height:500px}
+        .spa-carousel-card{flex-basis:calc((100% - 16px)/2)}
+        .spa-cards-three img{height:460px}
+        .spa-api-grid{grid-template-columns:repeat(2,minmax(0,1fr))}
+      }
+      @media(max-width:620px){
+        .spa-container{width:90%}
+        body[data-page="spa"] .top .hright{transform:translateX(-17px)}
+        .spa-hero-wide{height:480px}
+        .spa-split-image,.spa-contact-image{height:420px}
+        .spa-pool-large img{height:420px}
+        .spa-gift{height:520px}
+        .spa-gift-panel{width:82%;padding:38px 24px}
+        .spa-carousel-card{flex-basis:100%}
+        .spa-carousel-prev{left:-12px}.spa-carousel-next{right:-12px}
+        .spa-api-grid{grid-template-columns:1fr}
+      }
+    </style>
+    <style>
+      .spa-api-card{cursor:pointer}
+      .spa-modal{width:min(760px,92vw);border:0;padding:0;color:#2b2a27}
+      .spa-modal::backdrop{background:rgba(0,0,0,.72)}
+      .spa-modal-inner{display:grid;grid-template-columns:43% 57%;min-height:520px}
+      .spa-modal-inner>img{width:100%;height:100%;object-fit:cover}
+      .spa-modal-content{padding:36px;position:relative}
+      .spa-modal-close{position:absolute;right:18px;top:14px;border:0;background:transparent;font-size:24px;cursor:pointer}
+      .spa-modal-content h2{font-size:38px!important;margin:20px 0 12px}
+      .spa-modal-content p{font-size:16px!important}
+      .spa-modal-content label{display:grid;gap:6px;margin-top:14px;font-size:14px}
+      .spa-modal-content input,.spa-modal-content select{height:42px;border:1px solid #cfc7bc;background:#fff;padding:0 10px}
+      .spa-modal-reserve{margin-top:18px;width:100%;border:1px solid #a8895b;background:transparent;padding:12px;text-transform:uppercase;letter-spacing:.12em;cursor:pointer}
+      .spa-modal-auth{margin-top:16px;padding:16px;border:1px solid #d8c7ab;background:#faf6f1}
+      .spa-modal-auth[hidden]{display:none}
+      .spa-modal-auth p{margin:0 0 12px;font-size:14px!important;line-height:1.5}
+      .spa-modal-auth-actions{display:flex;flex-wrap:wrap;gap:8px}
+      .spa-modal-auth-actions a{flex:1 1 140px;display:inline-flex;justify-content:center;align-items:center;min-height:42px;padding:10px 12px;border:1px solid #a8895b;background:#fff;text-decoration:none;text-transform:uppercase;letter-spacing:.08em;font-size:12px;text-align:center}
+      .spa-modal-auth-actions a:first-child{background:#a8895b;color:#fff}
+      .spa-modal-status{min-height:24px;font-size:14px!important}
+      .spa-modal-summary{margin-top:14px;padding:12px 14px;border:1px solid #d8c7ab;background:#faf6f1;font-size:14px!important;line-height:1.6}
+      .spa-modal-summary:empty{display:none}
+      @media(max-width:620px){.spa-modal-inner{grid-template-columns:1fr}.spa-modal-inner>img{height:260px}.spa-modal-content{padding:28px 22px}.spa-modal-auth-actions{flex-direction:column}.spa-modal-auth-actions a{flex-basis:auto}}
+    </style>
+</head>
+<body data-page="spa">
+  <main class="spa-redesign">
+    <section class="spa-intro-redesign spa-container">
+      <h1>Spa &amp; Bien-être</h1>
+      <div class="spa-gold-rule"></div>
+      <p>Au cœur de Maison Aurel, notre spa est une parenthèse de calme à Paris. Gestes experts, matières douces et lumière apaisante composent un moment entièrement pensé pour vous.</p>
+      <a class="spa-underlined" href="#carte-soins">DÉCOUVRIR LA CARTE DES SOINS <span class="chevron">›</span></a>
+    </section>
+
+    <section class="spa-container spa-section-space spa-hero-wide">
+      <img src="https://images.pexels.com/photos/35355283/pexels-photo-35355283.jpeg?auto=compress&amp;cs=tinysrgb&amp;w=1600" alt="Espace spa de Maison Aurel" loading="eager">
+    </section>
+
+    <section class="spa-container spa-section-space spa-split">
+      <div class="spa-split-copy">
+        <h2>Le Spa Maison Aurel</h2>
+        <p>Nos cabines offrent un cadre intime où le temps ralentit. Avant chaque soin, nos praticiens écoutent vos envies et adaptent leurs gestes.</p>
+      </div>
+      <div class="spa-split-image"><img src="https://images.pexels.com/photos/11774389/pexels-photo-11774389.jpeg?auto=compress&amp;cs=tinysrgb&amp;w=1600" alt="Cabine de soin du Spa Maison Aurel" loading="lazy"></div>
+    </section>
+
+    <section class="spa-container spa-section-space spa-cards-three">
+      <article>
+        <img src="https://images.pexels.com/photos/3985323/pexels-photo-3985323.jpeg?auto=compress&amp;cs=tinysrgb&amp;w=1200" alt="Soin du visage" loading="lazy">
+        <h3>SOINS DU VISAGE</h3>
+        <p>Nettoyage, hydratation et modelage pour révéler l'éclat naturel de la peau.</p>
+      </article>
+      <article>
+        <img src="https://images.pexels.com/photos/35495081/pexels-photo-35495081.jpeg?auto=compress&amp;cs=tinysrgb&amp;w=1200" alt="Massage" loading="lazy">
+        <h3>MASSAGES</h3>
+        <p>Des pressions douces ou toniques pour relâcher les tensions du corps.</p>
+      </article>
+      <article>
+        <img src="https://images.pexels.com/photos/35546242/pexels-photo-35546242.jpeg?auto=compress&amp;cs=tinysrgb&amp;w=1200" alt="Rituels en duo" loading="lazy">
+        <h3>RITUELS EN DUO</h3>
+        <p>Un moment à partager, côte à côte, dans une atmosphère feutrée.</p>
+      </article>
+    </section>
+
+    <section class="spa-container spa-section-space spa-split">
+      <div class="spa-split-copy">
+        <h2>Les dimanches bien-être</h2>
+        <p>Prolongez le week-end avec une pause dédiée à la détente : respiration, étirements doux et soin au choix.</p>
+      </div>
+      <div class="spa-split-image"><img src="https://images.pexels.com/photos/35884502/pexels-photo-35884502.jpeg?auto=compress&amp;cs=tinysrgb&amp;w=1600" alt="Dimanche bien-être au spa" loading="lazy"></div>
+    </section>
+
+    <section class="spa-container spa-section-space spa-pool-grid">
+      <div class="spa-pool-small">
+        <img src="https://images.pexels.com/photos/35355283/pexels-photo-35355283.jpeg?auto=compress&amp;cs=tinysrgb&amp;w=900" alt="Piscine intérieure de Maison Aurel" loading="lazy">
+        <h2>La piscine intérieure</h2>
+        <p>Baignée de lumière, notre piscine invite à nager tranquillement ou à se laisser porter.</p>
+        <p>Réservée aux hôtes de la maison, elle offre un refuge discret après une journée dans Paris.</p>
+      </div>
+      <div class="spa-pool-large"><img src="https://images.pexels.com/photos/7430320/pexels-photo-7430320.jpeg?auto=compress&amp;cs=tinysrgb&amp;w=1600" alt="Bassins et espace piscine" loading="lazy"></div>
+    </section>
+
+    <section class="spa-container spa-section-space spa-gift">
+      <div class="spa-gift-image"><img src="https://images.pexels.com/photos/261041/pexels-photo-261041.jpeg?auto=compress&amp;cs=tinysrgb&amp;w=1600" alt="Moment de sérénité au spa" loading="lazy"></div>
+      <div class="spa-gift-panel">
+        <h2>Offrez un moment de sérénité</h2>
+        <p>Une carte cadeau Maison Aurel, pour un anniversaire, une fête ou simplement pour faire plaisir.</p>
+      </div>
+    </section>
+
+    <section id="carte-soins" class="spa-card-section spa-section-space">
+      <div class="spa-container spa-card-carousel-wrap">
+        <div id="spa-api-services" class="spa-api-status" aria-live="polite">Chargement de la carte des soins…</div>
+      </div>
+      <p class="spa-container" style="font-size:13px;line-height:1.5;margin-top:24px;text-align:center">Crédits images : Pexels — images Spa téléchargées localement depuis les liens Pexels fournis pour ce projet scolaire.</p>
+      <dialog id="spa-service-modal" class="spa-modal">
+        <div class="spa-modal-inner">
+          <img id="spa-modal-image" alt="">
+          <div class="spa-modal-content">
+            <button id="spa-modal-close" class="spa-modal-close" type="button" aria-label="Fermer">×</button>
+            <h2 id="spa-modal-name"></h2>
+            <p id="spa-modal-description"></p>
+            <p id="spa-modal-facts"></p>
+            <label>Date <input id="spa-modal-date" type="date" required></label>
+            <label>Personnes <input id="spa-modal-persons" type="number" min="1" max="12" value="1" required></label>
+            <label>Heure <select id="spa-modal-time" required><option value="">Choisir un créneau</option></select></label>
+            <div id="spa-modal-summary" class="spa-modal-summary" aria-live="polite"></div>
+            <div id="spa-modal-auth" class="spa-modal-auth" hidden>
+              <p>Veuillez créer un compte ou vous connecter pour confirmer votre demande</p>
+              <div class="spa-modal-auth-actions">
+                <a id="spa-auth-signup" href="signup.html?next=spa.html">Créer un compte</a>
+                <a id="spa-auth-login" href="login.html?next=spa.html">Se connecter</a>
+              </div>
+            </div>
+            <p id="spa-modal-status" class="spa-modal-status" role="status"></p>
+            <button id="spa-modal-reserve" class="spa-modal-reserve" type="button">Réserver</button>
+          </div>
+        </div>
+      </dialog>
+    </section>
+
+    <section id="mon-espace" class="spa-container spa-section-space" hidden>
+      <div class="spa-split-copy" style="max-width:none">
+        <p class="eyebrow">Espace client</p>
+        <h2>Mes réservations spa</h2>
+        <div id="spa-my-reservations" aria-live="polite"></div>
+      </div>
+    </section>
+
+    <section class="spa-container spa-section-space spa-contact-grid">
+      <div class="spa-contact-image"><img src="https://images.pexels.com/photos/11774389/pexels-photo-11774389.jpeg?auto=compress&amp;cs=tinysrgb&amp;w=1600" alt="Contact du Spa Maison Aurel" loading="lazy"></div>
+      <div class="spa-contact-copy">
+        <h2>Contact</h2>
+        <div class="spa-gold-rule"></div>
+        <a data-hotel-email href="#"></a>
+        <a data-hotel-phone href="#"></a>
+      </div>
+    </section>
+
+    <section class="spa-container spa-practical">
+      <p class="eyebrow">Informations pratiques</p>
+      <h2>Bienvenue au Spa Maison Aurel</h2>
+      <p>Nous vous conseillons de réserver à l'avance et d'arriver quelques minutes avant votre soin.</p>
+    </section>
+  </main>
+  <script type="module" src="js/spa-services.js"></script>
+  <script>
+    (() => {
+      const setContactLinks = () => {
+        const email = document.querySelector(".spa-contact-copy [data-hotel-email]");
+        const phone = document.querySelector(".spa-contact-copy [data-hotel-phone]");
+        if (email && email.textContent && email.textContent !== "undefined") email.href = `mailto:${email.textContent}`;
+        if (phone && phone.textContent && phone.textContent !== "undefined") phone.href = `tel:${phone.textContent.replace(/[^+\d]/g, "")}`;
+      };
+      window.addEventListener("DOMContentLoaded", () => {
+        setContactLinks();
+        setTimeout(setContactLinks, 500);
+        setTimeout(setContactLinks, 1500);
+      });
+    })();
+  </script>
+<script type="module" src="js/app.js"></script>
+</body>
+</html>

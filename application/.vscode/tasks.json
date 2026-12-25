@@ -1,0 +1,23 @@
+{
+  "version": "2.0.0",
+  "tasks": [
+    {
+      "label": "Telecharger les images Unsplash",
+      "type": "shell",
+      "command": "powershell -NoProfile -ExecutionPolicy Bypass -File .\\telecharger-images-brach.ps1 -AccessKey ${input:unsplashKey}",
+      "problemMatcher": [],
+      "presentation": {
+        "reveal": "always",
+        "panel": "dedicated"
+      }
+    }
+  ],
+  "inputs": [
+    {
+      "id": "unsplashKey",
+      "type": "promptString",
+      "description": "Entrez votre Access Key Unsplash",
+      "password": true
+    }
+  ]
+}

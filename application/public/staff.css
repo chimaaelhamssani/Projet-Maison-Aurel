@@ -1,0 +1,24 @@
+.st-top{display:flex;justify-content:space-between;align-items:center;padding:1rem 2rem;border-bottom:1px solid #e5e0d8;background:#fff}
+.st-top .logo{font-family:"Cormorant Garamond",serif;font-size:1.6rem;letter-spacing:.12em;text-decoration:none;color:inherit}.st-top .logo small{display:block;font:500 .6rem Jost,sans-serif;letter-spacing:.3em;opacity:.6}
+.st-who{display:flex;gap:1rem;align-items:center}
+.st-wrap{max-width:1200px;margin:0 auto;padding:2rem 1.2rem 5rem}
+.st-tabs{display:flex;flex-wrap:wrap;gap:.5rem;margin-bottom:2rem}.st-tabs button{border:1px solid #cfc8bc;background:#fff;padding:.6rem 1.1rem;cursor:pointer;font:inherit}
+.st-tabs .st-tab-link{display:inline-flex;align-items:center;border:1px solid #cfc8bc;background:#fff;padding:.6rem 1.1rem;color:inherit;text-decoration:none;font:inherit}
+.st-tabs .st-tab-link:hover,.st-tabs .st-tab-link:focus-visible{background:#1c1c1c;color:#fff;border-color:#1c1c1c}
+.st-tabs button[aria-current="true"]{background:#1c1c1c;color:#fff;border-color:#1c1c1c}
+.st-wrap table{width:100%;border-collapse:collapse;font-size:.92rem}.st-wrap th,.st-wrap td{padding:.55rem .6rem;border-bottom:1px solid #eee;text-align:left;vertical-align:top}
+.st-wrap th{font-weight:500;background:#faf8f4}.st-scroll{overflow-x:auto}
+.st-cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:1rem;margin-bottom:2rem}
+.st-card{border:1px solid #e5e0d8;padding:1rem 1.2rem;background:#fff}.st-card b{display:block;font:500 1.8rem "Cormorant Garamond",serif}
+.st-bar{background:#eee;height:14px;border-radius:7px;overflow:hidden;min-width:120px}.st-bar i{display:block;height:100%;background:#8a6d3b}
+.st-act button{margin:.15rem .2rem .15rem 0;padding:.3rem .7rem;border:1px solid #1c1c1c;background:#fff;cursor:pointer;font-size:.82rem}
+.st-act button.pri{background:#1c1c1c;color:#fff}
+.st-form{display:flex;flex-wrap:wrap;gap:.8rem;align-items:end;margin:1rem 0 2rem}.st-form label{display:flex;flex-direction:column;gap:.25rem;font-size:.85rem}
+.st-form input,.st-form select,.st-form textarea{padding:.5rem;border:1px solid #cfc8bc;font:inherit}
+.st-wrap h2{margin:2rem 0 .8rem}
+@media(max-width:600px){
+  .st-top{align-items:flex-start;flex-direction:column;gap:.8rem;padding:1rem}
+  .st-who{width:100%;justify-content:space-between;gap:.5rem;font-size:.9rem}
+  .st-wrap{min-width:0;padding:1.5rem .75rem 3rem}
+  .st-scroll{max-width:100%;min-width:0}
+}

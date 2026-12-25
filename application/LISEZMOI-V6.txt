@@ -1,0 +1,19 @@
+V6 - Espace client complet (MAISON AUREL)
+
+COPIER dans planning-app (remplacer), SAUF public/js/firebase-config.js (ne pas l'écraser : il contient votre config).
+
+1) Firebase Console
+   - Authentication > Méthode de connexion : Email/Mot de passe activé.
+   - Authentication > Modèles : mettre le modèle "Vérification de l'adresse e-mail" en français.
+   - Authentication > Paramètres > Domaines autorisés : localhost (+ votre domaine Firebase Hosting).
+   - Firestore > Règles : coller le contenu de firestore.rules puis Publier.
+2) Tester : ouvrir via un serveur (firebase serve ou Live Server), pas en double-clic.
+   Parcours : signup.html (compte) -> "Faisons connaissance" -> e-mail de vérification -> verify.html -> account.html.
+   Sans config Firebase, account.html s'ouvre en MODE DÉMO (données d'exemple).
+3) Photos Unsplash + vidéo du hero :
+   - Copier .env.example en .env et y mettre UNSPLASH_ACCESS_KEY (et PEXELS_API_KEY pour la vidéo).
+   - node scripts/fetch-images.mjs            (tout)   |   node scripts/fetch-images.mjs events   (ou experiences, account, hero)
+   - Les anciennes images sont sauvegardées dans public/images/_avant-unsplash/ ; les crédits sont dans CREDITS-PHOTOS.txt.
+Données à ajouter dans Firestore (par l'hôtel, depuis la console) :
+   - bookings/{id}: status = confirmed | checked_in ; depositPaid / balancePaid = true ; roomNumber = "412"
+   - bookings/{id}/charges/{auto}: { service: "restaurant"|"spa"|"blanchisserie", label, amount, date: "AAAA-MM-JJ" }

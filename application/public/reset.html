@@ -1,0 +1,22 @@
+<!doctype html><html lang="fr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Réinitialiser le mot de passe – MAISON AUREL</title><meta name="robots" content="noindex">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600&family=Jost:wght@400;500&display=swap" rel="stylesheet"><link rel="stylesheet" href="style.css"><link rel="stylesheet" href="espace.css"></head>
+<body data-page="reset"><main><section class="auth split"><figure class="auth-visual"><img src="images/espace/auth-login.jpg" alt="" onerror="this.onerror=null;this.src='images/salon-maison.jpg'"></figure><div class="auth-box">
+<h1>Réinitialiser le mot de passe</h1><p class="muted">Compte concerné : <strong id="reset-email">votre adresse</strong></p><p class="muted" id="reset-delivery-note">Saisissez le code reçu ou demandez un nouvel envoi.</p>
+<form id="reset-form" class="stack" novalidate>
+  <div id="step-verify">
+    <label>Code de vérification à 6 chiffres<input name="code" inputmode="numeric" autocomplete="one-time-code" maxlength="6" required></label>
+    <button class="btn" id="verify-code" type="button">Vérifier le code</button>
+    <button class="btn ghost" id="resend-code" type="button">Je n'ai pas reçu le code</button>
+  </div>
+  <div id="step-password" hidden>
+    <label>Nouveau mot de passe<input type="password" name="password" minlength="8" autocomplete="new-password" required><small>8 caractères minimum, dont un chiffre.</small></label>
+    <label>Confirmer le nouveau mot de passe<input type="password" name="password2" autocomplete="new-password" required></label>
+    <button class="btn" id="reset-submit" type="button">Modifier mon mot de passe</button>
+  </div>
+</form>
+<div class="status" id="status" role="status"></div>
+<p class="alt"><a href="login.html">Retour à la connexion</a></p>
+<p class="alt" id="reset-success" hidden><a class="btn" href="login.html">Se connecter</a></p>
+</div></section></main>
+<script type="module" src="js/app.js"></script><script type="module" src="js/espace-api.js"></script></body></html>

@@ -1,0 +1,44 @@
+ESPACES EMPLOYÉS – MAISON AUREL (pack additif, aucun fichier existant remplacé)
+
+CONTENU
+  public/espace-pro.html, public/pro.css           coque unique (même design noir/blanc/serif)
+  public/js/pro/roles.json                         SOURCE UNIQUE : rôles, départements, permissions, modules par rôle
+  public/js/pro/pro.js, kpi.js                     modules + KPI calculés depuis Firestore (formules de la spec)
+  backend Spring Boot                               API /api/pro/* et /api/admin/* avec PostgreSQL
+  firestore.pro.rules.txt                          règles additives à coller (NE PAS déployer avant relecture)
+  scripts/create-admin.cjs, scripts/seed-pro.cjs   premier admin + données de démo (demo:true, réexécutable)
+
+INSTALLATION (PowerShell, dans C:\Users\USER\Desktop\planning-app)
+ 0) git add -A ; git commit -m "avant espaces employes"
+ 1) Décompresser le zip par-dessus le projet (il n'écrase rien) :
+      Expand-Archive "$HOME\Downloads\espaces-employes.zip" -DestinationPath . -Force
+ 2) Le serveur Node fait uniquement office de proxy vers Spring Boot ; aucune clé d'un fournisseur externe d'e-mail n'est nécessaire dans Node.
+ 3) Règles : coller firestore.pro.rules.txt dans firestore.rules (avant l'accolade finale du bloc documents),
+    relire avec Copilot/moi, puis :  firebase deploy --only firestore:rules
+    ATTENTION : l'horloge Windows doit être juste, sinon Firebase Admin refuse les jetons.
+ 4) Premier administrateur :
+      node scripts/create-admin.cjs ton-email@exemple.com "Ton Nom"
+    puis « Mot de passe oublié » sur login.html pour choisir le mot de passe.
+ 5) Données de démo (optionnel) :  node scripts/seed-pro.cjs     (comptes demo.<rôle>@maison-aurel.test, mot de passe affiché)
+ 6) node server.js  →  se connecter  →  ouvrir  http://localhost:5000/espace-pro
+    (la page de connexion actuelle redirige vers /account : c'est la zone gelée, on ouvre /espace-pro à la main ;
+     la redirection automatique selon le rôle viendra dans un 2e temps, avec ton accord.)
+
+CE QUI EST FAIT                                   CE QUI RESTE (lots suivants)
+  Admin : créer/bloquer/réactiver/rôle/mot de passe   Cuisine, Maintenance, Sécurité, RH, Achats, IT, Qualité, Événementiel
+  Journal d'audit + historique de connexions          Planning/shifts, notifications, rapports PDF/Excel
+  DG / Opérations / Finance : KPI (occupation,        Tâches, messagerie interne, clôture night audit
+    ADR, RevPAR, annulation) + occupation mensuelle   Statistiques personnelles par employé
+  Réception : check-in/out, note, consommations
+  Agent de réservation : créer/confirmer/annuler (contrôle des chevauchements)
+  Housekeeping : états des chambres physiques
+  Blanchisserie : file + livraison = charge sur le séjour
+  Restaurant/Spa/Conciergerie : suivi des demandes
+Pour ajouter un poste : une entrée dans roles.json (aucune refonte).
+NOTE : physicalRooms utilise les champs number, floor, categoryId, state (sale/propre/inspectée/prête/hors service).
+Si Copilot a utilisé d'autres noms de champs, dis-le-moi et j'aligne pro.js.
+
+PHOTOS (une par rôle + une par page)
+  node scripts/fetch-images-pro.mjs          (18 photos Unsplash, clé UNSPLASH_ACCESS_KEY dans .env, relançable)
+  Fichiers : public/images/pro/role-<rôle>.jpg et mod-<page>.jpg ; crédits ajoutés à CREDITS-PHOTOS.txt.
+  Si une photo manque, un fond de secours (images/hero.jpg, images/salon.jpg) s'affiche : aucune image cassée.

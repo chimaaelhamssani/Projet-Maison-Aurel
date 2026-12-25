@@ -1,0 +1,96 @@
+﻿rules_version = '2';
+service cloud.firestore {
+  match /databases/{database}/documents {
+
+    function signedIn() { return request.auth != null; }
+    // Les donnÃ©es liÃ©es Ã  un compte exigent un e-mail vÃ©rifiÃ© (jeton rafraÃ®chi aprÃ¨s vÃ©rification).
+    function verified() { return signedIn() && request.auth.token.email_verified == true; }
+    function mine() { return verified() && resource.data.userId == request.auth.uid; }
+
+    match /rooms/{id}  { allow read: if true; allow write: if false; }
+    match /offers/{id} { allow read: if true; allow write: if false; }
+
+    // Plages occupÃ©es (sans donnÃ©e personnelle) : permettent de chercher les chambres disponibles.
+    // NB : pour un vrai dÃ©ploiement, ces Ã©critures devraient passer par une Cloud Function.
+    match /busy/{id} {
+      allow read: if true;
+      allow create: if request.resource.data.keys().hasAll(['roomId','arrival','departure','status','bookingId'])
+        && request.resource.data.status == 'active';
+      allow update: if signedIn() && request.resource.data.diff(resource.data).affectedKeys().hasOnly(['arrival','departure','status']);
+      allow delete: if false;
+    }
+
+    match /bookings/{id} {
+      allow create: if request.resource.data.keys().hasAll(['roomId','guestName','email','arrival','departure'])
+        && request.resource.data.status == 'pending' && request.resource.data.guestName.size() < 120
+        && (!('depositPaid' in request.resource.data) || request.resource.data.depositPaid == false)
+        && (!('userId' in request.resource.data) || (verified() && request.resource.data.userId == request.auth.uid));
+      allow read: if mine();
+      // Le client peut modifier dates / personnes / remarques ou annuler, tant que le sÃ©jour n'a pas commencÃ©.
+      allow update: if mine() && resource.data.status in ['pending','confirmed']
+        && request.resource.data.diff(resource.data).affectedKeys().hasOnly(['arrival','departure','nights','guests','total','notes','status'])
+        && request.resource.data.status in [resource.data.status, 'cancelled'];
+      allow delete: if false;
+
+      // Consommations (restaurant, spa, blanchisserie) ajoutÃ©es par l'hÃ´tel : lecture seule pour le client.
+      match /charges/{c} {
+        allow read: if verified() && get(/databases/$(database)/documents/bookings/$(id)).data.userId == request.auth.uid;
+        allow write: if false;
+      }
+    }
+
+    match /users/{uid} {
+      allow read, create, update, delete: if signedIn() && request.auth.uid == uid;
+    }
+
+    match /claims/{id} {
+      allow create: if verified() && request.resource.data.userId == request.auth.uid
+        && request.resource.data.keys().hasAll(['service','message','userId'])
+        && request.resource.data.message.size() < 1500 && request.resource.data.status == 'open';
+      allow read: if mine();
+      allow update, delete: if false;
+    }
+
+    match /messages/{id} {
+      allow create: if request.resource.data.keys().hasAll(['name','email','message']) && request.resource.data.message.size() < 3000;
+      allow read, update, delete: if false;
+    }
+  
+// Ã€ COLLER dans firestore.rules, Ã  l'intÃ©rieur de Â« match /databases/{database}/documents { ... } Â», APRÃˆS les rÃ¨gles existantes.
+// 100 % additif : les rÃ¨gles clients existantes ne sont pas modifiÃ©es (Firestore additionne les Â« allow Â»).
+
+    function staff() {
+      return signedIn() && request.auth.token.role != null
+        && get(/databases/$(database)/documents/employees/$(request.auth.uid)).data.status == 'actif';
+    }
+    function perm(p) { return staff() && p in request.auth.token.perms; }
+
+    match /employees/{uid} {
+      allow read: if staff() && (request.auth.uid == uid || perm('users.manage'));
+      allow write: if false;                      // uniquement via le serveur (firebase-admin)
+    }
+    match /auditLogs/{id}    { allow read: if perm('logs.view'); allow write: if false; }
+    match /loginHistory/{id} { allow read: if perm('logs.view'); allow write: if false; }
+
+    match /bookings/{id} {
+      allow read: if perm('bookings.view');
+      allow create: if perm('bookings.manage');
+      allow update: if perm('bookings.manage') || perm('frontdesk.manage');
+      match /charges/{c} {
+        allow read: if perm('bookings.view') || perm('finance.view');
+        allow create: if (perm('charges.add') || perm('laundry.manage')) && request.resource.data.employeId == request.auth.uid;
+        allow update, delete: if false;
+      }
+    }
+    match /physicalRooms/{id} {
+      allow read: if staff();
+      allow update: if perm('rooms.status') || perm('frontdesk.manage');
+    }
+    match /laundryOrders/{id}  { allow read: if perm('laundry.manage') || perm('requests.manage'); allow update: if perm('laundry.manage'); }
+    match /tableBookings/{id}  { allow read, update: if perm('requests.manage'); }
+    match /spaBookings/{id}    { allow read, update: if perm('requests.manage'); }
+    match /serviceRequests/{id}{ allow read, update: if perm('requests.manage'); }
+
+}
+}
+

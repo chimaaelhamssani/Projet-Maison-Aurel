@@ -1,0 +1,304 @@
+========================================
+FILE: C:\Users\USER\Desktop\planning-app\public\404.html
+========================================
+<!doctype html><html lang="fr"><meta charset="utf-8"><title>Page introuvable</title><body style="font:1.1rem system-ui;padding:4rem"><h1>Page introuvable</h1><p><a href="index.html">Retour Ã  l'accueil</a></p></body></html>
+
+========================================
+FILE: C:\Users\USER\Desktop\planning-app\public\account.html
+========================================
+<!doctype html><html lang="fr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Mon espace â€“ MAISON AUREL</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500&family=Jost:wght@400;500&display=swap" rel="stylesheet"><link rel="stylesheet" href="style.css"></head><body data-page="account"><main><section class="pagehead"><div class="wrap"><h1 id="hello">Mon espace</h1>
+<div class="split" style="grid-template-columns:220px 1fr;align-items:start;margin-top:2.5rem"><nav style="flex-direction:column;align-items:flex-start;gap:.8rem;display:flex">
+<a href="#" data-tab="res" aria-current="true" onclick="return false">Mes rÃ©servations</a><a href="#" data-tab="pro" onclick="return false">Mon profil</a><button class="btn ghost" id="out" type="button">Se dÃ©connecter</button></nav>
+<div><div id="tab-res"><div id="list" class="grid" style="margin-top:0"></div></div><div id="tab-pro" hidden><div id="pro"></div></div></div></div></div></section></main><script type="module" src="js/app.js"></script></body></html>
+========================================
+FILE: C:\Users\USER\Desktop\planning-app\public\booking.html
+========================================
+<!doctype html><html lang="fr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>RÃ©server â€“ MAISON AUREL</title><meta name="description" content="Demandez votre sÃ©jour en ligne.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500&family=Jost:wght@400;500&display=swap" rel="stylesheet"><link rel="stylesheet" href="style.css"></head><body data-page="booking">
+<main><section class="pagehead"><div class="wrap"><h1>RÃ©server un sÃ©jour</h1><p class="muted" style="margin-top:1rem">Tous les champs sont obligatoires, sauf les remarques. Aucun paiement n'est demandÃ© maintenant.</p>
+<form id="bf"><label class="full">Chambre<select name="room" id="room" required></select></label>
+<label>ArrivÃ©e<input type="date" name="arrival" required></label><label>DÃ©part<input type="date" name="departure" required></label>
+<label>Nombre de personnes<input type="number" name="guests" min="1" max="4" value="2" required></label><label>Nom complet<input name="fullname" autocomplete="name" required></label>
+<label>E-mail<input type="email" name="email" autocomplete="email" required></label><label>TÃ©lÃ©phone<input type="tel" name="phone" autocomplete="tel" required></label>
+<label class="full">Remarques (facultatif)<textarea name="notes"></textarea></label><div class="full summary" id="sum" aria-live="polite"></div>
+<div class="full"><button class="btn" type="submit">Envoyer ma demande</button></div><div class="full status" id="status" role="status"></div></form></div></section></main>
+<script type="module" src="js/app.js"></script></body></html>
+
+========================================
+FILE: C:\Users\USER\Desktop\planning-app\public\contact.html
+========================================
+<!doctype html><html lang="fr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Contact â€“ MAISON AUREL</title><meta name="description" content="Contacter l'hÃ´tel.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500&family=Jost:wght@400;500&display=swap" rel="stylesheet"><link rel="stylesheet" href="style.css"></head><body data-page="contact">
+<main><section class="pagehead"><div class="wrap split"><div><h1>Contact</h1><p style="margin-top:1.5rem">12 rue des LumiÃ¨res, 75008 Paris<br>+33 1 00 00 00 00<br>contact@maison-aurel.com</p><p class="muted" style="margin-top:1rem">RÃ©ception ouverte 24 h/24. Table, spa ou Ã©vÃ©nement : prÃ©cisez-le dans votre message.</p></div>
+<form id="cf" style="margin:0"><label class="full">Nom complet<input name="fullname" required></label><label class="full">E-mail<input type="email" name="email" required></label><label class="full">Message<textarea name="message" required></textarea></label>
+<div class="full"><button class="btn" type="submit">Envoyer le message</button></div><div class="full status" id="status" role="status"></div></form></div></section></main>
+<script type="module" src="js/app.js"></script></body></html>
+
+========================================
+FILE: C:\Users\USER\Desktop\planning-app\public\index.html
+========================================
+<!doctype html><html lang="fr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Accueil â€“ MAISON AUREL</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500&family=Jost:wght@400;500&display=swap" rel="stylesheet"><link rel="stylesheet" href="style.css"></head><body data-page="home"><main><section class="hero"><img src="images/hero.jpg" alt=""><div class="wrap"><h1>Une maison pensÃ©e pour ralentir.</h1><p>Chambres calmes, cuisine ouverte, spa et potager sur le toit, au cÅ“ur de la ville.</p><form class="bookbar" action="booking.html"><label>ArrivÃ©e<input type="date" name="arrival" required></label><label>DÃ©part<input type="date" name="departure" required></label><label>Personnes<input type="number" name="guests" min="1" max="4" value="2"></label><button class="btn" type="submit">Voir les chambres</button></form></div></section><section><div class="wrap feature"><img src="images/salon.jpg" alt="Le hall" loading="lazy"><div><h2>Peu de chambres, beaucoup d'attention.</h2><p>MAISON AUREL accueille ses hÃ´tes comme dans une maison de famille : un petit-dÃ©jeuner sans horaire, un bagagiste qui connaÃ®t votre nom, une chambre prÃªte dÃ¨s votre arrivÃ©e.</p><p>Chaque piÃ¨ce est dessinÃ©e en noir, en blanc et en matiÃ¨res brutes : lin, pierre, chÃªne.</p><a class="btn" href="rooms.html">DÃ©couvrir les chambres</a></div></div></section><section class="dark"><div class="wrap"><h2>Chambres et suites</h2><p class="muted" style="margin-top:1rem">De 22 Ã  70 mÂ², chacune avec sa lumiÃ¨re.</p><div class="grid" id="rooms-grid"></div><div class="bar"><a class="btn light" href="rooms.html">Voir toutes les chambres</a></div></div></section><section><div class="wrap feature"><img src="images/restaurant.jpg" alt="Salle du restaurant" loading="lazy"><div><h2>Une cuisine ouverte, une carte courte.</h2><p>Le chef travaille face Ã  la salle. La carte change chaque semaine, selon le marchÃ© et ce que le potager du toit a donnÃ©.</p><p>Au rez-de-chaussÃ©e, le bar et la pÃ¢tisserie ouvrent dÃ¨s le matin.</p><a class="btn" href="restaurant.html">Voir la carte</a></div></div></section><section class=dark><div class="wrap feature rev"><img src="images/spa.jpg" alt="Bassin du spa" loading="lazy"><div><h2>Un spa pour se retirer.</h2><p>Deux bassins intÃ©rieurs, un sauna, un hammam et un jacuzzi. Des soins sur rendez-vous, et des cours de pilates le matin.</p><a class="btn light" href="spa.html">DÃ©couvrir le spa</a></div></div></section><section><div class="wrap feature"><img src="images/rooftop.jpg" alt="Potager du rooftop" loading="lazy"><div><h2>Le toit est un jardin.</h2><p>Herbes, tomates, salades : une partie de la carte pousse trois Ã©tages au-dessus de la salle. Le soir, la terrasse devient un salon Ã  ciel ouvert.</p><a class="btn" href="rooftop.html">DÃ©couvrir le rooftop</a></div></div></section><section class="dark"><div class="wrap"><h2>Questions frÃ©quentes</h2><div style="margin-top:2rem"><details><summary>Ã€ quelle heure puis-je arriver et partir ?</summary><p class="muted">L'arrivÃ©e se fait Ã  partir de 15 h et le dÃ©part avant 12 h. Si votre chambre est prÃªte plus tÃ´t, nous vous l'ouvrons. Sinon, nous gardons vos bagages.</p></details><details><summary>Les animaux sont-ils acceptÃ©s ?</summary><p class="muted">Oui, un animal de petite taille par chambre. Merci de nous prÃ©venir lors de la rÃ©servation.</p></details><details><summary>Y a-t-il un parking ?</summary><p class="muted">Un service de voiturier est disponible sur demande. Le tarif vous est communiquÃ© Ã  la confirmation.</p></details><details><summary>Puis-je annuler ma rÃ©servation ?</summary><p class="muted">Oui, depuis votre espace client, tant que la demande est en attente. Pour une rÃ©servation confirmÃ©e, Ã©crivez-nous.</p></details><details><summary>Le petit-dÃ©jeuner est-il inclus ?</summary><p class="muted">Il est inclus dans les suites. Pour les chambres, il est servi de 7 h Ã  11 h 30 au restaurant.</p></details></div></div></section></main><script type="module" src="js/app.js"></script></body></html>
+========================================
+FILE: C:\Users\USER\Desktop\planning-app\public\login.html
+========================================
+<!doctype html><html lang="fr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Connexion â€“ MAISON AUREL</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500&family=Jost:wght@400;500&display=swap" rel="stylesheet"><link rel="stylesheet" href="style.css"></head><body data-page="login"><main><section class="pagehead"><div class="wrap" style="max-width:520px"><h1>Mon espace</h1><p class="muted" style="margin-top:1rem">Connectez-vous pour suivre vos rÃ©servations.</p>
+<form id="lf" style="grid-template-columns:1fr"><label id="nameRow">Nom complet<input name="fullname" autocomplete="name"></label><label>E-mail<input type="email" name="email" autocomplete="email" required></label>
+<label>Mot de passe<input type="password" name="password" minlength="6" autocomplete="current-password" required></label>
+<div class="bar" style="margin:0"><button class="btn" id="go" type="submit">Se connecter</button><button class="btn ghost" id="swap" type="button">CrÃ©er un compte</button></div><div class="status" id="status" role="status"></div></form></div></section></main><script type="module" src="js/app.js"></script></body></html>
+========================================
+FILE: C:\Users\USER\Desktop\planning-app\public\restaurant.html
+========================================
+<!doctype html><html lang="fr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Restaurant et bar â€“ MAISON AUREL</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500&family=Jost:wght@400;500&display=swap" rel="stylesheet"><link rel="stylesheet" href="style.css"></head><body data-page="restaurant"><main><section class="band dark"><img src="images/restaurant.jpg" alt=""></section><section class="pagehead"><div class="wrap"><h1>Restaurant et bar</h1><p class="muted" style="margin-top:1rem">Cuisine ouverte, produits du marchÃ© et du toit.</p></div></section><section><div class="wrap split"><div><h2>La table</h2><p style="margin-top:1rem">Face Ã  la salle, la cuisine travaille au feu et Ã  la plancha. La carte est courte, change chaque semaine, et laisse la place aux lÃ©gumes du potager.</p><p style="margin-top:1rem">Pour dÃ®ner, rÃ©servez Ã  la rÃ©ception ou Ã©crivez-nous depuis la page contact.</p><div class="bar"><a class="btn" href="contact.html">RÃ©server une table</a></div></div><dl class="facts"><dt>Petit-dÃ©jeuner</dt><dd>7 h â€“ 11 h 30</dd><dt>DÃ©jeuner</dt><dd>12 h â€“ 14 h 30</dd><dt>DÃ®ner</dt><dd>19 h â€“ 22 h 30</dd><dt>Bar</dt><dd>17 h â€“ 1 h</dd><dt>PÃ¢tisserie</dt><dd>8 h â€“ 18 h</dd></dl></div></section><section class="dark"><div class="wrap menu"><h2>Exemple de carte</h2><p class="muted" style="margin-top:.8rem">Plats et prix Ã  titre d'exemple, Ã  remplacer par votre carte.</p><div class="cols"><div><h3>Le matin</h3><div class="row"><span>Pain perdu, fruits rouges</span><span>14 â‚¬</span></div><div class="row"><span>Å’ufs brouillÃ©s, herbes du toit</span><span>16 â‚¬</span></div><div class="row"><span>Jus pressÃ© et viennoiserie</span><span>12 â‚¬</span></div></div><div><h3>Le midi</h3><div class="row"><span>Houmous, pois chiches croustillants</span><span>13 â‚¬</span></div><div class="row"><span>Poisson du jour, lÃ©gumes grillÃ©s</span><span>28 â‚¬</span></div><div class="row"><span>Poulet rÃ´ti, jus Ã  l'ail</span><span>26 â‚¬</span></div></div><div><h3>Le soir</h3><div class="row"><span>Burrata, tomates anciennes</span><span>18 â‚¬</span></div><div class="row"><span>Agneau, semoule et citron confit</span><span>34 â‚¬</span></div><div class="row"><span>Tarte au chocolat, sel de mer</span><span>12 â‚¬</span></div></div></div></div></section></main><script type="module" src="js/app.js"></script></body></html>
+========================================
+FILE: C:\Users\USER\Desktop\planning-app\public\rooftop.html
+========================================
+<!doctype html><html lang="fr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Rooftop â€“ MAISON AUREL</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500&family=Jost:wght@400;500&display=swap" rel="stylesheet"><link rel="stylesheet" href="style.css"></head><body data-page="rooftop"><main><section class="band dark"><img src="images/rooftop.jpg" alt=""></section><section class="pagehead"><div class="wrap"><h1>Le rooftop</h1><p class="muted" style="margin-top:1rem">Un potager, une terrasse, la ville autour.</p></div></section><section><div class="wrap split"><div><h2>Un jardin au dernier Ã©tage.</h2><p style="margin-top:1rem">Herbes aromatiques, tomates, salades et fleurs comestibles poussent sur le toit. Le chef y cueille chaque matin ce qui finit dans les assiettes du dÃ©jeuner.</p><p style="margin-top:1rem">Le soir, la terrasse se transforme en salon : fauteuils bas, plaids, cocktails Ã  base de plantes du potager.</p></div><dl class="facts"><dt>Ouverture</dt><dd>De 11 h Ã  minuit, d'avril Ã  octobre</dd><dt>Ã‰vÃ©nements</dt><dd>Petit salon privatisable</dd><dt>AccÃ¨s</dt><dd>Ascenseur depuis le hall</dd></dl></div></section><section class="dark"><div class="wrap split"><h2>Un Ã©vÃ©nement Ã  organiser ?</h2><div><p>Anniversaire, dÃ®ner d'entreprise, mariage intime : le salon du rooftop accueille jusqu'Ã  40 personnes.</p><div class="bar"><a class="btn light" href="contact.html">Nous Ã©crire</a></div></div></div></section></main><script type="module" src="js/app.js"></script></body></html>
+========================================
+FILE: C:\Users\USER\Desktop\planning-app\public\room.html
+========================================
+<!doctype html><html lang="fr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Chambre â€“ MAISON AUREL</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500&family=Jost:wght@400;500&display=swap" rel="stylesheet"><link rel="stylesheet" href="style.css"></head><body data-page="room"><main><section class="pagehead" id="room-box"><div class="wrap"><p>Chargementâ€¦</p></div></section></main><script type="module" src="js/app.js"></script></body></html>
+========================================
+FILE: C:\Users\USER\Desktop\planning-app\public\rooms.html
+========================================
+<!doctype html><html lang="fr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Chambres â€“ MAISON AUREL</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500&family=Jost:wght@400;500&display=swap" rel="stylesheet"><link rel="stylesheet" href="style.css"></head><body data-page="rooms"><main><section class="pagehead"><div class="wrap"><h1>Chambres et suites</h1><p class="muted" style="margin-top:1rem;max-width:60ch">Cinq faÃ§ons de dormir Ã  la maison : sur cour pour le calme, sur rue pour la lumiÃ¨re, sur terrasse pour l'air du soir.</p><div class="bar"><label for="cap">Nombre de personnes<select id="cap"><option value="1">Toutes</option><option value="2">2 ou plus</option><option value="3">3 ou plus</option><option value="4">4</option></select></label></div><div class="grid" id="rooms-grid"></div></div></section></main><script type="module" src="js/app.js"></script></body></html>
+========================================
+FILE: C:\Users\USER\Desktop\planning-app\public\spa.html
+========================================
+<!doctype html><html lang="fr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Spa â€“ MAISON AUREL</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500&family=Jost:wght@400;500&display=swap" rel="stylesheet"><link rel="stylesheet" href="style.css"></head><body data-page="spa"><main><section class="band dark"><img src="images/spa.jpg" alt=""></section><section class="pagehead"><div class="wrap"><h1>Spa et bien-Ãªtre</h1><p class="muted" style="margin-top:1rem">Un lieu calme, ouvert Ã  tous les hÃ´tes.</p></div></section><section><div class="wrap split"><div><h2>Se retirer, sans quitter la maison.</h2><p style="margin-top:1rem">Le spa occupe le sous-sol. L'eau est chauffÃ©e toute l'annÃ©e, la lumiÃ¨re reste basse, et personne ne parle fort.</p><ul class="tags"><li>2 bassins intÃ©rieurs</li><li>Sauna</li><li>Hammam</li><li>Jacuzzi</li><li>Salle de fitness</li><li>Cours de pilates</li></ul></div><dl class="facts"><dt>Horaires</dt><dd>7 h â€“ 21 h, tous les jours</dd><dt>AccÃ¨s</dt><dd>Gratuit pour les hÃ´tes</dd><dt>Soins</dt><dd>Sur rendez-vous Ã  la rÃ©ception</dd></dl></div></section><section class="dark"><div class="wrap menu"><h2>Soins</h2><p class="muted" style="margin-top:.8rem">Tarifs Ã  titre d'exemple, Ã  adapter.</p><div class="row"><span>Massage relaxant, 60 min</span><span>120 â‚¬</span></div><div class="row"><span>Soin du visage, 50 min</span><span>110 â‚¬</span></div><div class="row"><span>Gommage du corps, 45 min</span><span>95 â‚¬</span></div><div class="row"><span>Manucure</span><span>60 â‚¬</span></div><div class="bar"><a class="btn light" href="contact.html">Demander un rendez-vous</a></div></div></section></main><script type="module" src="js/app.js"></script></body></html>
+========================================
+FILE: C:\Users\USER\Desktop\planning-app\public\style.css
+========================================
+:root{--k:#000;--w:#fff;--g:#6b6b6b;--l:#ececec;--serif:"Cormorant Garamond",Georgia,serif;--sans:"Jost",system-ui,sans-serif}
+*{box-sizing:border-box;margin:0}
+html{scroll-behavior:smooth}
+body{font:400 1rem/1.65 var(--sans);color:var(--k);background:var(--w)}
+img{display:block;max-width:100%}
+a{color:inherit}
+:focus-visible{outline:2px solid currentColor;outline-offset:3px}
+h1,h2,h3{font-family:var(--serif);font-weight:500;line-height:1.1;letter-spacing:-.01em}
+h1{font-size:clamp(2.6rem,7vw,5.6rem)}h2{font-size:clamp(2rem,4vw,3.2rem)}h3{font-size:1.7rem}
+p{max-width:62ch}
+.wrap{width:min(1180px,100% - 2.5rem);margin-inline:auto}
+section{padding:clamp(3.5rem,8vw,7rem) 0}
+.dark{background:var(--k);color:var(--w)}.dark .muted{color:#aaa}
+.muted{color:var(--g)}
+header.top{position:absolute;inset:0 0 auto;z-index:5;color:var(--w);padding:1.4rem 0}
+header.top.solid{position:static;background:var(--k)}
+header.top .wrap{display:flex;align-items:center;justify-content:space-between;gap:1rem}
+.logo{font:500 1.7rem var(--serif);text-decoration:none;letter-spacing:.08em}
+nav{display:flex;gap:1.6rem;align-items:center}
+nav a{text-decoration:none;font-size:.95rem;padding:.2rem 0;border-bottom:1px solid transparent}
+nav a:hover,nav a[aria-current]{border-color:currentColor}
+.burger{display:none;background:none;border:1px solid currentColor;color:inherit;padding:.4rem .8rem;font:inherit;cursor:pointer}
+.btn{display:inline-block;padding:.85rem 1.8rem;border:1px solid var(--k);background:var(--k);color:var(--w);text-decoration:none;font:500 .95rem var(--sans);cursor:pointer;transition:background .2s,color .2s}
+.btn:hover{background:var(--w);color:var(--k)}
+.btn.light{background:var(--w);color:var(--k);border-color:var(--w)}.btn.light:hover{background:transparent;color:var(--w)}
+.btn.ghost{background:transparent;color:inherit;border-color:currentColor}.btn.ghost:hover{background:var(--k);color:var(--w)}
+.btn:disabled{opacity:.5;cursor:wait}
+.hero{position:relative;min-height:100svh;display:flex;align-items:flex-end;background:var(--k);color:var(--w);overflow:hidden;padding:0}
+.hero img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;opacity:.7;animation:slow 14s ease-out both}
+.hero .wrap{position:relative;padding-bottom:clamp(3rem,9vh,6rem)}
+.hero h1{max-width:14ch;animation:rise 1.2s .2s cubic-bezier(.2,.7,.2,1) both}
+.hero p{margin:1.4rem 0 2rem;font-size:1.15rem;animation:rise 1.2s .5s cubic-bezier(.2,.7,.2,1) both}
+.hero .btn{animation:rise 1.2s .7s both}
+@keyframes rise{from{opacity:0;transform:translateY(28px)}}
+@keyframes slow{from{transform:scale(1.08)}}
+.split{display:grid;grid-template-columns:1fr 1fr;gap:clamp(2rem,6vw,6rem);align-items:center}
+.split p+p{margin-top:1rem}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(300px,1fr));gap:2.5rem 2rem;margin-top:3rem}
+.card img{width:100%;aspect-ratio:4/3;object-fit:cover;background:var(--l)}
+.card h3{margin:1rem 0 .3rem}
+.card .meta{color:var(--g);font-size:.9rem}
+.card ul{list-style:none;padding:0;margin:.8rem 0;font-size:.92rem;display:flex;flex-wrap:wrap;gap:.3rem 1rem}
+.card .foot{display:flex;justify-content:space-between;align-items:center;margin-top:1rem;gap:1rem}
+.price{font:500 1.5rem var(--serif)}.price small{font:400 .85rem var(--sans);color:var(--g)}
+.services .card img{aspect-ratio:3/4}
+.bar{display:flex;gap:1rem;align-items:center;margin-top:2rem;flex-wrap:wrap}
+form{display:grid;grid-template-columns:1fr 1fr;gap:1.2rem;margin-top:2rem}
+form .full{grid-column:1/-1}
+label{display:grid;gap:.35rem;font-size:.92rem;font-weight:500}
+input,select,textarea{font:inherit;padding:.75rem .8rem;border:1px solid var(--k);background:var(--w);color:var(--k);border-radius:0;width:100%}
+textarea{min-height:120px;resize:vertical}
+.status{padding:1rem;border:1px solid var(--k);display:none}.status.on{display:block}
+.status.err{background:var(--k);color:var(--w)}
+.summary{border:1px solid var(--k);padding:1.2rem;display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap}
+.pagehead{padding:clamp(3rem,7vw,5rem) 0 1rem}
+footer{background:var(--k);color:var(--w);padding:3.5rem 0 2rem}
+footer .wrap{display:flex;justify-content:space-between;gap:2rem;flex-wrap:wrap}
+footer p{color:#aaa;font-size:.92rem}
+@media(max-width:760px){.split,form{grid-template-columns:1fr}.burger{display:block}
+nav{display:none;position:absolute;top:100%;left:0;right:0;background:var(--k);flex-direction:column;align-items:flex-start;padding:1.2rem 1.25rem}
+nav.open{display:flex}header.top{position:relative}.hero{min-height:88svh}header.top:not(.solid){position:absolute}}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important;scroll-behavior:auto}}
+
+form.bookbar{display:flex;flex-wrap:wrap;align-items:end;gap:1rem;margin:2.2rem 0 0;background:var(--w);color:var(--k);padding:1rem 1.2rem;max-width:760px}
+form.bookbar label{flex:1 1 130px}.bookbar .btn{flex:0 0 auto}
+.feature{display:grid;grid-template-columns:1.1fr 1fr;gap:clamp(2rem,5vw,5rem);align-items:center}
+.feature>img{width:100%;aspect-ratio:4/5;object-fit:cover;background:var(--l)}.feature.rev>img{order:2}
+.feature p+p{margin-top:1rem}.feature .btn{margin-top:1.8rem}
+.band{padding:0}.band img{width:100%;height:55vh;object-fit:cover}
+.facts{display:grid;grid-template-columns:max-content 1fr;gap:.7rem 2.5rem;margin-top:1.5rem}.facts dt{font-weight:500}.facts dd{margin:0}
+.mosaic{display:grid;grid-template-columns:2fr 1fr;gap:1rem}.mosaic img{width:100%;height:100%;object-fit:cover;min-height:240px}.mosaic div{display:grid;gap:1rem}
+.menu .row{display:flex;justify-content:space-between;gap:1rem;border-bottom:1px solid #333;padding:.8rem 0}.menu h3{margin:2.2rem 0 .6rem}
+.cols{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:2rem;margin-top:2rem}
+details{border-top:1px solid #444;padding:1.1rem 0}details:last-of-type{border-bottom:1px solid #444}summary{cursor:pointer;font:500 1.4rem var(--serif)}details p{margin-top:.6rem}
+.tags{display:flex;flex-wrap:wrap;gap:.5rem;margin-top:1rem;list-style:none;padding:0}.tags li{border:1px solid currentColor;padding:.3rem .9rem;font-size:.9rem}
+@media(max-width:760px){.feature,.mosaic{grid-template-columns:1fr}.feature.rev>img{order:0}#acc{grid-template-columns:1fr!important}}
+
+========================================
+FILE: C:\Users\USER\Desktop\planning-app\public\js\app.js
+========================================
+import { firebaseConfig } from "./firebase-config.js";
+import { ROOMS, SITE } from "./data.js";
+import { initializeApp } from "https://www.gstatic.com/firebasejs/10.14.1/firebase-app.js";
+import { getFirestore, collection, getDocs, addDoc, serverTimestamp, query, where, doc, updateDoc } from "https://www.gstatic.com/firebasejs/10.14.1/firebase-firestore.js";
+
+import { getAuth, onAuthStateChanged, createUserWithEmailAndPassword, signInWithEmailAndPassword, signOut, updateProfile } from "https://www.gstatic.com/firebasejs/10.14.1/firebase-auth.js";
+const live = !String(firebaseConfig.apiKey).startsWith("VOTRE");
+const app = live ? initializeApp(firebaseConfig) : null;
+const db = app && getFirestore(app), auth = app && getAuth(app);
+const whoami = () => new Promise(r => { if (!auth) return r(null); const off = onAuthStateChanged(auth, u => { off(); r(u); }); });
+const $ = (s, r = document) => r.querySelector(s);
+const eur = n => new Intl.NumberFormat("fr-FR", { style: "currency", currency: "EUR", maximumFractionDigits: 0 }).format(n);
+const page = document.body.dataset.page;
+
+async function loadRooms() {
+  if (!db) return ROOMS;
+  try {
+    const snap = await getDocs(collection(db, "rooms"));
+    const list = snap.docs.map(d => ({ id: d.id, ...d.data() })).sort((a, b) => a.price - b.price);
+    return list.length ? list : ROOMS;
+  } catch (e) { console.warn("Firestore rooms:", e); return ROOMS; }
+}
+async function save(coll, data) {
+  if (!db) { console.info("Mode dÃ©mo (Firebase non configurÃ©)", coll, data); return "demo"; }
+  return (await addDoc(collection(db, coll), { ...data, createdAt: serverTimestamp() })).id;
+}
+function status(el, msg, err) { el.textContent = msg; el.className = "status on" + (err ? " err" : ""); }
+
+// En-tÃªte et pied de page communs
+const links = [["rooms.html", "Chambres"], ["restaurant.html", "Table"], ["spa.html", "Spa"], ["rooftop.html", "Rooftop"], ["booking.html", "RÃ©server"], ["account.html", "Mon espace"]];
+document.body.insertAdjacentHTML("afterbegin", `<header class="top${page === "home" ? "" : " solid"}"><div class="wrap"><a class="logo" href="index.html">${SITE.name}</a>
+<button class="burger" aria-expanded="false" aria-controls="nav">Menu</button><nav id="nav">${links.map(([h, t]) => `<a href="${h}"${h.startsWith(page) ? ' aria-current="page"' : ""}>${t}</a>`).join("")}</nav></div></header>`);
+document.body.insertAdjacentHTML("beforeend", `<footer><div class="wrap"><div><a class="logo" href="index.html">${SITE.name}</a><p style="margin-top:.8rem">${SITE.address}<br>${SITE.phone}<br>${SITE.email}</p></div>
+<div><p>ArrivÃ©e Ã  partir de 15 h<br>DÃ©part avant 12 h<br>RÃ©ception 24 h/24</p></div><div><p><a href="rooms.html">Chambres</a><br><a href="restaurant.html">Restaurant et bar</a><br><a href="spa.html">Spa</a><br><a href="contact.html">Contact</a></p></div></div><div class="wrap"><p style="margin-top:2rem">Â© ${new Date().getFullYear()} ${SITE.name}</p></div></footer>`);
+const burger = $(".burger");
+burger.onclick = () => { const o = $("#nav").classList.toggle("open"); burger.setAttribute("aria-expanded", o); };
+
+const roomCard = r => `<article class="card"><a href="room.html?id=${r.id}"><img src="${r.image}" alt="${r.name}" loading="lazy"></a><h3>${r.name}</h3>
+<p class="meta">${r.size} mÂ² Â· jusqu'Ã  ${r.capacity} personnes</p><p>${r.desc}</p><ul>${(r.features || []).map(f => `<li>${f}</li>`).join("")}</ul>
+<div class="foot"><span class="price">${eur(r.price)} <small>/ nuit</small></span><a class="btn ghost" href="room.html?id=${r.id}">DÃ©couvrir</a></div></article>`;
+
+if (page === "home" || page === "rooms") {
+  const box = $("#rooms-grid"), rooms = await loadRooms();
+  const draw = list => box.innerHTML = list.length ? list.map(roomCard).join("") : "<p>Aucune chambre ne correspond. Essayez un autre nombre de personnes.</p>";
+  draw(page === "home" ? rooms.slice(0, 3) : rooms);
+  $("#cap")?.addEventListener("change", e => draw(rooms.filter(r => r.capacity >= +e.target.value)));
+}
+
+if (page === "room") {
+  const rooms = await loadRooms(), id = new URLSearchParams(location.search).get("id"), r = rooms.find(x => x.id === id) || rooms[0], o = $("#room-box");
+  document.title = r.name + " â€“ " + SITE.name;
+  o.innerHTML = `<div class="wrap"><p><a href="rooms.html">Toutes les chambres</a></p><h1 style="margin:1rem 0 2rem">${r.name}</h1>
+  <div class="mosaic"><img src="${r.image}" alt="${r.name}"><div><img src="images/bath.jpg" alt="Salle de bain"><img src="images/terrace.jpg" alt="Vue"></div></div>
+  <div class="split" style="margin-top:3rem;align-items:start"><div><p>${r.long || r.desc}</p><dl class="facts"><dt>Surface</dt><dd>${r.size} mÂ²</dd><dt>Couchage</dt><dd>${r.bed || "â€”"}</dd><dt>CapacitÃ©</dt><dd>${r.capacity} personnes</dd><dt>Vue</dt><dd>${r.view || "â€”"}</dd></dl></div>
+  <div><h3>Ã‰quipements</h3><ul class="tags">${(r.equip || r.features || []).map(x => `<li>${x}</li>`).join("")}</ul><p class="price" style="margin-top:2rem">${eur(r.price)} <small>/ nuit</small></p><div class="bar"><a class="btn" href="booking.html?room=${r.id}">RÃ©server cette chambre</a></div></div></div>
+  <h2 style="margin-top:5rem">Autres chambres</h2><div class="grid">${rooms.filter(x => x.id !== r.id).slice(0, 3).map(roomCard).join("")}</div></div>`;
+}
+
+if (page === "booking") {
+  const rooms = await loadRooms(), f = $("#bf"), sel = f.room, out = $("#status"), sum = $("#sum");
+  sel.innerHTML = rooms.map(r => `<option value="${r.id}">${r.name} â€“ ${eur(r.price)} / nuit</option>`).join("");
+  const q = new URLSearchParams(location.search).get("room"); if (q) sel.value = q;
+  const P = new URLSearchParams(location.search); ["arrival", "departure", "guests"].forEach(k => P.get(k) && (f[k].value = P.get(k)));
+  whoami().then(u => { if (u) { f.email.value = u.email; f.fullname.value = u.displayName || ""; } });
+  const today = new Date().toISOString().slice(0, 10); f.arrival.min = f.departure.min = today;
+  const nights = () => Math.round((new Date(f.departure.value) - new Date(f.arrival.value)) / 864e5);
+  const calc = () => { const n = nights(), r = rooms.find(x => x.id === sel.value);
+    sum.innerHTML = n > 0 && r ? `<span>${n} nuit${n > 1 ? "s" : ""} Ã— ${eur(r.price)}</span><strong>Total estimÃ© : ${eur(n * r.price)}</strong>` : "<span>Choisissez vos dates pour voir le total estimÃ©.</span>"; };
+  f.addEventListener("input", calc); calc();
+  f.onsubmit = async e => { e.preventDefault();
+    if (nights() < 1) return status(out, "La date de dÃ©part doit Ãªtre aprÃ¨s la date d'arrivÃ©e.", true);
+    const r = rooms.find(x => x.id === sel.value), btn = $("button", f), me = await whoami(); btn.disabled = true;
+    try { const id = await save("bookings", { roomId: r.id, roomName: r.name, guestName: f.fullname.value.trim(), email: f.email.value.trim(), phone: f.phone.value.trim(),
+        arrival: f.arrival.value, departure: f.departure.value, nights: nights(), guests: +f.guests.value, total: nights() * r.price, notes: f.notes.value.trim(), status: "pending", ...(me ? { userId: me.uid } : {}) });
+      status(out, `Demande envoyÃ©e (rÃ©f. ${id.slice(0, 6).toUpperCase()}). Nous vous rÃ©pondons par e-mail sous 24 h.${db ? "" : " Mode dÃ©mo : rien n'a Ã©tÃ© enregistrÃ©."}`); f.reset(); calc();
+    } catch (err) { console.error(err); status(out, "L'envoi a Ã©chouÃ©. VÃ©rifiez votre connexion puis rÃ©essayez.", true); }
+    btn.disabled = false; };
+}
+
+if (page === "contact") {
+  const f = $("#cf"), out = $("#status");
+  f.onsubmit = async e => { e.preventDefault(); const btn = $("button", f); btn.disabled = true;
+    try { await save("messages", { name: f.fullname.value.trim(), email: f.email.value.trim(), message: f.message.value.trim() });
+      status(out, "Message envoyÃ©. Nous vous rÃ©pondons dÃ¨s que possible."); f.reset();
+    } catch (err) { console.error(err); status(out, "L'envoi a Ã©chouÃ©. RÃ©essayez dans un instant.", true); }
+    btn.disabled = false; };
+}
+
+const ERR = { "auth/invalid-credential": "E-mail ou mot de passe incorrect.", "auth/email-already-in-use": "Cet e-mail a dÃ©jÃ  un compte. Connectez-vous.", "auth/weak-password": "Le mot de passe doit contenir au moins 6 caractÃ¨res.", "auth/invalid-email": "Adresse e-mail invalide." };
+
+if (page === "login") {
+  const f = $("#lf"), out = $("#status"); let signup = false;
+  const mode = () => { $("#nameRow").hidden = !signup; f.fullname.required = signup; $("#go").textContent = signup ? "CrÃ©er mon compte" : "Se connecter"; $("#swap").textContent = signup ? "J'ai dÃ©jÃ  un compte" : "CrÃ©er un compte"; };
+  $("#swap").onclick = () => { signup = !signup; mode(); }; mode();
+  f.onsubmit = async e => { e.preventDefault();
+    if (!auth) return status(out, "Firebase n'est pas encore configurÃ© (js/firebase-config.js).", true);
+    try { if (signup) { const c = await createUserWithEmailAndPassword(auth, f.email.value, f.password.value); await updateProfile(c.user, { displayName: f.fullname.value.trim() }); }
+      else await signInWithEmailAndPassword(auth, f.email.value, f.password.value);
+      location.href = "account.html";
+    } catch (err) { status(out, ERR[err.code] || "Connexion impossible. RÃ©essayez.", true); } };
+}
+
+if (page === "account") {
+  const me = await whoami(); if (!me) location.replace("login.html");
+  else {
+    $("#hello").textContent = "Bonjour " + (me.displayName || me.email);
+    $("#out").onclick = async () => { await signOut(auth); location.href = "index.html"; };
+    const box = $("#list"), tabs = document.querySelectorAll("[data-tab]");
+    tabs.forEach(t => t.onclick = () => { tabs.forEach(x => x.removeAttribute("aria-current")); t.setAttribute("aria-current", "true"); $("#tab-res").hidden = t.dataset.tab !== "res"; $("#tab-pro").hidden = t.dataset.tab !== "pro"; });
+    $("#pro").innerHTML = `<p>Nom : ${me.displayName || "â€”"}</p><p>E-mail : ${me.email}</p>`;
+    const L = { pending: "En attente", confirmed: "ConfirmÃ©e", cancelled: "AnnulÃ©e" };
+    const draw = async () => {
+      const snap = await getDocs(query(collection(db, "bookings"), where("userId", "==", me.uid)));
+      const list = snap.docs.map(d => ({ id: d.id, ...d.data() })).sort((a, b) => b.arrival.localeCompare(a.arrival));
+      box.innerHTML = list.length ? list.map(b => `<article class="card"><h3>${b.roomName}</h3><p class="meta">Du ${b.arrival} au ${b.departure} Â· ${b.nights} nuit(s) Â· ${b.guests} pers.</p>
+        <div class="foot"><span class="price">${eur(b.total)}</span><span>${L[b.status] || b.status}</span>${b.status === "pending" ? `<button class="btn ghost" data-c="${b.id}">Annuler</button>` : ""}</div></article>`).join("")
+        : '<p>Aucune rÃ©servation pour le moment. <a href="booking.html">RÃ©server un sÃ©jour</a></p>';
+      box.querySelectorAll("[data-c]").forEach(b => b.onclick = async () => { if (confirm("Annuler cette rÃ©servation ?")) { await updateDoc(doc(db, "bookings", b.dataset.c), { status: "cancelled" }); draw(); } });
+    };
+    draw().catch(() => box.innerHTML = "<p>Impossible de charger vos rÃ©servations. RÃ©essayez plus tard.</p>");
+  }
+}
+
+========================================
+FILE: C:\Users\USER\Desktop\planning-app\public\js\data.js
+========================================
+export const SITE = { name: "MAISON AUREL", address: "12 rue des LumiÃ¨res, 75008 Paris", phone: "+33 1 00 00 00 00", email: "contact@maison-aurel.com" };
+// DonnÃ©es de secours : utilisÃ©es tant que la collection Firestore "rooms" est vide.
+export const ROOMS = [
+ {id:"classique",name:"Chambre Classique",price:180,capacity:2,size:22,bed:"Lit double 160 cm",view:"Sur cour",image:"images/room1.jpg",desc:"Une chambre calme sur cour, lin de lit Ã©pais et salle de bain en marbre blanc.",long:"Au calme, cÃ´tÃ© cour, la Classique est pensÃ©e pour dormir. Le lit repose sur une tÃªte en chÃªne noirci, les rideaux filtrent la lumiÃ¨re sans l'Ã©teindre, et la salle de bain en marbre blanc s'ouvre sur une grande douche Ã  l'italienne.",features:["Lit double","Wi-Fi","Douche Ã  l'italienne"],equip:["Literie haut de gamme","Coffre-fort","Bureau","Machine Ã  cafÃ©","Produits de bain sur mesure","Climatisation"]},
+ {id:"superieure",name:"Chambre SupÃ©rieure",price:240,capacity:2,size:28,bed:"Lit King 180 cm",view:"Sur rue",image:"images/room2.jpg",desc:"Plus d'espace, un vrai bureau et une grande fenÃªtre sur la rue.",long:"Plus grande, plus lumineuse, la SupÃ©rieure donne sur la rue par deux hautes fenÃªtres. Un bureau en pierre permet de travailler sans quitter la chambre, et un dressing ouvert remplace l'armoire.",features:["Lit King","Bureau","Machine Ã  cafÃ©"],equip:["Literie haut de gamme","Dressing","Bureau","Minibar","Coffre-fort","Climatisation"]},
+ {id:"deluxe",name:"Chambre Deluxe",price:320,capacity:3,size:35,bed:"Lit King 180 cm + canapÃ©-lit",view:"Sur jardin",image:"images/room3.jpg",desc:"Un coin salon, une baignoire sur pieds, et la lumiÃ¨re du matin sur le parquet.",long:"La Deluxe regarde le jardin. Le salon est sÃ©parÃ© du lit par une cloison basse, la baignoire sur pieds est dans la chambre, et le canapÃ© peut devenir un troisiÃ¨me couchage pour un enfant ou un ami.",features:["Salon","Baignoire","Minibar"],equip:["Coin salon","Baignoire sur pieds","Minibar","Coffre-fort","Bureau","Climatisation"]},
+ {id:"junior",name:"Suite Junior",price:420,capacity:3,size:45,bed:"Lit King 200 cm",view:"Terrasse",image:"images/room4.jpg",desc:"Chambre et salon ouverts l'un sur l'autre, dressing et petit-dÃ©jeuner en chambre.",long:"La Suite Junior ouvre sa chambre sur un salon traversant. Le dressing est une piÃ¨ce Ã  part, la terrasse accueille deux fauteuils, et le petit-dÃ©jeuner vous est servi en chambre chaque matin.",features:["Salon sÃ©parÃ©","Terrasse","Petit-dÃ©jeuner inclus"],equip:["Salon traversant","Dressing","Terrasse","Petit-dÃ©jeuner en chambre","Minibar","Machine Ã  cafÃ©"]},
+ {id:"aurel",name:"Suite Aurel",price:690,capacity:4,size:70,bed:"Lit King 200 cm + lit double",view:"Panoramique",image:"images/room5.jpg",desc:"Notre plus grande suite : deux chambres, terrasse privÃ©e et accÃ¨s direct au spa.",long:"Au dernier Ã©tage, la Suite Aurel rÃ©unit deux chambres, un grand salon et une terrasse privÃ©e. Un escalier privÃ© descend vers le spa, pour un bassin Ã  soi avant l'ouverture au public.",features:["2 chambres","Terrasse privÃ©e","AccÃ¨s spa"],equip:["2 chambres","Terrasse privÃ©e","AccÃ¨s direct au spa","Salon et salle Ã  manger","Majordome sur demande","Climatisation"]}
+];
+

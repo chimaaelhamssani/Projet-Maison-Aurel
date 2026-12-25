@@ -1,0 +1,59 @@
+rules_version = '2';
+service cloud.firestore {
+  match /databases/{database}/documents {
+
+    function signedIn() { return request.auth != null; }
+    // Les données liées à un compte exigent un e-mail vérifié (jeton rafraîchi après vérification).
+    function verified() { return signedIn() && request.auth.token.email_verified == true; }
+    function mine() { return verified() && resource.data.userId == request.auth.uid; }
+
+    match /rooms/{id}  { allow read: if true; allow write: if false; }
+    match /offers/{id} { allow read: if true; allow write: if false; }
+
+    // Plages occupées (sans donnée personnelle) : permettent de chercher les chambres disponibles.
+    // NB : pour un vrai déploiement, ces écritures devraient passer par une Cloud Function.
+    match /busy/{id} {
+      allow read: if true;
+      allow create: if request.resource.data.keys().hasAll(['roomId','arrival','departure','status','bookingId'])
+        && request.resource.data.status == 'active';
+      allow update: if signedIn() && request.resource.data.diff(resource.data).affectedKeys().hasOnly(['arrival','departure','status']);
+      allow delete: if false;
+    }
+
+    match /bookings/{id} {
+      allow create: if request.resource.data.keys().hasAll(['roomId','guestName','email','arrival','departure'])
+        && request.resource.data.status == 'pending' && request.resource.data.guestName.size() < 120
+        && (!('depositPaid' in request.resource.data) || request.resource.data.depositPaid == false)
+        && (!('userId' in request.resource.data) || (verified() && request.resource.data.userId == request.auth.uid));
+      allow read: if mine();
+      // Le client peut modifier dates / personnes / remarques ou annuler, tant que le séjour n'a pas commencé.
+      allow update: if mine() && resource.data.status in ['pending','confirmed']
+        && request.resource.data.diff(resource.data).affectedKeys().hasOnly(['arrival','departure','nights','guests','total','notes','status'])
+        && request.resource.data.status in [resource.data.status, 'cancelled'];
+      allow delete: if false;
+
+      // Consommations (restaurant, spa, blanchisserie) ajoutées par l'hôtel : lecture seule pour le client.
+      match /charges/{c} {
+        allow read: if verified() && get(/databases/$(database)/documents/bookings/$(id)).data.userId == request.auth.uid;
+        allow write: if false;
+      }
+    }
+
+    match /users/{uid} {
+      allow read, create, update, delete: if signedIn() && request.auth.uid == uid;
+    }
+
+    match /claims/{id} {
+      allow create: if verified() && request.resource.data.userId == request.auth.uid
+        && request.resource.data.keys().hasAll(['service','message','userId'])
+        && request.resource.data.message.size() < 1500 && request.resource.data.status == 'open';
+      allow read: if mine();
+      allow update, delete: if false;
+    }
+
+    match /messages/{id} {
+      allow create: if request.resource.data.keys().hasAll(['name','email','message']) && request.resource.data.message.size() < 3000;
+      allow read, update, delete: if false;
+    }
+  }
+}

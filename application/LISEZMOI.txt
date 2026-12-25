@@ -1,0 +1,7 @@
+V3: pages riches (restaurant, spa, rooftop, detail chambre). Images = illustrations a remplacer par vos photos.
+V2: ajout login.html + account.html (Authentication Email/Mot de passe à activer dans la console, puis republier firestore.rules).
+Copier le dossier public/ dans planning-app (remplacer l'existant), puis :
+1) Mettre la config Firebase dans public/js/firebase-config.js
+2) firebase deploy --only hosting   (ou : firebase serve / ouvrir via un serveur local, pas en double-clic)
+3) Publier firestore.rules dans Firebase Console > Firestore > Règles
+Remplacer les images public/images/*.svg par de vraies photos (mêmes noms ou modifier data.js).

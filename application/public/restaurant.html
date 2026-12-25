@@ -1,0 +1,122 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Restaurant, Bar &amp; Pâtisserie – MAISON AUREL</title>
+  <meta name="description" content="Découvrez les cartes du restaurant, du bar et de la pâtisserie de MAISON AUREL.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600&family=Jost:wght@400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body data-page="restaurant">
+<main>
+  <section class="restaurant-page-head">
+    <p class="eyebrow">MAISON AUREL · PARIS</p>
+    <h1>Restaurant &amp; Bar</h1>
+    <p class="restaurant-intro">À Maison Aurel, chaque moment de la journée a sa table. Du premier café au dernier verre, venez prendre le temps de bien manger et de vous retrouver.</p>
+  </section>
+
+  <nav class="restaurant-anchor-nav" aria-label="Sections Restaurant & Bar">
+    <a href="#menus">Menus</a>
+    <a href="#restaurant-bar">Restaurant &amp; Bar</a>
+    <a href="#chef">Le Chef</a>
+    <a href="#salon-prive">Salon Privé</a>
+    <a href="#patisserie">Pâtisserie</a>
+  </nav>
+
+  <section id="menus" class="restaurant-menus">
+    <h2>MENUS</h2>
+    <p>Des cartes pensées pour chaque heure : petit-déjeuner, brunch, déjeuner, dîner et cocktails.</p>
+    <div class="restaurant-carousel">
+      <button class="restaurant-carousel-arrow previous" type="button" aria-label="Cartes précédentes">←</button>
+      <div class="restaurant-carousel-track">
+        <a class="restaurant-menu-card" href="/api/cartes/restaurant.pdf" target="_blank" rel="noopener">
+          <img src="images/menu-nouvelan.jpg" alt="Menu Nouvel An">
+          <span>Nouvel An</span>
+        </a>
+        <a class="restaurant-menu-card" href="/api/cartes/restaurant.pdf" target="_blank" rel="noopener">
+          <img src="images/menu-carte.jpg" alt="Carte Restaurant">
+          <span>Restaurant</span>
+        </a>
+        <a class="restaurant-menu-card" href="#menus">
+          <img src="images/menu-petitdej.jpg" alt="Carte Petit-déjeuner">
+          <span>Petit-déjeuner</span>
+        </a>
+        <a class="restaurant-menu-card" href="#menus">
+          <img src="images/menu-brunch.jpg" alt="Menu Brunch">
+          <span>Brunch</span>
+        </a>
+        <a class="restaurant-menu-card" href="/api/cartes/bar.pdf" target="_blank" rel="noopener">
+          <img src="images/menu-cocktails.jpg" alt="Carte Cocktails">
+          <span>Cocktails</span>
+        </a>
+      </div>
+      <button class="restaurant-carousel-arrow next" type="button" aria-label="Cartes suivantes">→</button>
+    </div>
+  </section>
+
+  <section class="restaurant-image-grid" aria-label="Les espaces de restauration">
+    <article id="restaurant-bar" class="restaurant-image-block restaurant-image-left" style="--restaurant-image:url('images/v3/rest-kitchen.jpg')">
+      <div class="restaurant-image-copy">
+        <h2>Restaurant, Bar et terrasse</h2>
+        <p>Une cuisine du soleil, simple et parfumée, préparée avec des produits de saison. Installez-vous en salle, au bar ou, quand le temps s'y prête, en terrasse.</p>
+        <ul class="restaurant-hours">
+          <li>Restaurant : 12 h – 22 h 30</li>
+          <li>Bar : 12 h – 23 h</li>
+        </ul>
+        <button class="restaurant-outline-button" type="button" data-reserve="restaurant">RÉSERVER UNE TABLE</button>
+      </div>
+    </article>
+    <article id="cuisine-chef" class="restaurant-image-block restaurant-image-right" style="--restaurant-image:url('images/v2/cuisine.jpg')">
+      <div class="restaurant-image-copy">
+        <h2>La cuisine du Chef</h2>
+        <p>Des plats de saison, préparés avec soin par notre chef. Découvrez les saveurs qui font l'esprit de notre table.</p>
+        <a class="restaurant-outline-button" href="#menus">Découvrir nos plats</a>
+      </div>
+    </article>
+
+    <article id="salon-prive" class="restaurant-image-block restaurant-image-left" style="--restaurant-image:url('images/restaurant/salon-prive.jpg')">
+      <div class="restaurant-image-copy">
+        <h2>Le Salon Privé</h2>
+        <p>Pour un dîner de famille, un anniversaire ou un repas d'affaires, notre salon privé vous reçoit à l'abri de la salle, autour d'une table dressée pour vous.</p>
+        <a class="restaurant-outline-button" href="contact.html">FAIRE UNE DEMANDE</a>
+      </div>
+    </article>
+    <article id="patisserie" class="restaurant-image-block restaurant-image-right" style="--restaurant-image:url('images/v3/rest-pastry.jpg')">
+      <div class="restaurant-image-copy">
+        <h2>Pâtisserie</h2>
+        <p>Viennoiseries du matin, tartes de saison et desserts signature : tout donne envie de s'attarder, ou d'emporter une douceur avec soi.</p>
+        <a class="restaurant-outline-button" href="/api/cartes/patisserie.pdf" target="_blank" rel="noopener">VOIR LA CARTE</a>
+      </div>
+    </article>
+
+    <div class="restaurant-image-block restaurant-dishes" style="--restaurant-image:url('images/v4/home-restaurant.jpg')" aria-label="Présentation de plats"></div>
+
+    <article id="chef" class="restaurant-image-block restaurant-image-right" style="--restaurant-image:url('images/v2/cuisine.jpg')">
+      <div class="restaurant-image-copy">
+        <h2>Le Chef</h2>
+        <p>Notre chef compose une cuisine franche et généreuse, guidée par le marché et les saisons. Son envie : des assiettes lisibles, pleines de goût, que l'on a plaisir à partager.</p>
+      </div>
+    </article>
+  </section>
+</main>
+<script type="module" src="js/app.js"></script>
+<script type="module" src="js/restaurant-reservation.js"></script>
+<script>
+  (() => {
+    const track = document.querySelector(".restaurant-carousel-track");
+    const previous = document.querySelector(".restaurant-carousel-arrow.previous");
+    const next = document.querySelector(".restaurant-carousel-arrow.next");
+    if (!track || !previous || !next) return;
+    const distance = () => {
+      const card = track.querySelector(".restaurant-menu-card");
+      return card ? card.getBoundingClientRect().width + 5 : track.clientWidth;
+    };
+    previous.addEventListener("click", () => track.scrollBy({ left: -distance(), behavior: "smooth" }));
+    next.addEventListener("click", () => track.scrollBy({ left: distance(), behavior: "smooth" }));
+  })();
+</script>
+</body>
+</html>

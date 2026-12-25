@@ -1,0 +1,118 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Réserver – MAISON AUREL</title>
+  <meta name="description" content="Réservez votre séjour à Maison Aurel en quatre étapes.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600&family=Jost:wght@400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body data-page="booking-flow">
+<main>
+  <div class="booking-shell">
+    <p class="eyebrow">MAISON AUREL · PARIS</p>
+    <h1>Réserver votre séjour</h1>
+    <ol class="booking-progress" aria-label="Progression de la réservation">
+      <li class="active" data-progress="1">1 · Dates</li>
+      <li data-progress="2">2 · Chambre</li>
+      <li data-progress="3">3 · Voyageur</li>
+      <li data-progress="4">4 · Compte</li>
+    </ol>
+
+    <section class="booking-step" data-step="1">
+      <div class="booking-reservation-panel">
+        <div class="booking-visual">
+          <img src="images/hero-booking.jpg" alt="Salon élégant de Maison Aurel" loading="eager">
+          <div class="booking-visual-copy">
+            <p class="eyebrow">MAISON AUREL · PARIS</p>
+            <h2>Votre séjour à Paris</h2>
+            <p>Choisissez vos dates, votre chambre et le nombre de voyageurs pour consulter les disponibilités en temps réel.</p>
+          </div>
+        </div>
+        <div class="booking-form-panel">
+          <p class="eyebrow">Réserver</p>
+          <h2>Vos dates et vos voyageurs</h2>
+          <form id="booking-step-1" class="booking-grid">
+            <label class="full">Destination<input name="destination" value="Maison Aurel · Paris" readonly></label>
+            <label>Arrivée<input type="date" name="arrival" required></label>
+            <label>Départ<input type="date" name="departure" required></label>
+            <label class="full">Type de chambre
+              <select name="room" id="booking-room"><option value="">Toutes les chambres</option></select>
+            </label>
+            <label>Adultes<input type="number" name="adults" min="1" max="16" value="2" required></label>
+            <label>Enfants<input type="number" name="children" min="0" max="4" value="0" required></label>
+            <label class="full">Code spécial<input name="promo" autocomplete="off" placeholder="Facultatif"></label>
+            <div class="full booking-actions"><span></span><button class="btn" type="submit">Réserver</button></div>
+          </form>
+          <p id="booking-status-1" class="status booking-status" role="status" aria-live="polite"></p>
+        </div>
+      </div>
+    </section>
+
+    <section class="booking-step" data-step="2" hidden>
+      <h2>Chambres disponibles</h2>
+      <p>Les chambres affichées sont disponibles pour vos dates. Choisissez une catégorie pour continuer.</p>
+      <div id="booking-availability" class="availability-grid" aria-live="polite"></div>
+      <div class="booking-actions"><button class="btn ghost" type="button" data-back="1">Retour</button><span></span></div>
+      <p id="booking-status-2" class="status booking-status" role="status" aria-live="polite"></p>
+    </section>
+
+    <section class="booking-step" data-step="3" hidden>
+      <h2>Vos informations et le paiement test</h2>
+      <form id="booking-step-3" class="booking-grid">
+        <label>Prénom<input name="first" autocomplete="given-name" required></label>
+        <label>Nom<input name="last" autocomplete="family-name" required></label>
+        <label>E-mail<input type="email" name="email" autocomplete="email" required></label>
+        <label>Téléphone<input type="tel" name="phone" autocomplete="tel" required></label>
+        <label class="full">Remarques (facultatif)<textarea name="notes"></textarea></label>
+        <div class="full booking-recap" id="booking-recap"></div>
+        <div class="full"><p class="eyebrow">Paiement test sécurisé</p><p>Ce mode de test ne débite aucune carte. Aucun numéro de carte ni CVV n’est enregistré.</p>
+          <div class="payment-brands" aria-label="Cartes de test acceptées"><span>VISA</span><span>Mastercard</span><span>CB</span></div>
+        </div>
+        <label class="full">Numéro de carte de test<input name="card" inputmode="numeric" autocomplete="cc-number" maxlength="23" placeholder="4242 4242 4242 4242" required></label>
+        <label>Expiration<input type="month" name="expiry" autocomplete="cc-exp" required></label>
+        <label>CVV de test<input type="password" name="cvv" inputmode="numeric" autocomplete="cc-csc" minlength="3" maxlength="4" required></label>
+        <div class="full booking-actions"><button class="btn ghost" type="button" data-back="2">Retour</button><button class="btn" type="submit">Continuer vers le compte</button></div>
+      </form>
+      <p id="booking-status-3" class="status booking-status" role="status" aria-live="polite"></p>
+    </section>
+
+    <section class="booking-step" data-step="4" hidden>
+      <h2>Créer le compte et confirmer</h2>
+      <div id="booking-auth">
+        <div class="auth-choice"><button class="btn ghost" type="button" data-auth="create">Créer un compte</button><button class="btn ghost" type="button" data-auth="login">J’ai déjà un compte</button></div>
+        <form id="booking-create" class="booking-grid auth-panel" hidden>
+          <label>Prénom<input name="first" autocomplete="given-name" required></label>
+          <label>Nom<input name="last" autocomplete="family-name" required></label>
+          <label>E-mail<input type="email" name="email" autocomplete="email" required></label>
+          <label>Téléphone<input type="tel" name="phone" autocomplete="tel" required></label>
+          <label>Pays<input name="country" autocomplete="country-name" required></label>
+          <label>Mot de passe<input type="password" name="password" autocomplete="new-password" minlength="8" required></label>
+          <div class="full booking-actions"><span></span><button class="btn" type="submit">Créer mon compte</button></div>
+        </form>
+        <form id="booking-otp" class="booking-grid auth-panel" hidden>
+          <label class="full">Code reçu par e-mail<input name="code" inputmode="numeric" pattern="[0-9]{6}" maxlength="6" required></label>
+          <div class="full"><p class="meta">Le code est valable 10 minutes.</p><button class="btn ghost" id="booking-resend" type="button">Renvoyer le code</button></div>
+          <div class="full booking-actions"><span></span><button class="btn" type="submit">Vérifier le code</button></div>
+        </form>
+        <form id="booking-login" class="booking-grid auth-panel" hidden>
+          <label>E-mail<input type="email" name="email" autocomplete="email" required></label>
+          <label>Mot de passe<input type="password" name="password" autocomplete="current-password" required></label>
+          <div class="full booking-actions"><span></span><button class="btn" type="submit">Se connecter</button></div>
+        </form>
+      </div>
+      <div id="booking-confirm" hidden>
+        <p id="booking-connected"></p>
+        <div class="booking-actions"><button class="btn ghost" type="button" data-back="3">Retour</button><button class="btn" id="booking-confirm-button" type="button">Confirmer la réservation</button></div>
+      </div>
+      <p id="booking-status-4" class="status booking-status" role="status" aria-live="polite"></p>
+    </section>
+  </div>
+</main>
+<script type="module" src="js/app.js"></script>
+<script type="module" src="js/booking-flow.js"></script>
+</body>
+</html>

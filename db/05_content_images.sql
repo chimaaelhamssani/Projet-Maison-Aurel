@@ -1,0 +1,28 @@
+SET search_path = public, pg_catalog;
+
+ALTER TABLE hotel ADD COLUMN IF NOT EXISTS adresse_source VARCHAR(300);
+ALTER TABLE hotel ADD COLUMN IF NOT EXISTS telephone_source VARCHAR(50);
+ALTER TABLE hotel ADD COLUMN IF NOT EXISTS email_source VARCHAR(120);
+ALTER TABLE hotel ADD COLUMN IF NOT EXISTS horaires TEXT;
+ALTER TABLE hotel ADD COLUMN IF NOT EXISTS devise VARCHAR(10) NOT NULL DEFAULT 'EUR';
+ALTER TABLE categorie_chambre ADD COLUMN IF NOT EXISTS image_url VARCHAR(300);
+ALTER TABLE service ADD COLUMN IF NOT EXISTS image_url VARCHAR(300);
+ALTER TABLE offre ADD COLUMN IF NOT EXISTS image_url VARCHAR(300);
+ALTER TABLE forfait ADD COLUMN IF NOT EXISTS image_url VARCHAR(300);
+ALTER TABLE chambre ADD COLUMN IF NOT EXISTS image_url VARCHAR(300);
+
+CREATE TABLE IF NOT EXISTS parametre (
+  cle VARCHAR(80) PRIMARY KEY,
+  valeur TEXT NOT NULL,
+  modifie_le TIMESTAMPTZ NOT NULL DEFAULT now()
+);
+
+CREATE TABLE IF NOT EXISTS otp_request (
+  id_otp_request BIGSERIAL PRIMARY KEY,
+  email VARCHAR(120) NOT NULL,
+  usage_code VARCHAR(20) NOT NULL,
+  requested_at TIMESTAMPTZ NOT NULL DEFAULT now()
+);
+
+CREATE INDEX IF NOT EXISTS idx_otp_request_email_usage_time
+  ON otp_request(email, usage_code, requested_at);

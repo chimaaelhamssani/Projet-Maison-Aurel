@@ -1,0 +1,203 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Maison Aurel | Hôtel parisien au cœur du Marais</title>
+  <meta name="description" content="Maison Aurel, une maison parisienne généreuse, intime et ouverte sur la ville.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600&family=Jost:wght@400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body data-page="home">
+<main>
+  <section class="hero home-hero" id="hero-media">
+    <div class="hero-media">
+      <video class="hero-video" id="hero-video-a" muted playsinline preload="metadata" aria-hidden="true"></video>
+      <video class="hero-video" id="hero-video-b" muted playsinline preload="metadata" aria-hidden="true"></video>
+      <img class="hero-fallback-img" id="hero-fallback" src="https://cheapfortrip.com/blog/app/uploads/2023/03/best-hotels-paris_hotel-lutetia-exterior_facebook.jpeg" alt="Façade extérieure de l'hôtel Lutetia à Paris, Maison Aurel" loading="eager">
+      <div class="hero-overlay"></div>
+    </div>
+    <div class="wrap hero-in">
+      <p class="brach-kicker">Maison Aurel · Paris</p>
+      <h1>MAISON AUREL</h1>
+      <p>Une maison ouverte sur Paris</p>
+      <form class="bookbar pill" id="hb" action="booking.html" method="get" novalidate>
+        <label class="f-room"><span>Votre chambre</span><select name="room" id="hb-room"><option value="">Toutes les chambres</option></select></label>
+        <div class="f-dates">
+          <label><span>Arrivée</span><input type="date" name="arrival" required></label>
+          <i class="sym" aria-hidden="true"></i>
+          <label><span>Départ</span><input type="date" name="departure" required></label>
+        </div>
+        <div class="f-who">
+          <label><span>Adultes</span><select name="adults"><option>1</option><option selected>2</option><option>3</option><option>4</option></select></label>
+          <label><span>Enfants</span><select name="children"><option selected>0</option><option>1</option><option>2</option><option>3</option></select></label>
+        </div>
+        <button class="btn" type="submit">Vérifier la disponibilité</button>
+      </form>
+      <p id="hb-status" role="status" aria-live="polite">Choisissez vos dates pour découvrir les chambres disponibles.</p>
+    </div>
+    <div class="hero-tour-ui" hidden></div>
+    <button class="hero-son" id="hero-son-toggle" type="button" aria-label="Activer le son" aria-pressed="false" hidden></button>
+    <audio id="hero-ambience" preload="none"></audio>
+  </section>
+
+  <section class="brach-intro" id="hotel" data-brach-reveal>
+    <div class="brach-intro-copy">
+      <p class="brach-kicker">Maison Aurel</p>
+      <h2>Une maison généreuse, vivante et profondément parisienne.</h2>
+      <p>Dans le Marais, Maison Aurel compose une hospitalité où le design, la culture et le plaisir de recevoir se répondent naturellement. Les matières chaleureuses, les objets choisis et les espaces ouverts invitent à prendre le temps, à se retrouver et à partager.</p>
+      <a class="brach-link" href="#maison">Découvrir la maison</a>
+    </div>
+    <div class="brach-intro-image">
+      <img src="images/v4/home-salon.jpg" alt="Salon lumineux de Maison Aurel" loading="lazy">
+    </div>
+  </section>
+
+  <section class="brach-design" id="maison" data-brach-reveal>
+    <div class="brach-design-copy">
+      <p class="brach-kicker">Le caractère</p>
+      <h2>Une adresse faite de contrastes et de détails.</h2>
+      <p>Bois patiné, pierre claire, verre, cuir et lignes contemporaines donnent à la maison son allure. Chaque pièce garde une présence simple, tandis que les œuvres, les livres et les objets racontent une autre façon d’habiter Paris.</p>
+      <a class="brach-link" href="rooms.html">Explorer les espaces</a>
+    </div>
+    <div class="brach-design-gallery">
+      <img src="images/v2/intro.jpg" alt="Intérieur élégant de Maison Aurel" loading="lazy">
+      <img src="images/v4/home-salon.jpg" alt="Salon convivial de Maison Aurel" loading="lazy">
+    </div>
+  </section>
+
+  <section class="brach-gallery" data-brach-reveal>
+    <div class="brach-gallery-head">
+      <p class="brach-kicker">Une maison à parcourir</p>
+      <h2>Des espaces qui invitent à la découverte.</h2>
+    </div>
+    <div class="brach-gallery-stage" data-brach-gallery>
+      <figure>
+        <img src="images/room1.jpg" alt="Chambre claire de Maison Aurel" loading="lazy">
+        <figcaption><span>01</span><b>La chambre</b></figcaption>
+      </figure>
+      <div class="brach-gallery-controls">
+        <button type="button" data-brach-prev aria-label="Image précédente">←</button>
+        <span data-brach-counter>01 / 05</span>
+        <button type="button" data-brach-next aria-label="Image suivante">→</button>
+      </div>
+      <div hidden data-brach-images>
+        <span data-src="images/room1.jpg" data-alt="Chambre claire de Maison Aurel" data-caption="La chambre"></span>
+        <span data-src="images/room2.jpg" data-alt="Salon de chambre de Maison Aurel" data-caption="Le salon"></span>
+        <span data-src="images/room3.jpg" data-alt="Suite lumineuse de Maison Aurel" data-caption="La suite"></span>
+        <span data-src="images/room4.jpg" data-alt="Salle de bain raffinée de Maison Aurel" data-caption="La salle de bain"></span>
+        <span data-src="images/room5.jpg" data-alt="Détail de chambre de Maison Aurel" data-caption="Les détails"></span>
+      </div>
+    </div>
+  </section>
+
+  <section class="brach-rooms" data-brach-reveal>
+    <div class="brach-rooms-copy">
+      <p class="brach-kicker">Chambres &amp; Suites</p>
+      <h2>Votre séjour, à votre mesure.</h2>
+      <p>Des chambres baignées de lumière, des suites généreuses et des espaces pensés pour les séjours en famille ou les escapades à deux. Chaque catégorie associe confort, matériaux nobles et attention au détail.</p>
+      <a class="brach-link" href="rooms.html">Découvrir les chambres &amp; suites</a>
+    </div>
+    <div class="brach-rooms-images" id="home-room-images" aria-label="Photos de chambres et suites"></div>
+  </section>
+
+  <section class="brach-table" data-brach-reveal>
+    <div class="brach-table-head">
+      <p class="brach-kicker">Restaurant · Bar · Pâtisserie</p>
+      <h2>La table, le bar et les douceurs de la maison.</h2>
+      <p>Du petit-déjeuner au dernier verre, les espaces de Maison Aurel suivent le rythme de la journée avec une cuisine généreuse, des créations saisonnières et une ambiance toujours ouverte au partage.</p>
+    </div>
+    <div class="brach-table-grid">
+      <article>
+        <img src="images/v4/home-restaurant.jpg" alt="Table dressée pour un repas à Maison Aurel" loading="lazy">
+        <p class="brach-kicker">Le restaurant</p>
+        <h3>Une cuisine au goût du moment</h3>
+        <a class="brach-link" href="restaurant.html">Découvrir le restaurant</a>
+      </article>
+      <article>
+        <img src="images/v3/rest-cocktail.jpg" alt="Cocktail préparé au bar" loading="lazy">
+        <p class="brach-kicker">Le bar</p>
+        <h3>Les soirées commencent ici</h3>
+        <a class="brach-link" href="restaurant.html#cartes">Voir les cartes</a>
+      </article>
+      <article>
+        <img src="images/v3/rest-pastry.jpg" alt="Créations pâtissières de la maison" loading="lazy">
+        <p class="brach-kicker">La pâtisserie</p>
+        <h3>Une douceur à partager</h3>
+        <a class="brach-link" href="restaurant.html#cartes">Découvrir les douceurs</a>
+      </article>
+    </div>
+  </section>
+
+  <section class="brach-wellness" data-brach-reveal>
+    <div class="brach-wellness-media">
+      <img src="images/v4/home-spa.jpg" alt="Piscine intérieure lumineuse" loading="lazy">
+      <img src="images/v4/spa-treatment-home.jpg" alt="Soin de bien-être dans un espace calme" loading="lazy">
+    </div>
+    <div class="brach-wellness-copy">
+      <p class="brach-kicker"> &amp; Suites de soins</p>
+      <h2>Retrouver son rythme, dans un espace pensé pour le corps.</h2>
+      <p>Entre mouvement, eau et gestes précis, Maison Aurel propose une parenthèse de bien-être. Piscine, espace de détente, soins du visage et du corps composent une expérience où l’énergie et le calme se répondent.</p>
+      <a class="brach-link" href="spa.html">Découvrir le spa</a>
+    </div>
+  </section>
+
+  <section class="brach-experiences" data-brach-reveal>
+    <div class="brach-experiences-head">
+      <p class="brach-kicker">Expériences</p>
+      <h2>Des moments à vivre avec Paris.</h2>
+      <p>Une promenade, un atelier, un dîner ou une escapade de quelques jours: chaque expérience donne à votre séjour une couleur différente.</p>
+    </div>
+    <div class="brach-experience-grid">
+      <article>
+        <img src="images/v3/exp-breakfast.jpg" alt="Petit-déjeuner partagé à Maison Aurel" loading="lazy">
+        <h3>La douceur du matin</h3>
+        <a class="brach-link" href="restaurant.html">Découvrir</a>
+      </article>
+      <article>
+        <img src="images/v3/guide-marais.jpg" alt="Rue du Marais à parcourir à pied" loading="lazy">
+        <h3>Paris à pied</h3>
+        <a class="brach-link" href="guides.html">Découvrir</a>
+      </article>
+      <article>
+        <img src="images/v3/rest-veg.jpg" alt="Table dressée pour une soirée à deux" loading="lazy">
+        <h3>Une soirée à deux</h3>
+        <a class="brach-link" href="restaurant.html">Découvrir</a>
+      </article>
+      <article>
+        <img src="images/spa-gym.jpg" alt="Salle de sport lumineuse" loading="lazy">
+        <h3>Le mouvement retrouvé</h3>
+        <a class="brach-link" href="spa.html">Découvrir</a>
+      </article>
+    </div>
+  </section>
+
+  <section class="brach-location" data-brach-reveal>
+    <div class="brach-location-copy">
+      <p class="brach-kicker">Nous trouver</p>
+      <h2 id="home-hotel-name">Maison Aurel</h2>
+      <p>Adresse : <span id="home-hotel-address"></span></p>
+      <p>Téléphone : <span id="home-hotel-phone"></span></p>
+      <p>E-mail : <span id="home-hotel-email"></span></p>
+      <p id="home-location-note" role="status" hidden></p>
+      <a class="brach-link" id="home-map-link" target="_blank" rel="noopener noreferrer" hidden>Ouvrir dans Google Maps</a>
+    </div>
+    <div class="brach-location-map">
+      <iframe id="home-map" title="Localisation de Maison Aurel" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+    </div>
+  </section>
+
+  <section class="brach-faq" id="home-faq" data-brach-reveal>
+    <div class="brach-faq-head">
+      <p class="brach-kicker">Questions fréquentes</p>
+      <h2>Avant votre séjour.</h2>
+    </div>
+    <div class="home-faq-list" aria-live="polite"><p class="meta">Quelques réponses pour préparer votre séjour.</p></div>
+  </section>
+</main>
+<script type="module" src="js/app.js"></script>
+<script type="module" src="js/brach-home.js"></script>
+</body>
+</html>
