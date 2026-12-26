@@ -1,0 +1,128 @@
+﻿type,table_fonction,route,methode_java,page_bouton_front,test,statut
+route,,/api/admin/hotels,GET,js\staff.js:163; js\staff.js:216,Non déduit de l'inventaire statique,appel front détecté
+route,,/api/admin/{},GET,js\staff.js:106; js\staff.js:163; js\staff.js:216; js\staff.js:216; js\staff.js:216; js\staff.js:415; js\staff.js:415; js\staff.js:416; js\staff.js:416; js\staff.js:416; js\staff.js:458,Non déduit de l'inventaire statique,appel front détecté
+route,,/api/admin/tarifs,GET,js\staff.js:163; js\staff.js:416,Non déduit de l'inventaire statique,appel front détecté
+route,,/api/admin/tarifs,POST,js\staff.js:168; js\staff.js:438,Non déduit de l'inventaire statique,appel front détecté
+route,,/api/admin/tarifs/{}/{},PUT,js\staff.js:430,Non déduit de l'inventaire statique,appel front détecté
+route,,/api/admin/{},POST,js\staff.js:168; js\staff.js:269; js\staff.js:438,Non déduit de l'inventaire statique,appel front détecté
+route,,/api/admin/{}/{},PUT,js\staff.js:172; js\staff.js:249,Non déduit de l'inventaire statique,appel front détecté
+route,,/api/admin/{}/{},DELETE,js\staff.js:176,Non déduit de l'inventaire statique,appel front détecté
+route,,/api/admin/comptes/{}/statut,POST,js\staff.js:475,Non déduit de l'inventaire statique,appel front détecté
+route,,/api/admin/employes,POST,js\staff.js:168; js\staff.js:269,Non déduit de l'inventaire statique,appel front détecté
+route,,/api/admin/employes/{},PUT,js\staff.js:172; js\staff.js:249,Non déduit de l'inventaire statique,appel front détecté
+route,,/api/auth/inscription,POST,js\espace-api.js:50,Non déduit de l'inventaire statique,appel front détecté
+route,,/api/auth/verifier,POST,js\espace-api.js:83,Non déduit de l'inventaire statique,appel front détecté
+route,,/api/auth/renvoyer-code,POST,js\espace-api.js:91,Non déduit de l'inventaire statique,appel front détecté
+route,,/api/auth/mot-de-passe-oublie,POST,js\espace-api.js:125; js\espace-api.js:187,Non déduit de l'inventaire statique,appel front détecté
+route,,/api/auth/verifier-reset,POST,js\espace-api.js:174,Non déduit de l'inventaire statique,appel front détecté
+route,,/api/auth/reinitialiser,POST,js\espace-api.js:209,Non déduit de l'inventaire statique,appel front détecté
+route,,/api/auth/connexion,POST,js\espace-api.js:108,Non déduit de l'inventaire statique,appel front détecté
+route,,/api/configuration,GET,js\app.js:8; js\espace-api.js:633; js\espace-api.js:256; js\staff.js:185,Non déduit de l'inventaire statique,appel front détecté
+route,,/api/admin/configuration,PUT,js\staff.js:204,Non déduit de l'inventaire statique,appel front détecté
+route,,/api/categories,GET,js\api.js:63; js\espace-api.js:254; js\staff.js:61,Non déduit de l'inventaire statique,appel front détecté
+route,,/api/services,GET,js\app.js:211; js\espace-api.js:254; js\staff.js:279,Non déduit de l'inventaire statique,appel front détecté
+route,,/api/evenements,GET,js\app.js:49,Non déduit de l'inventaire statique,appel front détecté
+route,,/api/faq,GET,js\app.js:64; js\espace-api.js:633,Non déduit de l'inventaire statique,appel front détecté
+route,,/api/forfaits,GET,js\app.js:382,Non déduit de l'inventaire statique,appel front détecté
+route,,/api/offres,GET,js\app.js:227; js\app.js:249; js\espace-api.js:629; js\espace-api.js:257,Non déduit de l'inventaire statique,appel front détecté
+route,,/api/offres-eligibles,GET,js\app.js:445,Non déduit de l'inventaire statique,appel front détecté
+route,,/api/disponibilites,GET,js\api.js:86; js\espace-api.js:520; js\staff.js:300; js\staff.js:409,Non déduit de l'inventaire statique,appel front détecté
+route,,/api/reservations,GET,js\espace-api.js:253; js\staff.js:61,Non déduit de l'inventaire statique,appel front détecté
+route,,/api/reservations,POST,js\app.js:496; js\staff.js:363,Non déduit de l'inventaire statique,appel front détecté
+route,,/api/reservations/{},PUT,js\espace-api.js:602,Non déduit de l'inventaire statique,appel front détecté
+route,,/api/reservations/{}/annuler,POST,js\espace-api.js:597; js\staff.js:315,Non déduit de l'inventaire statique,appel front détecté
+route,,/api/reservations/{}/annuler-hotel,POST,js\staff.js:319,Non déduit de l'inventaire statique,appel front détecté
+route,,/api/reservations/{}/confirmer,POST,Aucun appel statique détecté,Non déduit de l'inventaire statique,route sans appel front détecté
+route,,/api/checkin/{},POST,js\staff.js:310,Non déduit de l'inventaire statique,appel front détecté
+route,,/api/checkout/{},POST,js\staff.js:322,Non déduit de l'inventaire statique,appel front détecté
+route,,/api/sejours,GET,js\espace-api.js:407; js\espace-api.js:253; js\staff.js:61; js\staff.js:74,Non déduit de l'inventaire statique,appel front détecté
+route,,/api/sejours/{}/prolonger,POST,js\espace-api.js:494,Non déduit de l'inventaire statique,appel front détecté
+route,,/api/avis,GET,js\espace-api.js:255,Non déduit de l'inventaire statique,appel front détecté
+route,,/api/avis,POST,js\espace-api.js:512,Non déduit de l'inventaire statique,appel front détecté
+route,,/api/reclamations,GET,js\espace-api.js:255; js\staff.js:118,Non déduit de l'inventaire statique,appel front détecté
+route,,/api/reclamations,POST,js\espace-api.js:506,Non déduit de l'inventaire statique,appel front détecté
+route,,/api/reclamations/{}/statut,PUT,js\staff.js:325,Non déduit de l'inventaire statique,appel front détecté
+route,,/api/consommations/{},GET,js\espace-api.js:407; js\staff.js:279,Non déduit de l'inventaire statique,appel front détecté
+route,,/api/consommations,POST,js\staff.js:292,Non déduit de l'inventaire statique,appel front détecté
+route,,/api/consommations/{}/statut,POST,js\staff.js:294,Non déduit de l'inventaire statique,appel front détecté
+route,,/api/factures,GET,js\espace-api.js:253; js\staff.js:81,Non déduit de l'inventaire statique,appel front détecté
+route,,/api/paiements,GET,js\espace-api.js:253; js\staff.js:81,Non déduit de l'inventaire statique,appel front détecté
+route,,/api/client/paiements,POST,js\espace-api.js:576,Non déduit de l'inventaire statique,appel front détecté
+route,,/api/paiements,POST,js\staff.js:380,Non déduit de l'inventaire statique,appel front détecté
+route,,/api/paiements/{}/remboursement/terminer,POST,js\staff.js:390,Non déduit de l'inventaire statique,appel front détecté
+route,,/api/stats/occupation,GET,js\staff.js:45,Non déduit de l'inventaire statique,appel front détecté
+route,,/api/stats/mouvements,GET,js\staff.js:46,Non déduit de l'inventaire statique,appel front détecté
+route,,/api/stats/chambres,GET,js\staff.js:46,Non déduit de l'inventaire statique,appel front détecté
+route,,/api/stats/services,GET,js\staff.js:46,Non déduit de l'inventaire statique,appel front détecté
+route,,/api/stats/fidelite,GET,js\clientmenu.js:38; js\espace-api.js:254; js\staff.js:45,Non déduit de l'inventaire statique,appel front détecté
+route,,/api/moi,GET,js\api.js:47,Non déduit de l'inventaire statique,appel front détecté
+route,,/api/moi,PUT,js\espace-api.js:460,Non déduit de l'inventaire statique,appel front détecté
+route,,/api/contact,POST,js\app.js:34,Non déduit de l'inventaire statique,appel front détecté
+route,,/api/client/options,GET,js\app.js:296; js\espace-api.js:255,Non déduit de l'inventaire statique,appel front détecté
+route,,/api/client/options,PUT,js\espace-api.js:501,Non déduit de l'inventaire statique,appel front détecté
+route,,/api/client/supprimer-compte,POST,js\espace-api.js:447,Non déduit de l'inventaire statique,appel front détecté
+route,,/api/client/favoris/{},POST,js\app.js:319,Non déduit de l'inventaire statique,appel front détecté
+route,,/api/client/favoris/{},DELETE,js\app.js:316; js\espace-api.js:438,Non déduit de l'inventaire statique,appel front détecté
+route,,/api/shifts,GET,js\staff.js:104,Non déduit de l'inventaire statique,appel front détecté
+route,,/api/shifts,POST,js\staff.js:397,Non déduit de l'inventaire statique,appel front détecté
+route,,/api/shifts/{}/annuler,PUT,js\staff.js:345,Non déduit de l'inventaire statique,appel front détecté
+route,,/api/rooms,GET,js\staff.js:112,Non déduit de l'inventaire statique,appel front détecté
+route,,/api/rooms/{}/status,PUT,js\staff.js:350,Non déduit de l'inventaire statique,appel front détecté
+route,,/api/service-requests,GET,js\espace-api.js:256; js\staff.js:88,Non déduit de l'inventaire statique,appel front détecté
+route,,/api/service-requests,POST,js\espace-api.js:472,Non déduit de l'inventaire statique,appel front détecté
+route,,/api/service-requests/status,PUT,js\staff.js:330,Non déduit de l'inventaire statique,appel front détecté
+route,,/api/laundry/orders,GET,js\espace-api.js:256; js\staff.js:92,Non déduit de l'inventaire statique,appel front détecté
+route,,/api/laundry/orders,POST,js\espace-api.js:481,Non déduit de l'inventaire statique,appel front détecté
+route,,/api/laundry/orders/{}/status,PUT,js\staff.js:339,Non déduit de l'inventaire statique,appel front détecté
+route,,/api/admin/role-permissions,GET,js\staff.js:163; js\staff.js:216; js\staff.js:415; js\staff.js:458,Non déduit de l'inventaire statique,appel front détecté
+route,,/api/admin/employes,GET,js\staff.js:106; js\staff.js:163; js\staff.js:216,Non déduit de l'inventaire statique,appel front détecté
+route,,/api/admin/role-permissions/{}/{},POST,js\staff.js:457,Non déduit de l'inventaire statique,appel front détecté
+route,,/api/admin/role-permissions/{}/{},PUT,js\staff.js:464,Non déduit de l'inventaire statique,appel front détecté
+route,,/api/admin/audit,GET,js\staff.js:163; js\staff.js:415,Non déduit de l'inventaire statique,appel front détecté
+table,avis,,,,Code SQL/Java statique,référence détectée
+table,categorie_chambre,,,,Code SQL/Java statique,référence détectée
+table,chambre,,,,Code SQL/Java statique,référence détectée
+table,client,,,,Code SQL/Java statique,référence détectée
+table,client_option,,,,Code SQL/Java statique,référence détectée
+table,code_otp,,,,Code SQL/Java statique,référence détectée
+table,comprendre,,,,Code SQL/Java statique,référence détectée
+table,compte,,,,Code SQL/Java statique,référence détectée
+table,consommer,,,,Code SQL/Java statique,référence détectée
+table,employe,,,,Code SQL/Java statique,référence détectée
+table,employe_compte,,,,Code SQL/Java statique,référence détectée
+table,equipement,,,,Code SQL/Java statique,référence détectée
+table,equiper,,,,Code SQL/Java statique,référence détectée
+table,evenement,,,,Code SQL/Java statique,référence détectée
+table,facture,,,,Code SQL/Java statique,référence détectée
+table,faq,,,,Code SQL/Java statique,référence détectée
+table,forfait,,,,Code SQL/Java statique,référence détectée
+table,fusion_archive_reservation_validation,,,,Code SQL/Java statique,sans référence détectée
+table,hotel,,,,Code SQL/Java statique,référence détectée
+table,journal_audit,,,,Code SQL/Java statique,référence détectée
+table,offre,,,,Code SQL/Java statique,référence détectée
+table,otp_request,,,,Code SQL/Java statique,référence détectée
+table,paiement,,,,Code SQL/Java statique,référence détectée
+table,planning_shift,,,,Code SQL/Java statique,référence détectée
+table,reclamation,,,,Code SQL/Java statique,référence détectée
+table,reservation,,,,Code SQL/Java statique,référence détectée
+table,role,,,,Code SQL/Java statique,référence détectée
+table,role_permission,,,,Code SQL/Java statique,référence détectée
+table,saison,,,,Code SQL/Java statique,référence détectée
+table,sejour,,,,Code SQL/Java statique,référence détectée
+table,service,,,,Code SQL/Java statique,référence détectée
+table,tarifer,,,,Code SQL/Java statique,référence détectée
+fonction,F01 — Recherche de chambres,,,booking.html,présence des fichiers uniquement,fichier d'écran présent; exécution non déduite
+fonction,F02 — Création de réservation,,,booking.html,présence des fichiers uniquement,fichier d'écran présent; exécution non déduite
+fonction,F03 — Modification de réservation,,,js/espace-api.js,présence des fichiers uniquement,fichier d'écran présent; exécution non déduite
+fonction,F04 — Annulation de réservation,,,js/espace-api.js; js/staff.js,présence des fichiers uniquement,fichier d'écran présent; exécution non déduite
+fonction,F05 — Acompte et paiement,,,js/espace-api.js; js/staff.js,présence des fichiers uniquement,fichier d'écran présent; exécution non déduite
+fonction,F06 — Check-in,,,js/staff.js,présence des fichiers uniquement,fichier d'écran présent; exécution non déduite
+fonction,F07 — Consommations,,,js/espace-api.js; js/staff.js,présence des fichiers uniquement,fichier d'écran présent; exécution non déduite
+fonction,F08 — Blanchisserie,,,blanchisserie.html; js/staff.js,présence des fichiers uniquement,fichier d'écran présent; exécution non déduite
+fonction,F09 — Note et facture du séjour,,,sejour.html; releve.html,présence des fichiers uniquement,fichier d'écran présent; exécution non déduite
+fonction,F10 — Check-out et facture finale,,,js/staff.js,présence des fichiers uniquement,fichier d'écran présent; exécution non déduite
+fonction,F11 — Tableau de bord,,,js/staff.js,présence des fichiers uniquement,fichier d'écran présent; exécution non déduite
+fonction,F12 — Administration des référentiels,,,js/staff.js,présence des fichiers uniquement,fichier d'écran présent; exécution non déduite
+fonction,F13 — Comptes et OTP,,,signup.html; login.html,présence des fichiers uniquement,fichier d'écran présent; exécution non déduite
+fonction,F14 — Espace client,,,account.html,présence des fichiers uniquement,fichier d'écran présent; exécution non déduite
+fonction,F15 — Planning du personnel,,,js/staff.js,présence des fichiers uniquement,fichier d'écran présent; exécution non déduite

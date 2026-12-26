@@ -1,0 +1,59 @@
+:::
+COMPTE: id_compte, email, mot_de_passe, email_verifie, statut, date_creation
+GENERER, 0N COMPTE, 11 CODE_OTP
+CODE_OTP: id_code, code_hache, usage_code, date_expiration, nb_tentatives, utilise
+:
+ROLE: id_role, code_role, libelle, departement
+:::
+
+IDENTIFIER, 01 COMPTE, 11 EMPLOYE
+CONNECTER, 01 COMPTE, 01 CLIENT
+:
+DEPOSER, 0N CLIENT, 11 RECLAMATION
+RECLAMATION: id_reclamation, type_concerne, message, date_reclamation, statut
+ATTRIBUER, 0N ROLE, 11 EMPLOYE
+:
+
+CLIENT: id_client, civilite, nom, prenom, email, telephone, pays, num_piece_identite
+EFFECTUER, 0N CLIENT, 11 RESERVATION
+SAISIR, 0N EMPLOYE, 01 RESERVATION
+TRAITER, 0N EMPLOYE, 01 RECLAMATION
+EMPLOYE: id_employe, nom, prenom, telephone, date_embauche
+EMPLOYER, 0N HOTEL, 11 EMPLOYE
+
+PAIEMENT: id_paiement, date_paiement, montant, type_paiement, mode_paiement
+REGLER, 0N RESERVATION, 11 PAIEMENT
+RESERVATION: num_reservation, date_reservation, date_arrivee, date_depart, nb_adultes, nb_enfants, statut, montant_prevu, remarques
+ENCAISSER, 0N EMPLOYE, 01 PAIEMENT
+ACCUEILLIR, 0N EMPLOYE, 11 SEJOUR
+PUBLIER, 0N HOTEL, 11 OFFRE
+OFFRE: id_offre, code_offre, titre, description, taux_remise, date_debut, date_fin, image
+
+CHOISIR, 0N FORFAIT, 01 RESERVATION
+AFFECTER, 0N CHAMBRE, 01 RESERVATION
+CONCRETISER, 01 RESERVATION, 11 SEJOUR
+SEJOUR: num_sejour, date_checkin, date_checkout
+CLOTURER, 0N EMPLOYE, 01 SEJOUR
+HOTEL: id_hotel, nom, adresse, ville, telephone, email, taxe_sejour, taux_tva, taux_acompte
+
+FORFAIT: id_forfait, libelle, description, prix
+CHAMBRE: num_chambre, etage, etat
+DEMANDER, 0N CATEGORIE_CHAMBRE, 11 RESERVATION
+NOTER, 01 SEJOUR, 11 AVIS
+FACTURER, 01 SEJOUR, 11 FACTURE
+VENDRE, 0N HOTEL, 11 FORFAIT
+
+COMPRENDRE, 0N FORFAIT, 0N SERVICE: quantite_incluse
+CLASSER, 0N CATEGORIE_CHAMBRE, 11 CHAMBRE
+AVIS: id_avis, note, commentaire, date_avis
+CONSOMMER, 0N SEJOUR, 0N SERVICE: _date_heure, quantite, prix_applique, statut
+FACTURE: num_facture, date_emission, montant_nuitees, montant_services, montant_tva, montant_taxe_sejour, total_ttc
+PROPOSER, 0N HOTEL, 11 SERVICE
+
+EQUIPEMENT: id_equipement, libelle, type_equipement
+EQUIPER, 0N CATEGORIE_CHAMBRE, 0N EQUIPEMENT: quantite
+CATEGORIE_CHAMBRE: id_categorie, libelle, description, capacite, superficie, type_lit, prix_base, image
+POSSEDER, 0N HOTEL, 11 CATEGORIE_CHAMBRE
+TARIFER, 0N CATEGORIE_CHAMBRE, 0N SAISON: prix_nuit
+SAISON: id_saison, libelle, date_debut, date_fin
+SERVICE: id_service, libelle, type_service, prix_unitaire, disponible
