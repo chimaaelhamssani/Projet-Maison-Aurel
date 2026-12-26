@@ -1,0 +1,334 @@
+<!doctype html><html lang="fr"><head><meta charset="utf-8"><title>MAISON AUREL — Soutenance</title>
+<style>
+@page { size: 13.333in 7.5in; margin: 0; }
+* { box-sizing: border-box; }
+html, body { margin: 0; padding: 0; background: #d9d4ca; font-family: "Segoe UI", Arial, sans-serif; color: #1F2933; }
+.slide { position: relative; width: 1280px; height: 720px; overflow: hidden; background: #F7F4EE; page-break-after: always; margin: 0 auto; }
+@media print { html, body { background: #fff; } .slide { margin: 0; } }
+.topbar { position: absolute; left: 0; top: 0; width: 100%; height: 8px; background: #C9A36A; }
+header { position: absolute; left: 48px; top: 22px; width: 1184px; display: flex; justify-content: space-between; align-items: baseline; }
+header h2 { margin: 0; font-size: 28px; color: #18352F; letter-spacing: -.3px; }
+header .section { font-size: 11px; font-weight: 700; color: #B08A4F; letter-spacing: 1.2px; }
+footer { position: absolute; left: 48px; bottom: 14px; width: 1184px; display: flex; justify-content: space-between; font-size: 10px; color: #7A7469; letter-spacing: .4px; border-top: 1px solid #E4DED2; padding-top: 7px; }
+.source { position: absolute; left: 48px; right: 48px; bottom: 44px; margin: 0; font-size: 12px; color: #64748B; text-align: right; }
+.grid2 { position: absolute; left: 48px; top: 88px; width: 1184px; display: grid; grid-template-columns: 1fr 1fr; gap: 16px; }
+.grid3 { position: absolute; left: 48px; top: 92px; width: 1184px; display: grid; grid-template-columns: 1fr 1fr 1fr; gap: 16px; }
+.grid4 { position: absolute; left: 48px; top: 96px; width: 1184px; display: grid; grid-template-columns: repeat(4, 1fr); gap: 14px; }
+.grid5 { position: absolute; left: 48px; top: 110px; width: 1184px; display: grid; grid-template-columns: repeat(5, 1fr); gap: 12px; }
+.card { background: #fff; border: 1px solid #E4DED2; border-left: 5px solid #C9A36A; border-radius: 9px; padding: 16px 18px; min-height: 120px; }
+.card.green { border-left-color: #2F7D6D; } .card.red { border-left-color: #A33A32; } .card.gold { border-left-color: #C9A36A; }
+.card h3 { margin: 0 0 8px; font-size: 16px; color: #18352F; }
+.card p { margin: 0; font-size: 14px; line-height: 1.42; }
+.grid5 .card { min-height: 250px; } .grid5 .card h3 { font-size: 16px; } .grid5 .card p { font-size: 14px; }
+.grid4 .card { min-height: 260px; } .grid4 .card p { font-size: 15px; line-height: 1.6; }
+.bullets { position: absolute; left: 70px; top: 100px; width: 1130px; margin: 0; padding: 0 0 0 22px; }
+.bullets li { font-size: 21px; line-height: 1.45; margin-bottom: 18px; color: #1F2933; }
+.rules { position: absolute; left: 48px; top: 86px; width: 1184px; display: grid; grid-template-columns: 1fr 1fr; gap: 13px; }
+.rule { background: #fff; border: 1px solid #E4DED2; border-radius: 9px; padding: 13px 16px; display: flex; gap: 14px; align-items: flex-start; min-height: 86px; }
+.rule b { flex: 0 0 48px; height: 38px; border-radius: 50%; background: #18352F; color: #fff; display: flex; align-items: center; justify-content: center; font-size: 13px; }
+.rule span { font-size: 14px; line-height: 1.42; }
+.dict { position: absolute; left: 48px; top: 84px; width: 1184px; display: grid; grid-template-columns: 1fr 1fr; gap: 9px; }
+.dict .card { min-height: 104px; padding: 11px 14px; } .dict .card h3 { font-size: 14px; margin-bottom: 4px; } .dict .card p { font-size: 11.5px; line-height: 1.32; }
+.diagram-wrap { position: absolute; left: 40px; top: 78px; width: 1200px; height: 576px; background: #fff; border: 1px solid #E4DED2; border-radius: 10px; display: flex; align-items: center; justify-content: center; overflow: hidden; }
+.diagram { width: 100%; height: 100%; object-fit: contain; }
+.stats { position: absolute; left: 48px; top: 96px; width: 1184px; display: grid; grid-template-columns: repeat(4, 1fr); gap: 16px; }
+.stats.small { top: auto; bottom: 62px; grid-template-columns: repeat(5, 1fr); gap: 12px; }
+.stat { background: #18352F; color: #fff; border-radius: 10px; padding: 16px 18px; display: flex; flex-direction: column; }
+.stat b { font-size: 34px; color: #E7C98F; line-height: 1; } .stat span { font-size: 13px; margin-top: 6px; }
+.stats.small .stat { background: #fff; color: #18352F; border: 1px solid #E4DED2; padding: 10px 14px; }
+.stats.small .stat b { font-size: 24px; color: #18352F; }
+.stats + .grid3 { top: 245px; } .stats + .grid3 .card { min-height: 230px; }
+.grid2.tight { top: 330px; } .grid2.tight .card { min-height: 160px; }
+.mct { position: absolute; left: 48px; top: 112px; width: 1184px; display: grid; grid-template-columns: repeat(6, 1fr); gap: 10px; }
+.mct-step { background: #fff; border: 1px solid #E4DED2; border-top: 5px solid #C9A36A; border-radius: 9px; padding: 16px 12px; min-height: 360px; }
+.mct-step .num { display: inline-flex; width: 28px; height: 28px; align-items: center; justify-content: center; border-radius: 50%; background: #18352F; color: #fff; font-size: 13px; font-weight: 700; margin-bottom: 12px; }
+.mct-step b { display: block; font-size: 15px; color: #18352F; margin-bottom: 8px; } .mct-step p { margin: 0; font-size: 13px; line-height: 1.42; }
+.life { position: absolute; left: 48px; top: 100px; width: 1184px; display: flex; flex-wrap: wrap; align-items: center; gap: 10px; }
+.state { background: #fff; border: 2px solid #C9A36A; border-radius: 9px; padding: 12px 18px; font-weight: 700; font-size: 15px; color: #18352F; min-width: 150px; text-align: center; }
+.state small { display: block; font-weight: 400; font-size: 11px; color: #64748B; margin-top: 4px; }
+.state.red { border-color: #A33A32; color: #A33A32; margin-left: 18px; }
+.arrow { font-size: 20px; color: #C9A36A; }
+.views { position: absolute; left: 48px; top: 84px; width: 1184px; display: grid; grid-template-columns: 1fr 1fr; gap: 10px; }
+.views .card { min-height: 102px; padding: 11px 14px; } .views .card h3 { font-size: 14px; margin-bottom: 4px; } .views .card p { font-size: 12px; line-height: 1.35; }
+.refusal { position: absolute; left: 48px; bottom: 50px; width: 1184px; background: #f5e7e4; border: 1px solid #e0b4ad; color: #7d2b24; border-radius: 8px; padding: 10px 14px; font-size: 12.5px; line-height: 1.4; }
+.refusal code { font-family: Consolas, monospace; font-size: 11.5px; background: #fff; padding: 2px 4px; border-radius: 3px; }
+.shots { position: absolute; left: 40px; top: 78px; width: 1200px; height: 590px; display: flex; gap: 18px; justify-content: center; align-items: stretch; }
+.shots.one { left: 140px; width: 1000px; }
+.shots figure { margin: 0; flex: 1; display: flex; flex-direction: column; min-width: 0; }
+.shots.two figure { max-width: 590px; }
+.shots img { width: 100%; height: 512px; object-fit: contain; object-position: center; border: 1px solid #D8D1C4; border-radius: 8px; background: #fff; box-shadow: 0 2px 8px rgba(0,0,0,.06); }
+.shots.one img { height: 530px; object-fit: contain; }
+.shots figcaption { font-size: 12.5px; color: #18352F; font-weight: 600; text-align: center; padding-top: 9px; line-height: 1.3; }
+.final-line { position: absolute; left: 80px; right: 80px; bottom: 60px; text-align: center; font-size: 16px; line-height: 1.55; color: #18352F; background: #fff; border: 1px solid #E4DED2; border-radius: 10px; padding: 16px; }
+.title-slide, .thanks { background: #18352F; }
+.title-bg { position: absolute; inset: 0; background: radial-gradient(circle at 78% 18%, rgba(201,163,106,.35), transparent 42%), linear-gradient(135deg, #10231f, #18352F 60%, #0d1d1a); }
+.title-content { position: absolute; inset: 0; display: flex; flex-direction: column; align-items: center; justify-content: center; text-align: center; padding: 40px 120px; color: #fff; }
+.eyebrow { color: #C9A36A; letter-spacing: 3px; font-size: 13px; font-weight: 700; margin: 0 0 18px; }
+.title-slide h1 { font-family: Georgia, "Times New Roman", serif; font-size: 70px; font-weight: 400; letter-spacing: 2px; margin: 0 0 8px; }
+.title-slide h2 { font-size: 24px; font-weight: 400; color: #E7C98F; margin: 0 0 26px; }
+.title-slide .subtitle, .thanks .subtitle { font-size: 18px; line-height: 1.6; margin: 0 0 42px; color: #fff; }
+.title-slide .names { font-size: 15px; line-height: 1.7; margin: 0 0 20px; color: #e9e4da; }
+.title-slide .meta { font-size: 13px; color: #C9A36A; letter-spacing: 1px; }
+.thanks h1 { font-family: Georgia, "Times New Roman", serif; font-size: 88px; font-weight: 400; margin: 0; }
+.thanks h2 { font-size: 28px; font-weight: 400; color: #E7C98F; margin: 6px 0 30px; }
+</style></head><body><section class="slide title-slide" data-num="1">
+    <div class="title-bg"></div>
+    <div class="title-content">
+      <p class="eyebrow">SOUTENANCE DE PROJET</p>
+      <h1>MAISON AUREL</h1>
+      <h2>Gestion d'un établissement hôtelier</h2>
+      <p class="subtitle">Sujet 3 · Réservations · Séjours · Services<br>Module Merise et Bases de Données</p>
+      <p class="names">Noms du groupe : <b>à compléter</b><br>Professeur : <b>à compléter</b></p>
+      <p class="meta">Année universitaire 2026 — 2027</p>
+    </div>
+  </section>
+<section class="slide " data-num="1">
+    <div class="topbar"></div>
+    <header><h2>Introduction : contexte</h2><span class="section">INTRODUCTION</span></header>
+    
+    <div class="grid2">
+      <div class="card "><h3>Le projet</h3><p>Application locale de gestion d'un établissement hôtelier : catalogue, réservations, séjours et services.</p></div>
+      <div class="card green"><h3>Le suivi métier</h3><p>Une réservation devient un séjour au check-in, puis les prestations sont consommées, payées et facturées au check-out.</p></div>
+      <div class="card gold"><h3>L'architecture vérifiée</h3><p>Interface HTML / CSS / JavaScript · API REST Spring Boot (Java 21) · base PostgreSQL active.</p></div>
+      <div class="card red"><h3>Le périmètre</h3><p>Réservations, chambres, saisons, séjours, services (restaurant, spa, blanchisserie), paiements simulés et factures.</p></div>
+    </div>
+    <p class="source">Source : code du dépôt et base PostgreSQL active <b>maison_aurel_propre_20261222_2245</b>.</p>
+    <footer><span>MAISON AUREL · Sujet 3 · Merise & Bases de données</span><span>01</span></footer>
+  </section>
+<section class="slide " data-num="2">
+    <div class="topbar"></div>
+    <header><h2>Problématique métier</h2><span class="section">PROBLÈME</span></header>
+    
+    <div class="grid5">
+      <div class="card "><h3>Doubles réservations</h3><p>Empêcher qu'une même chambre soit attribuée à deux séjours dont les plages se chevauchent.</p></div>
+      <div class="card green"><h3>Suivi des séjours</h3><p>Relier réservation, catégorie, chambre physique, check-in, check-out et services consommés.</p></div>
+      <div class="card red"><h3>Facturation</h3><p>Figer nuitées, services, TVA, taxe de séjour et total TTC au départ.</p></div>
+      <div class="card "><h3>Paiements</h3><p>Suivre acompte, solde, remboursement et statut de transaction.</p></div>
+      <div class="card red"><h3>Limite connue</h3><p>Les paiements carte sont simulés : aucun PSP bancaire réel n'est connecté.</p></div>
+    </div>
+    <footer><span>MAISON AUREL · Sujet 3 · Merise & Bases de données</span><span>02</span></footer>
+  </section>
+<section class="slide " data-num="3">
+    <div class="topbar"></div>
+    <header><h2>Objectifs et technologies utilisées</h2><span class="section">MÉTHODE</span></header>
+    
+    <div class="grid4">
+      <div class="card "><h3>Objectifs</h3><p><b>Disponibilités fiables</b><br><b>Cohérence du séjour</b><br><b>Facturation traçable</b><br><b>Interfaces client et employé</b></p></div>
+      <div class="card green"><h3>Backend</h3><p><b>Java 21</b><br><b>Spring Boot 3.4.1</b><br>API REST, JdbcTemplate<br>JavaMail, BCrypt</p></div>
+      <div class="card gold"><h3>Frontend</h3><p><b>HTML5</b><br><b>CSS3</b><br><b>JavaScript modules</b><br>Pages publiques et espaces authentifiés</p></div>
+      <div class="card red"><h3>Base de données</h3><p><b>PostgreSQL 19</b><br>Contraintes, index<br>Vues SQL, fonctions<br>Déclencheurs, btree_gist</p></div>
+    </div>
+    <p class="source">Extensions observées dans la base active : <b>btree_gist</b> (exclusion de plages de dates) et <b>pgcrypto</b> (hachage BCrypt).</p>
+    <footer><span>MAISON AUREL · Sujet 3 · Merise & Bases de données</span><span>03</span></footer>
+  </section>
+<section class="slide " data-num="4">
+    <div class="topbar"></div>
+    <header><h2>Règles de gestion</h2><span class="section">MERISE</span></header>
+    
+    <div class="rules">
+      <div class="rule"><b>RG1</b><span>Une chambre appartient à une catégorie et possède un état suivi (sale, propre, inspectée, prête, occupée, hors service).</span></div>
+      <div class="rule"><b>RG2</b><span>Une réservation impose arrivée &lt; départ, une capacité suffisante, un statut contrôlé et un montant prévu.</span></div>
+      <div class="rule"><b>RG3</b><span>Une même chambre physique ne peut pas accueillir deux réservations actives qui se chevauchent (contrainte d'exclusion GiST).</span></div>
+      <div class="rule"><b>RG4</b><span>Un séjour est unique pour une réservation ; le check-in exige une réservation confirmée et le check-out clôt le séjour.</span></div>
+      <div class="rule"><b>RG5</b><span>Une consommation est positive, rattachée à un séjour actif et porte un prix figé au moment de l'achat.</span></div>
+      <div class="rule"><b>RG6</b><span>Le check-out exige un solde réglé ; la facture est unique par séjour et fige nuitées, services, TVA, taxe et total TTC.</span></div>
+    </div>
+    <footer><span>MAISON AUREL · Sujet 3 · Merise & Bases de données</span><span>04</span></footer>
+  </section>
+<section class="slide " data-num="5">
+    <div class="topbar"></div>
+    <header><h2>Dictionnaire des données — principales tables</h2><span class="section">DONNÉES</span></header>
+    
+    <div class="dict">
+      <div class="card "><h3>CLIENT</h3><p>id_client PK · id_compte FK · civilité · nom · prénom · email UNIQUE · téléphone · pays · statut_compte</p></div>
+      <div class="card green"><h3>CATEGORIE_CHAMBRE</h3><p>id_categorie PK · id_hotel FK · libellé · capacité · superficie · type_lit · prix_base</p></div>
+      <div class="card gold"><h3>CHAMBRE</h3><p>num_chambre PK · id_categorie FK · étage · état</p></div>
+      <div class="card red"><h3>RESERVATION</h3><p>num_reservation PK · id_client FK · id_categorie FK · num_chambre FK · dates · adultes/enfants · statut · montant_prevu</p></div>
+      <div class="card green"><h3>SEJOUR</h3><p>num_sejour PK · num_reservation UNIQUE/FK · employés arrivée/départ FK · date_checkin · date_checkout</p></div>
+      <div class="card gold"><h3>CONSOMMER</h3><p>(num_sejour, id_service, date_heure) PK · quantité · prix_appliqué · statut · type_flux</p></div>
+      <div class="card "><h3>PAIEMENT</h3><p>id_paiement PK · num_reservation FK · type_paiement · mode_paiement · montant · statut_transaction</p></div>
+      <div class="card red"><h3>FACTURE</h3><p>num_facture PK · num_sejour UNIQUE/FK · montant_nuitees · montant_services · TVA · taxe · total_ttc</p></div>
+    </div>
+    <p class="source">Dictionnaire complet des 44 tables fourni dans le document séparé.</p>
+    <footer><span>MAISON AUREL · Sujet 3 · Merise & Bases de données</span><span>05</span></footer>
+  </section>
+<section class="slide " data-num="6">
+    <div class="topbar"></div>
+    <header><h2>MCD — Modèle conceptuel de données</h2><span class="section">MERISE</span></header>
+    
+    <div class="diagram-wrap"><img class="diagram" src="schemas/MCD.png"></div>
+    <p class="source">Entités principales : Client · Catégorie · Chambre · Saison · Réservation · Séjour · Service · Paiement · Facture.</p>
+    <footer><span>MAISON AUREL · Sujet 3 · Merise & Bases de données</span><span>06</span></footer>
+  </section>
+<section class="slide " data-num="7">
+    <div class="topbar"></div>
+    <header><h2>MLD — Modèle logique de données</h2><span class="section">MERISE</span></header>
+    
+    <div class="diagram-wrap"><img class="diagram contain" src="schemas/MLD.png"></div>
+    <footer><span>MAISON AUREL · Sujet 3 · Merise & Bases de données</span><span>07</span></footer>
+  </section>
+<section class="slide " data-num="8">
+    <div class="topbar"></div>
+    <header><h2>MPD — Modèle physique PostgreSQL</h2><span class="section">MERISE</span></header>
+    
+    <div class="diagram-wrap"><img class="diagram contain" src="schemas/MPD.png"></div>
+    <footer><span>MAISON AUREL · Sujet 3 · Merise & Bases de données</span><span>08</span></footer>
+  </section>
+<section class="slide " data-num="9">
+    <div class="topbar"></div>
+    <header><h2>MPD — Bilan des contraintes de la base active</h2><span class="section">MERISE</span></header>
+    
+    <div class="stats">
+      <div class="stat"><b>44</b><span>tables</span></div>
+      <div class="stat"><b>11</b><span>vues SQL</span></div>
+      <div class="stat"><b>24</b><span>triggers</span></div>
+      <div class="stat"><b>517</b><span>contraintes</span></div>
+    </div>
+    <div class="grid3">
+      <div class="card green"><h3>Clés et intégrité</h3><p>44 clés primaires<br>66 clés étrangères<br>25 contraintes UNIQUE<br>2 contraintes d'exclusion</p></div>
+      <div class="card gold"><h3>Contrôles de valeurs</h3><p>92 contraintes CHECK<br>288 contraintes NOT NULL<br>Types, plages et statuts encadrés</p></div>
+      <div class="card red"><h3>Règles SGBD</h3><p>Exclusion GiST : reservation et saison<br>Triggers BEFORE / AFTER<br>Vues métier de calcul</p></div>
+    </div>
+    <p class="source">Comptage live sur la base active, catalogue PostgreSQL (pg_constraint, information_schema).</p>
+    <footer><span>MAISON AUREL · Sujet 3 · Merise & Bases de données</span><span>09</span></footer>
+  </section>
+<section class="slide " data-num="10">
+    <div class="topbar"></div>
+    <header><h2>Étude des traitements — MCT simplifié</h2><span class="section">TRAITEMENTS</span></header>
+    
+    <div class="mct">
+      <div class="mct-step"><span class="num">1</span><b>Recherche</b><p>Dates + catégorie + personnes → disponibilité</p></div><div class="mct-step"><span class="num">2</span><b>Réservation</b><p>Créer / modifier / annuler → statut + montant</p></div><div class="mct-step"><span class="num">3</span><b>Check-in</b><p>Choisir chambre + employé → séjour créé</p></div><div class="mct-step"><span class="num">4</span><b>Prestations</b><p>Ajouter / suivre / livrer → consommations</p></div><div class="mct-step"><span class="num">5</span><b>Paiement</b><p>Acompte / solde / remboursement → solde à jour</p></div><div class="mct-step"><span class="num">6</span><b>Check-out</b><p>Contrôler solde + clôturer → facture unique</p></div>
+    </div>
+    <p class="source">Chaque traitement conserve sa trace métier et ses contrôles d'intégrité côté PostgreSQL.</p>
+    <footer><span>MAISON AUREL · Sujet 3 · Merise & Bases de données</span><span>10</span></footer>
+  </section>
+<section class="slide " data-num="11">
+    <div class="topbar"></div>
+    <header><h2>Cycle de vie d'une réservation</h2><span class="section">TRAITEMENTS</span></header>
+    
+    <div class="life">
+      <div class="state">en_attente<small>Créée</small></div><span class="arrow">→</span>
+      <div class="state">confirmee<small>Confirmée</small></div><span class="arrow">→</span>
+      <div class="state">en_cours<small>Séjour actif</small></div><span class="arrow">→</span>
+      <div class="state">terminee<small>Clôturée</small></div>
+      <div class="state red">annulee<small>Annulée</small></div>
+    </div>
+    <div class="grid2 tight">
+      <div class="card green"><h3>Règles de transition</h3><p>Machine à états stricte : <b>en_attente → confirmee / annulee</b>, <b>confirmee → en_cours / annulee</b>, <b>en_cours → terminee</b>.</p></div>
+      <div class="card gold"><h3>Contrôles associés</h3><p>Contrôle des dates, capacité, disponibilité et tarif saisonnier. Après le check-out : solde vérifié puis facture générée.</p></div>
+    </div>
+    <div class="stats small">
+      <div class="stat"><b>44</b><span>en_attente</span></div><div class="stat"><b>5</b><span>confirmée</span></div>
+      <div class="stat"><b>1</b><span>en_cours</span></div><div class="stat"><b>10</b><span>terminée</span></div><div class="stat"><b>6</b><span>annulée</span></div>
+    </div>
+    <footer><span>MAISON AUREL · Sujet 3 · Merise & Bases de données</span><span>11</span></footer>
+  </section>
+<section class="slide " data-num="12">
+    <div class="topbar"></div>
+    <header><h2>Vues SQL — rôles et exemple de résultat</h2><span class="section">BASE DE DONNÉES</span></header>
+    
+    <div class="views">
+      <div class="card "><h3>v_reste_a_payer</h3><p>Solde restant par séjour — exemple : séjour 1, facture 615,00 €, payé 0,00 €.</p></div>
+      <div class="card green"><h3>v_facture_sejour</h3><p>Lignes synthétiques de facture : nuitées, services, TVA, taxe, total TTC.</p></div>
+      <div class="card gold"><h3>v_etat_chambres</h3><p>État opérationnel des chambres — exemple : chambre 106, Classique, sale.</p></div>
+      <div class="card red"><h3>v_occupation_mensuelle</h3><p>Occupation par mois — exemple : 2026-07, 8 nuitées vendues sur 899, 0,89 %.</p></div>
+      <div class="card "><h3>v_ca_service / v_ca_par_service</h3><p>Chiffre d'affaires par service et par type de prestation.</p></div>
+      <div class="card green"><h3>v_fidelite_client</h3><p>Activité et fidélité client : séjours facturés, dépenses, points, niveau.</p></div>
+    </div>
+    <p class="source">11 vues actives : v_ca_par_service, v_ca_service, v_etat_chambres, v_facture_sejour, v_fidelite_client, v_mouvements_jour, v_note_sejour, v_occupation_mensuelle, v_remboursements_en_attente, v_reste_a_payer, v_taux_occupation_mensuel.</p>
+    <footer><span>MAISON AUREL · Sujet 3 · Merise & Bases de données</span><span>12</span></footer>
+  </section>
+<section class="slide " data-num="13">
+    <div class="topbar"></div>
+    <header><h2>Triggers — règles appliquées et exemple de refus</h2><span class="section">BASE DE DONNÉES</span></header>
+    
+    <div class="views">
+      <div class="card "><h3>t_reservation</h3><p>BEFORE INSERT/UPDATE : dates, capacité, contrôle de la chambre, disponibilité et tarif.</p></div>
+      <div class="card green"><h3>t_verifier_transition_reservation</h3><p>Machine à états de la réservation.</p></div>
+      <div class="card gold"><h3>t_valider_paiement / t_confirmer_apres_acompte</h3><p>Valide le paiement et confirme après encaissement de l'acompte.</p></div>
+      <div class="card red"><h3>t_consommation / t_verifier_transition_consommation</h3><p>Prix figé, séjour actif, transitions autorisées.</p></div>
+      <div class="card "><h3>t_verifier_solde_checkout</h3><p>BEFORE UPDATE sur sejour : refuse le check-out si le solde n'est pas réglé.</p></div>
+      <div class="card green"><h3>t_audit_* / t_remboursement_annulation_*</h3><p>Journalise les changements et déclenche le remboursement à l'annulation.</p></div>
+    </div>
+    <div class="refusal"><b>Exemple réel de refus observé :</b> insertion d'une réservation sur la chambre 303 aux dates déjà occupées → <code>ERREUR : La chambre n'est pas prête ou appartient à une autre catégorie</code> (fonction <b>trg_controle_reservation()</b> appelée par <b>t_reservation</b>).</div>
+    <footer><span>MAISON AUREL · Sujet 3 · Merise & Bases de données</span><span>13</span></footer>
+  </section>
+<section class="slide " data-num="14">
+    <div class="topbar"></div>
+    <header><h2>Interface client — accueil et chambres</h2><span class="section">CAPTURES CLIENT</span></header>
+    <div class="shots two">
+    <figure><img src="captures/01-accueil.png"><figcaption>Accueil public — hero, moteur de recherche de disponibilité</figcaption></figure>
+    <figure><img src="captures/02-chambres.png"><figcaption>Chambres & Suites — catalogue alimenté par l'API /api/categories</figcaption></figure>
+  </div>
+    <footer><span>MAISON AUREL · Sujet 3 · Merise & Bases de données</span><span>14</span></footer>
+  </section>
+<section class="slide " data-num="15">
+    <div class="topbar"></div>
+    <header><h2>Interface client — réservation et offres</h2><span class="section">CAPTURES CLIENT</span></header>
+    <div class="shots two">
+    <figure><img src="captures/03-reservation.png"><figcaption>Réservation — étape 2 : chambres disponibles pour le 10–12 avril 2028</figcaption></figure>
+    <figure><img src="captures/04-offres.png"><figcaption>Offres & forfaits — données publiées par l'hôtel</figcaption></figure>
+  </div>
+    <footer><span>MAISON AUREL · Sujet 3 · Merise & Bases de données</span><span>15</span></footer>
+  </section>
+<section class="slide " data-num="16">
+    <div class="topbar"></div>
+    <header><h2>Interface client — restaurant et spa</h2><span class="section">CAPTURES CLIENT</span></header>
+    <div class="shots two">
+    <figure><img src="captures/05-restaurant.png"><figcaption>Restaurant & Bar — cartes et présentation</figcaption></figure>
+    <figure><img src="captures/06-spa.png"><figcaption>Spa & Bien-être — prestations issues de la base</figcaption></figure>
+  </div>
+    <footer><span>MAISON AUREL · Sujet 3 · Merise & Bases de données</span><span>16</span></footer>
+  </section>
+<section class="slide " data-num="17">
+    <div class="topbar"></div>
+    <header><h2>Interface client — blanchisserie et espace personnel</h2><span class="section">CAPTURES CLIENT</span></header>
+    <div class="shots two">
+    <figure><img src="captures/07-blanchisserie.png"><figcaption>Blanchisserie — demande de service liée au séjour</figcaption></figure>
+    <figure><img src="captures/08-espace-client.png"><figcaption>Espace client — aperçu, points fidélité et prochaine réservation</figcaption></figure>
+  </div>
+    <footer><span>MAISON AUREL · Sujet 3 · Merise & Bases de données</span><span>17</span></footer>
+  </section>
+<section class="slide " data-num="18">
+    <div class="topbar"></div>
+    <header><h2>Interface employé — réception et check-in</h2><span class="section">CAPTURES EMPLOYÉ</span></header>
+    <div class="shots two">
+    <figure><img src="captures/09-reception.png"><figcaption>Réception — réservations, actions annuler / check-in / check-out</figcaption></figure>
+    <figure><img src="captures/10-checkin.png"><figcaption>Check-in — attribution d'une chambre de la catégorie réservée</figcaption></figure>
+  </div>
+    <footer><span>MAISON AUREL · Sujet 3 · Merise & Bases de données</span><span>18</span></footer>
+  </section>
+<section class="slide " data-num="19">
+    <div class="topbar"></div>
+    <header><h2>Interface employé — séjours et services</h2><span class="section">CAPTURES EMPLOYÉ</span></header>
+    <div class="shots two">
+    <figure><img src="captures/11-sejours-checkout.png"><figcaption>Séjours & consommations — nuitées, services, taxe, déjà payé</figcaption></figure>
+    <figure><img src="captures/12-services.png"><figcaption>Demandes de service — prestations, spa, restaurant</figcaption></figure>
+  </div>
+    <footer><span>MAISON AUREL · Sujet 3 · Merise & Bases de données</span><span>19</span></footer>
+  </section>
+<section class="slide " data-num="20">
+    <div class="topbar"></div>
+    <header><h2>Interface employé — factures et tableau de bord</h2><span class="section">CAPTURES EMPLOYÉ</span></header>
+    <div class="shots two">
+    <figure><img src="captures/13-factures-paiements.png"><figcaption>Factures & paiements — facture TTC et journal des paiements</figcaption></figure>
+    <figure><img src="captures/14-tableau-bord.png"><figcaption>Tableau de bord — occupation, ADR, RevPAR et chiffre d'affaires</figcaption></figure>
+  </div>
+    <footer><span>MAISON AUREL · Sujet 3 · Merise & Bases de données</span><span>20</span></footer>
+  </section>
+<section class="slide " data-num="21">
+    <div class="topbar"></div>
+    <header><h2>Conclusion, difficultés et scénario de démonstration</h2><span class="section">CONCLUSION</span></header>
+    
+    <div class="grid3">
+      <div class="card "><h3>Conclusion</h3><p>La chaîne <b>réservation → séjour → services → paiement → facture</b> est modélisée et implémentée, avec des contrôles d'intégrité dans PostgreSQL.</p></div>
+      <div class="card red"><h3>Difficultés rencontrées</h3><p>Accès aux écrans protégés selon les rôles.<br>Contrôle des transitions et des soldes.<br>Paiements bancaires réels hors périmètre (simulation).</p></div>
+      <div class="card green"><h3>Scénario de démonstration</h3><p>1. Recherche de disponibilités<br>2. Création / modification / annulation<br>3. Check-in<br>4. Ajout d'une prestation<br>5. Check-out<br>6. Consultation de la facture</p></div>
+    </div>
+    <div class="final-line">Base active vérifiée : <b>44 tables · 11 vues · 24 triggers · 517 contraintes</b><br>Captures réelles Playwright · comptes et données de test · e-mails et mots de passe masqués</div>
+    <footer><span>MAISON AUREL · Sujet 3 · Merise & Bases de données</span><span>21</span></footer>
+  </section>
+<section class="slide thanks" data-num="22">
+    <div class="title-bg"></div>
+    <div class="title-content"><p class="eyebrow">FIN DE LA PRÉSENTATION</p><h1>Merci</h1><h2>Questions</h2><p class="subtitle">Maison Aurel — Sujet 3<br>Merise et Bases de Données</p></div>
+  </section></body></html>
