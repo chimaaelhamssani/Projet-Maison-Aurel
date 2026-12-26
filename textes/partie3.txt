@@ -1,0 +1,25 @@
+PARTIE 3/3 : backend, frontend et livraison
+
+=== PHASE 2 : BACKEND SPRING BOOT ===
+Java 17, Spring Boot 3, Maven, Spring Web, Spring Data JPA, Spring Security (JWT, BCrypt), Validation, PostgreSQL. Il remplace Node et Firebase.
+ddl-auto=validate : la base est créée par maison_aurel.sql, jamais par Hibernate.
+Structure : entity (clés composées avec @EmbeddedId), repository, dto, service, controller, security, exception. Le frontend actuel est servi depuis src/main/resources/static.
+API REST : auth (inscription, OTP, connexion, mot de passe oublié), chambres disponibles (f_chambres_disponibles), réservations (créer, modifier, annuler), check-in, check-out, consommations, facture (f_generer_facture), paiements, CRUD complet des données, statistiques (les 3 vues).
+OTP par SMTP : code à 6 chiffres, haché, valable 10 minutes, 5 essais, configuration Gmail/SMTP dans application/.env.
+Les erreurs des triggers SQL doivent s'afficher en messages clairs.
+
+=== PHASE 3 : FRONTEND ===
+Garde toutes les pages, les images, le design, le menu client et les textes de souad3.zip, et remplace seulement Firebase par des appels fetch à l'API. Même en-tête, même police, mêmes textes et mêmes images cohérentes sur toutes les pages. Pas d'alcool dans les images ajoutées.
+Espaces :
+ Client : compte, informations, réservations, séjour en cours avec note, facture, paiements, fidélité, favoris, préférences, réclamations, avis.
+ Employés, un tableau de bord par rôle : réception (arrivées, départs, check-in/out), réservation, housekeeping (états des chambres), blanchisserie (file des consommations), restaurant/spa, finance (factures, paiements, revenus), direction (taux d'occupation mensuel, revenus).
+ Administrateur : CRUD des employés, rôles, chambres, catégories, saisons, tarifs, services, forfaits, offres ; blocage de comptes.
+Un client ne voit que ses données ; chaque rôle n'accède qu'à ses fonctions (vérifié côté serveur).
+
+=== PHASE 4 : LIVRAISON ===
+Arborescence complète, README pas à pas pour Windows PowerShell (installer PostgreSQL, créer la base, exécuter le script, variables d'environnement, lancer avec Maven), comptes de test (employés : reception@maison-aurel.test / Test@2026, admin@maison-aurel.test / Test@2026 ; client : salma.bennani@example.com / Client@2026), et liste de tests à faire. Crée un NOUVEAU ZIP (maison_aurel_complet.zip) contenant tout le projet corrigé et complet : backend, frontend avec toutes les pages et images, SQL, dossier Merise, README. Si tu ne peux pas créer de ZIP, dis-le clairement et donne tous les fichiers un par un.
+
+
+TOUT À LA FIN, donne-moi les 2 livrables finaux : (1) le dossier Merise en PDF, mis à jour et conforme au projet final (sinon le HTML imprimable en PDF) ; (2) le ZIP maison_aurel_complet.zip avec tout le projet.
+
+Tu as maintenant les 3 parties. Commence par la PHASE 1 uniquement.

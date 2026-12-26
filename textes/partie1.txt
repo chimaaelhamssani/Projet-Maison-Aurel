@@ -1,0 +1,77 @@
+PARTIE 1/3 : contexte, sujet, règles et dossier Merise
+
+Tu es un expert Merise, PostgreSQL et Java Spring Boot. Je suis étudiante à l'ENSA Khouribga (Chaimaa Elhamssani) et je réalise mon projet de fin de module Merise & Bases de données.
+Je t'envoie souad3.zip. La partie 2 contient le MLD et le script maison_aurel.sql, script PostgreSQL déjà testé, qui est LA SOURCE DE VÉRITÉ (mêmes noms de tables et de colonnes partout) ; souad3.zip est mon application actuelle (hôtel MAISON AUREL, HTML/CSS/JS + Node + Firebase).
+
+=== SUJET 3 : Gestion d'un établissement hôtelier (réservations, séjours et services) ===
+Objectif : gérer les réservations de chambres, les check-in / check-out, les prestations annexes (restaurant, spa, blanchisserie) et la facturation globale du séjour.
+Défis Merise : distinction Catégorie de chambre (tarifs saisonniers) / Chambre physique (numéro, étage, état), chevauchement des dates, association porteuse de données pour la consommation de services, suivi des paiements (acompte et solde).
+Fonctionnalités : recherche de chambres disponibles sur une période ; création, modification, annulation de réservations ; ajout de consommations sur un séjour en cours ; facture finale automatique (nuitées, services, taxes) ; tableau de bord du taux d'occupation mensuel.
+Livrables : dossier Merise (dictionnaire de données épuré, règles de gestion, MCD normalisé, MLD, MPD), script SQL (PK, FK, CHECK, UNIQUE, NOT NULL, données de test, 2-3 vues, au moins un trigger), application fonctionnelle (CRUD, règles métier, statistiques).
+
+=== RÈGLES ABSOLUES ===
+1. Ne supprime aucune page, image, texte ni élément de design de mon application. Tu peux seulement ajouter.
+2. N'invente aucune table ni colonne absente du script SQL. Si une chose manque, demande-moi avant.
+3. Travaille PHASE PAR PHASE. À la fin de chaque phase, arrête-toi et attends que j'écrive "continue".
+4. Donne chaque fichier EN ENTIER avec son chemin. Jamais de "...", de "le reste ne change pas" ou de TODO.
+5. Aucune clé secrète dans le code : variables d'environnement SMTP et PostgreSQL dans .env, avec .env.example sans secret.
+6. Explique chaque étape en mélange darija/français, simplement.
+
+=== PHASE 1 : DOSSIER MERISE (PDF) ===
+Écris le dossier en un seul fichier HTML imprimable (A4, page de garde "ENSA Khouribga", mon nom, sommaire, sauts de page) que j'enregistre en PDF avec Ctrl+P. Si tu peux générer un vrai PDF, donne-le aussi.
+Contenu :
+A. Présentation du sujet et des acteurs.
+B. Règles de gestion numérotées, au moins celles-ci :
+ RG01 L'hôtel propose des catégories de chambres ; chaque catégorie appartient à un seul hôtel.
+ RG02 Une catégorie a une capacité, une superficie, un type de lit et un prix de base.
+ RG03 Chaque chambre physique (numéro unique, étage, état) appartient à une seule catégorie.
+ RG04 États d'une chambre : prête, occupée, sale, propre, inspectée, hors service.
+ RG05 Une catégorie a plusieurs équipements ; un équipement peut servir plusieurs catégories (avec quantité).
+ RG06 Une saison a une date de début et de fin ; deux saisons ne se chevauchent pas.
+ RG07 Le prix d'une nuit dépend de la catégorie et de la saison ; hors saison on applique le prix de base.
+ RG08 Un client peut faire plusieurs réservations ; une réservation concerne un seul client et une seule catégorie.
+ RG09 Une réservation reçoit au plus une chambre, obligatoire au check-in, de la même catégorie.
+ RG10 La date de départ est strictement postérieure à la date d'arrivée.
+ RG11 Une chambre ne peut pas avoir deux réservations non annulées qui se chevauchent.
+ RG12 Les réservations d'une catégorie ne dépassent pas le nombre de ses chambres disponibles.
+ RG13 Adultes + enfants ne dépassent pas la capacité de la catégorie.
+ RG14 Statuts : en_attente, confirmee, en_cours, terminee, annulee.
+ RG15 Une réservation confirmée donne lieu à au plus un séjour (check-in).
+ RG16 Le check-in et le check-out sont enregistrés par un employé.
+ RG17 Au check-in la chambre devient occupée ; au check-out elle devient sale.
+ RG18 Une consommation n'est ajoutée que sur un séjour non clôturé, avec quantité, date/heure, prix appliqué et statut.
+ RG19 Le prix appliqué est mémorisé : il ne change pas si le tarif du service change.
+ RG20 Un forfait comprend des services avec une quantité incluse ; une réservation peut choisir un forfait.
+ RG21 Les offres sont publiées par l'hôtel avec un code, un taux et une période.
+ RG22 Une réservation a plusieurs paiements de type acompte (30 %) ou solde, par carte, espèces ou virement.
+ RG23 Un séjour a au plus une facture : nuitées + forfait + services + taxe de séjour (par adulte et par nuit) ; prix TTC, TVA affichée comme part incluse.
+ RG24 Un séjour peut recevoir au plus un avis (note de 1 à 5).
+ RG25 Un client dépose des réclamations qu'un employé peut traiter.
+ RG26 Un compte a un e-mail unique et un mot de passe haché ; un client peut exister sans compte.
+ RG27 L'inscription et le mot de passe oublié sont validés par un code OTP à durée limitée, 5 essais maximum.
+ RG28 Chaque employé a un compte, un seul rôle et travaille dans un hôtel.
+C. Dictionnaire de données : UN TABLEAU PAR ENTITÉ (nom, type, taille, contrainte, explication). Pour CHAQUE attribut, l'explication fait 2 phrases complètes.
+D. MCD en SVG dessiné proprement (sans lignes qui se croisent au maximum) ET le code Mocodo complet que je peux coller sur mocodo.net.
+ Entités (19) : HOTEL, CATEGORIE_CHAMBRE, SAISON, CHAMBRE, EQUIPEMENT, COMPTE, CODE_OTP, ROLE, EMPLOYE, CLIENT, FORFAIT, SERVICE, OFFRE, RESERVATION, SEJOUR, FACTURE, PAIEMENT, AVIS, RECLAMATION.
+ Associations porteuses (deviennent 4 tables, total 23) :
+  TARIFER (CATEGORIE 0,n - SAISON 0,n : prix_nuit)
+  EQUIPER (CATEGORIE 0,n - EQUIPEMENT 0,n : quantite)
+  COMPRENDRE (FORFAIT 0,n - SERVICE 0,n : quantite_incluse)
+  CONSOMMER (SEJOUR 0,n - SERVICE 0,n : _date_heure, quantite, prix_applique, statut)
+ Associations simples (cardinalités) :
+  POSSEDER HOTEL 0,n / CATEGORIE 1,1 ; CLASSER CATEGORIE 0,n / CHAMBRE 1,1 ; EMPLOYER HOTEL 0,n / EMPLOYE 1,1 ;
+  PROPOSER HOTEL 0,n / SERVICE 1,1 ; VENDRE HOTEL 0,n / FORFAIT 1,1 ; PUBLIER HOTEL 0,n / OFFRE 1,1 ;
+  ATTRIBUER ROLE 0,n / EMPLOYE 1,1 ; IDENTIFIER COMPTE 0,1 / EMPLOYE 1,1 ; CONNECTER COMPTE 0,1 / CLIENT 0,1 ; GENERER COMPTE 0,n / CODE_OTP 1,1 ;
+  EFFECTUER CLIENT 0,n / RESERVATION 1,1 ; DEMANDER CATEGORIE 0,n / RESERVATION 1,1 ; AFFECTER CHAMBRE 0,n / RESERVATION 0,1 ;
+  CHOISIR FORFAIT 0,n / RESERVATION 0,1 ; SAISIR EMPLOYE 0,n / RESERVATION 0,1 ;
+  CONCRETISER RESERVATION 0,1 / SEJOUR 1,1 ; ACCUEILLIR EMPLOYE 0,n / SEJOUR 1,1 ; CLOTURER EMPLOYE 0,n / SEJOUR 0,1 ;
+  FACTURER SEJOUR 0,1 / FACTURE 1,1 ; NOTER SEJOUR 0,1 / AVIS 1,1 ;
+  REGLER RESERVATION 0,n / PAIEMENT 1,1 ; ENCAISSER EMPLOYE 0,n / PAIEMENT 0,1 ;
+  DEPOSER CLIENT 0,n / RECLAMATION 1,1 ; TRAITER EMPLOYE 0,n / RECLAMATION 0,1.
+E. Explication de chaque association et de chaque cardinalité, et comment les 4 défis Merise sont résolus.
+F. Normalisation (1FN, 2FN, 3FN). Signale que montant_prevu et les montants de facture sont mémorisés volontairement (historique).
+G. MLD (clés primaires soulignées, clés étrangères avec #), conforme au script.
+H. MPD PostgreSQL (schéma des tables avec types) + annexe : le script SQL, les 3 vues et les triggers expliqués.
+
+
+Ne commence rien. Réponds seulement « Partie 1 reçue » et attends la suite.

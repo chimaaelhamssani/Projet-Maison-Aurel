@@ -1,0 +1,5 @@
+﻿INSERT INTO images_used(image_id, source_url, section) VALUES ('xX0MKVVhHR4', 'https://unsplash.com/photos/a-large-indoor-swimming-pool-in-a-house-xX0MKVVhHR4', 'Spa') ON CONFLICT (image_id) DO NOTHING;
+INSERT INTO images_used(image_id, source_url, section) VALUES ('ZrsbryXFiG0', 'https://unsplash.com/photos/a-bathroom-with-a-black-and-white-tiled-wall-ZrsbryXFiG0', 'Spa') ON CONFLICT (image_id) DO NOTHING;
+INSERT INTO images_used(image_id, source_url, section) VALUES ('1CYTR8rLeN0', 'https://unsplash.com/photos/a-large-ship-in-a-body-of-water-1CYTR8rLeN0', 'Rooftop') ON CONFLICT (image_id) DO NOTHING;
+INSERT INTO images_used(image_id, source_url, section) VALUES ('e_oMPKSoKMA', 'https://unsplash.com/photos/tomatoes-growing-on-a-plant-in-a-greenhouse-e_oMPKSoKMA', 'Rooftop') ON CONFLICT (image_id) DO NOTHING;
+INSERT INTO images_used(image_id, source_url, section) VALUES ('y-XZf_TNRms', 'https://unsplash.com/photos/chef-chopping-vegetables-in-restaurant-kitchen-y-XZf_TNRms', 'Expériences') ON CONFLICT (image_id) DO NOTHING;
